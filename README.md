@@ -1,6 +1,6 @@
 # NutriDiario
 
-Diario nutricional en español, beta 7.0. Aplicación web instalable en iPhone desde Safari (Compartir > Añadir a pantalla de inicio). Datos guardados localmente en el navegador; el catálogo local utiliza valores orientativos. La búsqueda externa consulta Open Food Facts; precisa conexión. La IA opcional usa Transformers.js y Swin Food-101 de ONNX Community. Descarga el modelo desde Hugging Face y el motor de jsDelivr. El reconocimiento funciona en el dispositivo y no calcula el peso. La búsqueda visual de fotos previas compara los colores de la miniatura. La sección de TrainingPeaks importa un resumen CSV con selección de columnas y genera una nota para copiar manualmente. No hay acceso directo a la API de TrainingPeaks. La importación de actividad admite TCX y CSV. El perfil es opcional. No introducir claves API en el navegador ni en este repositorio público.
+Diario nutricional en español, beta 7.1. Aplicación web instalable en iPhone desde Safari (Compartir > Añadir a pantalla de inicio). Datos guardados localmente en el navegador; el catálogo local utiliza valores orientativos. La búsqueda externa consulta Open Food Facts; precisa conexión. La IA opcional usa Transformers.js y Swin Food-101 de ONNX Community. Descarga el modelo desde Hugging Face y el motor de jsDelivr. El reconocimiento funciona en el dispositivo y no calcula el peso. La búsqueda visual de fotos previas compara los colores de la miniatura. La sección de TrainingPeaks importa un resumen CSV con selección de columnas y genera una nota para copiar manualmente. No hay acceso directo a la API de TrainingPeaks. La importación de actividad admite TCX y CSV. El perfil es opcional. No introducir claves API en el navegador ni en este repositorio público.
 
 ## Publicación
 En Settings > Pages, elegir Deploy from a branch, main, /(root) y Save. La aplicación no requiere compilación. Los datos del diario no se publican en GitHub. Exportar CSV para conservar una copia.
@@ -15,3 +15,8 @@ Para probar sin escribir en el almacenamiento del diario, abre la página con ?d
 
 ## Versión 7.0
 Resistencia reúne el panel local de perfiles, los ensayos digestivos y una simulación independiente de competición con reparto uniforme de tomas. La referencia elegida limita la progresión sugerida. El semáforo compara exclusivamente días confirmados con gasto total introducido. Tres días consecutivos por debajo del gasto activan la revisión como criterio de la app sin validez diagnóstica. No mide la disponibilidad energética. La simulación se exporta por separado del diario. Los perfiles permanecen en el dispositivo y no hay sincronización remota.
+
+## Versión 7.1
+Reparto estable por defecto y simulaciones por disciplina. En segmentos de 120–179 minutos se permiten dos tramos y desde 180 minutos, tres. Pasos de 5 g/h desde o hasta el máximo probado, con ajuste si la cifra es pequeña. El total varía. Son decisiones de diseño para ensayar, sin evidencia de superioridad. Se mantiene la pauta estable si el último ensayo reciente indica molestias. La estrategia se guarda en el dispositivo y se exporta con minutos acumulados.
+- https://pubmed.ncbi.nlm.nih.gov/41468185/
+- https://pmc.ncbi.nlm.nih.gov/articles/PMC11911277/
