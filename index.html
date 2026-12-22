@@ -3,7 +3,7 @@
 <style>
 *{box-sizing:border-box}body{margin:0;background:#f4f8ff;color:#101e54;font:16px/1.4 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}main{max-width:570px;margin:auto;padding:max(15px,env(safe-area-inset-top)) 16px 40px}button,input,select{font:inherit;color:inherit;min-height:46px;border:0;border-radius:15px;min-width:0}button,summary{cursor:pointer}button{background:#e2edff;font-weight:650;padding:10px 14px;touch-action:manipulation}button:active{transform:scale(.97)}button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #0079ff}h1,h2,h3,p{margin:0}h1{font-size:23px;letter-spacing:-.9px}h2{font-size:19px;letter-spacing:-.45px;margin:20px 0 11px}h3{font-size:17px}small,.hint{color:#435577;font-size:14px}.row,header,.dates,.line{display:flex;align-items:center;justify-content:space-between;gap:8px}header img{border-radius:11px;width:35px}header button,.dates button{background:transparent;font-size:22px;min-width:44px;padding:5px}.dates{margin:5px 0 10px}.dates input{width:100%;text-align:center;background:transparent;font-weight:650}.hero{background:#0000b9;color:white;border-radius:25px;padding:19px 18px 21px}.hero strong{font-size:34px;letter-spacing:-1px}.hero small{color:#ecfaff}.ring{display:grid;place-items:center;width:64px;height:64px;border-radius:50%;background:conic-gradient(#31f6fb var(--v),#ffffff26 0)}.ring b{display:grid;place-items:center;background:#0000b9;width:53px;height:53px;border-radius:50%;font-size:14px}.mac{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:18px}.mac b{display:block;font-size:18px}.track{height:7px;background:#ffffff25;overflow:hidden;border-radius:8px;margin:6px 0}.track i{display:block;height:100%;border-radius:inherit}.mac small{font-size:13px}.tiles{display:grid;grid-template-columns:repeat(4,1fr);gap:6px}.tiles button{background:none;padding:0;display:flex;align-items:center;flex-direction:column;gap:8px;font-size:14px;line-height:1.2}.tiles span{display:grid;place-items:center;width:min(18vw,82px);aspect-ratio:1;border-radius:27%;box-shadow:inset 0 -3px 0 #00000008}.tiles svg{width:53%;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}.card,.list button{background:white;border-radius:20px;padding:14px;margin:9px 0}.line{width:100%;background:white;text-align:left;padding:3px 0}.line b{flex:1}.plus{font-size:24px;border-radius:50%;width:35px;text-align:center;background:#e2edff}.entry{width:100%;background:#eef5ff;text-align:left;margin-top:7px;overflow-wrap:anywhere}.entry img{width:54px;height:54px;object-fit:cover;border-radius:10px;float:left;margin-right:10px}summary{font-weight:bold;padding:10px 0}dialog{border:none;border-radius:25px;color:inherit;max-height:92dvh;background:#fff;width:min(95vw,500px);padding:18px;overscroll-behavior:contain}dialog::backdrop{background:#00104788}dialog h2{margin:0}dialog button,.wide{width:100%;margin:5px 0}.row button{width:auto}.primary{background:#0009ed;color:white}.red{color:#99362b;background:#ffede8}input,select{width:100%;border:1px solid #b6c8e8;padding:10px;background:white;margin:4px 0}label{display:block;font-size:15px;font-weight:600;margin:9px 0}input,select{font-size:17px}.two{display:grid;grid-template-columns:1fr 1fr;gap:0 12px}.list button{display:block;text-align:left;padding:12px;background:#eef5ff;margin:6px 0}.list small{display:block}.note{font-size:15px;margin:8px 0;color:#435577}#preview{max-height:150px;max-width:100%;border-radius:14px}#msg{color:#75451d}#toast:not(:empty){position:fixed;bottom:30px;left:50%;transform:translateX(-50%);background:#0000b9;color:white;padding:13px 20px;width:max-content;max-width:90vw;border-radius:18px;z-index:5}#week button{width:100%;margin:3px 0;text-align:left}#suggest{max-height:34vh;overflow:auto}#portion{background:#d2fbff;padding:11px;border-radius:15px;margin:10px 0}#unitBtns button{flex:1}#unitBtns [aria-pressed=true]{background:#0000b9;color:white}#name{font-weight:bold}#steps input{text-align:center}#steps button{min-width:47px;font-size:22px}.tiles button{overflow-wrap:anywhere} [hidden]{display:none!important}@media(max-width:355px){.tiles{grid-template-columns:repeat(2,1fr);row-gap:12px}.hero{padding:14px}.mac{gap:4px}.mac b{font-size:16px}}@media(prefers-reduced-motion:reduce){button:active{transform:none}}
 textarea{width:100%;font:inherit;border:1px solid #b6c8e8;border-radius:12px;padding:10px;color:inherit}#tpRows{max-height:210px;overflow:auto;font-size:14px}#tpRows p{padding:7px 0;border-bottom:1px solid #eee}#usual button,#memory button{background:#d2fbff;text-align:left}#predictions button{background:#e2edff}#picture{padding:10px;background:#eef5ff;border-radius:16px}#picture img{display:block;margin:auto}#picture button{font-size:15px}#picture summary{font-size:14px}#sport h3{margin-top:14px}#sport a{color:#0009ed}#tpStatus{font-size:14px}#report{border-left:3px solid #0079ff;padding-left:12px}a{overflow-wrap:anywhere}#fuel h3{margin-top:16px}#foodRange{font-size:15px}#fuel summary{line-height:1.55}#trialMsg{color:#0000b9;margin-top:8px}#trials{max-height:250px;overflow:auto}#coach{padding:14px}#coach h2{margin:12px 0}#coach select{flex:1;min-width:0}#coach .row button{font-size:14px;padding:8px 11px}#coach details{border-top:1px solid #dce6fa;margin-top:8px}#coach summary{min-height:44px;font-size:15px}#coach p{margin:9px 0}#strip{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px;margin:10px 0}#strip button{padding:5px 0;background:#eef5ff;font-size:14px;border-radius:12px}#strip button span{display:block;font-size:12px}#strip button[aria-pressed=true]{color:white;background:#0009ed}#strip button i{display:block;width:6px;height:6px;background:#00a6bc;margin:4px auto;border-radius:50%}#strip button i.empty{background:transparent}#agenda{font-size:15px;background:#d2fbff;border-radius:12px;padding:10px}#sessions fieldset,#icsPreview fieldset{margin:10px 0;padding:10px;border:1px solid #b6c8e8;border-radius:14px;min-width:0}#coach input{min-width:0;max-width:100%}#coach fieldset legend{overflow-wrap:anywhere;max-width:100%}#coach h3{margin-top:16px}#coach .plate{display:flex;align-items:center;justify-content:space-between;gap:6px;border-bottom:1px solid #dce6fa;padding:10px 0;font-size:15px}#coach .plate strong{display:block}#coach .plate button{font-size:13px;padding:8px}#icsPreview{max-height:52vh;overflow:auto}#coach #period{font-size:15px}#coach #icsMsg,#coach #scheduleMsg{color:#804214}#coach #weekInfo{font-size:13px}#newAthlete{border-top:1px solid #dce6fa;margin-top:10px}
-body{background:#f4f8ff}header h1{font-size:clamp(20px,5.6vw,24px)}header h1:after{content:'7.2';font-size:12px;letter-spacing:0;background:#31f6fb;border-radius:20px;padding:4px 8px;vertical-align:middle;margin-left:9px}
+body{background:#f4f8ff}header h1{font-size:clamp(20px,5.6vw,24px)}header h1:after{content:'7.3';font-size:12px;letter-spacing:0;background:#31f6fb;border-radius:20px;padding:4px 8px;vertical-align:middle;margin-left:9px}
 #coach{box-shadow:0 6px 26px #0027cc0a;padding:16px;border-radius:24px}
 #vnav{display:flex;gap:4px;background:#e2edff;border-radius:16px;margin:12px 0;padding:4px}
 #vnav button{flex:1;background:transparent;font-size:15px;padding:7px 3px;border-radius:13px}
@@ -73,6 +73,14 @@ main{padding-bottom:max(30px,env(safe-area-inset-bottom))}
 .recordList summary{font-size:14px;color:#0000b9;min-height:44px}.recordList .entry{font-size:14px;margin:4px 0}
 @media(min-width:356px){.hero{padding:14px 16px 16px}.mac{margin-top:11px}}
 @media(max-width:355px){main{padding-left:12px;padding-right:12px}.trainingGrid .diaryTile{padding:7px 6px}.trainingGrid .diaryTile small{font-size:11px}.quickTiles{grid-template-columns:repeat(4,1fr)}}
+
+.planAccess{margin:12px 0 8px;gap:7px}.planAccess button{flex:1;font-size:14px;padding:8px 5px}
+.setupHead{display:flex;align-items:center;justify-content:space-between;gap:8px}.setupHead span{font-size:13px;font-weight:650;color:#435577}
+.setupSteps{display:flex;gap:5px;margin:12px 0}.setupSteps i{height:5px;flex:1;border-radius:4px;background:#dce6fa}.setupSteps .done{background:#0009ed}
+#profile{max-width:500px}#profile section>.note{margin:12px 0}#profile .setupActions{margin:14px 0 0}.setupActions button{flex:1}#perror{color:#99362b;font-size:14px;margin:8px 0}
+#setupWeek{margin:10px 0}#setupWeek .setupDay{border:1px solid #dce6fa;border-radius:12px;padding:2px 10px 6px;margin:6px 0;background:#f4f8ff}#setupWeek summary{font-size:15px;min-height:44px}
+#setupWeek fieldset,#setupICSRows fieldset{margin:8px 0;border:1px solid #b6c8e8;border-radius:12px;padding:8px;min-width:0;background:white}
+#setupWeek fieldset legend,#setupICSRows fieldset legend{font-size:13px;overflow-wrap:anywhere;max-width:100%}#setupICSRows{max-height:48vh;overflow:auto}
 </style></head><body><main><div id="demoBanner" hidden style="background:#d2fbff;border-radius:16px;padding:13px;margin:0 0 14px"><b>Semana de prueba</b><p style="font-size:14px">Datos ficticios. Los cambios se descartan al recargar.</p><a href="./" style="color:#0000b9;font-weight:bold">Salir de la demo</a></div>
 <header><div class="row"><img alt="NP" src="np-180.png"><h1>NutritionPeaks</h1></div><button id="options" aria-label="Ajustar objetivos">⚙︎</button></header>
 <div class="dates"><button aria-label="Día anterior" id="prev">‹</button><input id="day" type="date" aria-label="Fecha del diario"><button id="next" aria-label="Día siguiente">›</button></div>
@@ -84,6 +92,7 @@ main{padding-bottom:max(30px,env(safe-area-inset-bottom))}
 <button id="picBtn"><span style="background:#0048e8;color:#ffffff"><svg viewBox="0 0 24 24"><path d="M3 6h4l2-3h6l2 3h4q1 0 1 2v10q0 2-2 2H4q-2 0-2-2V8q0-2 1-2Z"/><circle cx="12" cy="13" r="4"/></svg></span>Fotografiar<br>alimento</button>
 <button id="barBtn"><span style="background:#aadcff;color:#071b6a"><svg viewBox="0 0 24 24"><path d="M2 7V3h4m12 0h4v4M2 17v4h4m12 0h4v-4M5 7v10M8 7v10M12 7v10M14 7v10M19 7v10"/></svg></span>Código<br>de barras</button>
 <button id="voiceBtn"><span style="background:#0000b9;color:#ffffff"><svg viewBox="0 0 24 24"><rect x="9" y="2" width="6" height="13" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v4M9 22h6"/></svg></span>Buscar<br>por voz</button></div>
+<div class="row planAccess"><button class="primary" id="openTodayMenu">Mi menú de hoy</button><button id="configure73">Configurar mi plan</button></div>
 <section id="coach" class="card">
 <div class="row"><label for="athlete">Perfil</label><select id="athlete" aria-label="Perfil activo"></select><button id="manage">Perfiles</button></div>
 <details id="team"><summary>Preferencias y deportistas</summary>
@@ -124,7 +133,7 @@ main{padding-bottom:max(30px,env(safe-area-inset-bottom))}
 <textarea hidden readonly id="shopFallback" aria-label="Pendientes para copiar"></textarea></div>
 <p id="weekInfo" class="hint"></p><details><summary>Cómo se calculan las raciones</summary><p class="hint">Las cantidades de partida son ejemplos, no objetivos de ingesta. En un perfil adulto, si el día tiene 90 minutos de ejercicio o una sesión intensa, el plan ofrece un 15 % más del primer ingrediente del desayuno y de las comidas principales. También lo hace en la cena de la víspera. Es una regla editable de la aplicación, no una pauta clínica.</p><p class="hint">Tus cantidades guardadas tienen prioridad. Recordarlas cambia otras propuestas del mismo tipo en este perfil, incluidas las de fechas anteriores sin ración propia. Los registros del diario no cambian. Las kcal del menú son la suma de ingredientes, independiente de tu objetivo diario. Las tomas opcionales solo cuentan cuando las seleccionas.</p></details></section>
 <section id="s7" class="card">
-<div class="row"><h2>Resistencia</h2><strong style="color:#0000b9">7.2</strong></div>
+<div class="row"><h2>Resistencia</h2><strong style="color:#0000b9">7.3</strong></div>
 <div class="access7"><button id="goGut">Ensayos</button><button id="goRace">Competición</button><button id="goTeam">Equipo</button></div>
 <details id="energy7"><summary id="status7">Balance de energía</summary>
 <p id="reason7"></p>
@@ -193,17 +202,41 @@ main{padding-bottom:max(30px,env(safe-area-inset-bottom))}
 <details><summary>Importar actividad</summary><p class="note">Exporta un entrenamiento TCX con calorías o un CSV con fecha y kcal. Elige el tipo de dato antes de importar el CSV. Se usa solo la fecha seleccionada. No hay sincronización automática.</p><p class="note">Desde Atajos de iPhone también puedes abrir esta web añadiendo al final <code>#activas=420</code> con el total diario de energía activa en kcal. Revisa y pulsa Aplicar al día. No incluyas datos personales en el enlace.</p><input id="activityFile" type="file" accept=".csv,.tcx"><p role="status" id="importMsg"></p></details>
 <details><summary>Cómo se calcula</summary><p class="note">Mifflin–St Jeor estima el gasto en reposo, una aproximación al basal. Usamos factores orientativos de actividad de 1,5, 1,8 o 2,1. El total habitual ya incluye la digestión. Reservamos un 10 % del total para estimar la parte de actividad y sustituimos esa reserva por un 10 % de la ingesta anotada. Con el día incompleto puede quedar corto.</p><p class="note">La energía activa sustituye toda la actividad estimada. Si solo aportas entrenamientos se muestra un subtotal sin el resto de movimientos. El gasto total del dispositivo se respeta sin sumarle otros conceptos. Los objetivos se ajustan aparte.</p><a href="https://pubmed.ncbi.nlm.nih.gov/2305711/">Fórmula de reposo</a> · <a href="https://www.fao.org/4/Y5686e/y5686e07.htm">Actividad</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC524030/">Termogénesis</a></details></details>
 <details class="card"><summary>Últimos 7 días</summary><div id="week"></div><small>Hidratos · proteínas · grasas, en gramos</small></details>
-<details class="card"><summary>Datos y privacidad</summary><a href="./?demo=1">Probar una semana sin modificar mi diario</a><p class="note">El diario se guarda en este dispositivo. Las fotos se guardan en miniatura. Los valores son aproximados. La búsqueda en línea envía la consulta o el código a Open Food Facts. El dictado puede usar el servicio de voz del navegador.</p><button class="wide" id="export">Exportar diario en CSV</button><button class="wide" id="demo">Cargar 7 días de ejemplo en días vacíos</button><button class="wide" id="refreshApp">Buscar actualización</button><small>NutritionPeaks 7.2 · <a href="https://world.openfoodfacts.org/">Open Food Facts</a> (ODbL)</small></details>
+<details class="card"><summary>Datos y privacidad</summary><a href="./?demo=1">Probar una semana sin modificar mi diario</a><p class="note">El diario se guarda en este dispositivo. Las fotos se guardan en miniatura. Los valores son aproximados. La búsqueda en línea envía la consulta o el código a Open Food Facts. El dictado puede usar el servicio de voz del navegador.</p><button class="wide" id="export">Exportar diario en CSV</button><button class="wide" id="demo">Cargar 7 días de ejemplo en días vacíos</button><button class="wide" id="refreshApp">Buscar actualización</button><small>NutritionPeaks 7.3 · <a href="https://world.openfoodfacts.org/">Open Food Facts</a> (ODbL)</small></details>
 <div role="status" id="toast"></div></main>
 <input hidden id="photo" type="file" accept="image/*" capture="environment"><input hidden id="scan" type="file" accept="image/*" capture="environment">
-<dialog id="profile"><form id="personal">
-<h2>Tu perfil</h2><p class="note">Personaliza el cálculo de gasto diario. Los datos se guardan en este dispositivo. Puedes usar el diario sin perfil.</p>
+<dialog id="profile"><form id="personal" novalidate>
+<div class="setupHead"><h2 id="setupTitle">Tu perfil</h2><span id="setupProgress" aria-live="polite">1 de 3</span></div>
+<div class="setupSteps" aria-hidden="true"><i></i><i></i><i></i></div>
+<section data-setup="0">
+<p class="note">Personaliza el cálculo de tu gasto diario. Tus datos se guardan en este dispositivo.</p>
 <div class="two"><label>Edad en años<input id="age" type="number" min="1" max="120" required></label><label>Peso (kg)<input id="weight" type="number" min="1" step="any" required></label></div>
 <label>Altura (cm)<input id="height" type="number" min="1" step="any" required></label>
 <label>Sexo para la fórmula<select id="sex"><option value="">Prefiero no indicarlo</option><option value="f">Mujer</option><option value="m">Hombre</option></select></label>
 <label>Actividad habitual, incluido el deporte<select id="level"><option value="1.5">Ligera · gran parte del día sentado</option><option value="1.8">Moderada · movimiento frecuente</option><option value="2.1">Alta · esfuerzo intenso habitual</option></select></label>
-<p class="hint">Estimación para adultos de 19 a 78 años. Sin el dato de sexo o fuera de ese intervalo puedes registrar comidas sin estimación automática.</p><p id="perror" role="status"></p>
-<button class="primary">Guardar perfil</button><button type="button" id="skip">Ahora no</button><button type="button" id="forget" hidden>Eliminar perfil</button></form></dialog>
+<p class="hint">Estimación para adultos de 19 a 78 años. Sin el dato de sexo o fuera de ese intervalo puedes registrar comidas sin estimación automática.</p>
+<button type="button" id="noPhysical">Continuar sin datos físicos</button><button type="button" id="forget" class="red" hidden>Eliminar datos físicos</button></section>
+<section data-setup="1" hidden>
+<p class="note">Elige cómo te gusta comer para adaptar las recetas.</p>
+<label>Tipo de alimentación<select id="setupDiet"><option value="">Sin preferencia por ahora</option><option value="all">Omnívora · variada</option><option value="veg">Vegetariana · huevos y lácteos</option><option value="plant">Vegana · vegetal</option><option value="fish">Pescetariana · incluye pescado</option><option value="custom">Personalizada · base vegetal</option></select></label>
+<label>Ingredientes que prefieres evitar<input id="setupAvoid" maxlength="180" placeholder="Ej. leche, tofu, aguacate"></label>
+<p class="hint">Separa los ingredientes con comas. El filtro por palabras no comprueba alergias ni trazas.</p>
+</section>
+<section data-setup="2" hidden>
+<p class="note">Ajustaremos las propuestas de comidas a tus sesiones y a su duración, horario e intensidad.</p>
+<label>¿Cómo quieres añadir tus entrenamientos?<select id="setupSource">
+<option value="keep">Conservar mi planificación actual</option><option value="manual">Crear mi semana habitual</option><option value="ics">Importar desde TrainingPeaks (.ics)</option><option value="later">Configurar más adelante</option>
+</select></label>
+<div id="setupManual" hidden><p class="hint">Añade una o varias sesiones en tus días de entrenamiento. La semana se repite; podrás modificar días concretos más adelante.</p><div id="setupWeek"></div><p class="hint">Los días sin sesiones se marcarán como descanso. Las sesiones de fechas específicas que ya hayas guardado tendrán prioridad.</p></div>
+<div id="setupImport" hidden><p class="note">En TrainingPeaks Premium, abre Settings → Calendar y obtén una copia .ics del calendario. Importa el archivo aquí para preparar tu menú. Los cambios posteriores requieren volver a importar.</p>
+<a href="https://app.trainingpeaks.com/" target="_blank" rel="noopener noreferrer">Abrir TrainingPeaks</a> · <a href="https://help.trainingpeaks.com/hc/en-us/articles/204072184-Sync-your-calendar" target="_blank" rel="noopener noreferrer">Ayuda del calendario</a>
+<label>Archivo de calendario<input type="file" id="setupICS" accept=".ics,text/calendar"></label>
+<p id="setupICSStatus" role="status" class="hint"></p><div id="setupICSRows"></div>
+<p class="hint">La conexión automática directa requiere acceso aprobado a la API de TrainingPeaks. No introduzcas aquí tu contraseña ni el enlace privado del calendario.</p></div>
+<p class="hint">Las recetas y raciones son propuestas editables, no objetivos de ingesta ni prescripciones. Ningún alimento se añade al diario sin tu confirmación.</p>
+</section>
+<p id="perror" role="alert"></p>
+<div class="row setupActions"><button type="button" id="setupBack" hidden>Atrás</button><button class="primary" id="setupNext" type="submit">Siguiente</button></div><button type="button" id="skip">Ahora no</button></form></dialog>
 <dialog id="settings"><div class="row"><h2>Objetivos del día</h2><button onclick="$('settings').close()">Cerrar</button></div><p class="note">Los valores iniciales son ejemplos editables.</p><div class="two"><label>Objetivo (kcal)<input type="number" id="goal" min="1"></label><label>Gasto total (kcal)<input type="number" id="expense" min="0" placeholder="Opcional"></label><label>Hidratos (g)<input type="number" id="tc" min="0"></label><label>Proteínas (g)<input type="number" id="tp" min="0"></label><label>Grasas (g)<input type="number" id="tf" min="0"></label></div><p id="balance"></p><button class="primary" id="apply">Guardar objetivos</button></dialog>
 <dialog id="panel"><div class="row"><h2 id="heading">Registrar alimento</h2><button id="closePanel">Cerrar</button></div>
 <label>Registrar en<select id="meal"><optgroup label="Comidas"><option>Desayuno</option><option value="Comida">Almuerzo</option><option>Cena</option><option>Snacks</option></optgroup><optgroup label="Entrenamiento"><option value="before">Antes del entrenamiento</option><option value="during">Durante el entrenamiento</option><option value="after">Después del entrenamiento</option></optgroup></select></label>
@@ -257,7 +290,7 @@ function timingOf(e){
 }
 const mealNames={Desayuno:'Desayuno',Comida:'Almuerzo',Cena:'Cena',Snacks:'Snacks',before:'Antes',during:'Durante',after:'Después'},timingGroups=['before','during','after'];
 function categoryOf(e){return timingOf(e)||e.meal}
-function categoryLabel(m,full=false){return mealNames[m]+(full&&timingGroups.includes(m)?' del entrenamiento':'')}
+function categoryLabel(m,full=false){return mealNames[m]+(full&&timingGroups.includes(m)?(m==='during'?' el entrenamiento':' del entrenamiento'):'')}
 for(const d of Object.values(db))for(const e of d.entries||[]){
  e.timing=timingOf(e);e.during=e.timing==='during';
  e.meal=({Almuerzo:'Comida','Media mañana':'Snacks',Merienda:'Snacks','Durante el entrenamiento':'Snacks'})[e.meal]||e.meal;
@@ -363,10 +396,103 @@ for(const id of ['photo','scan'])$(id).onchange=async()=>{
  }catch{tell('No se pudo abrir la imagen. Prueba con otra foto.')}finally{URL.revokeObjectURL(src)}};
 const profileKey=localKey('nutridiario-profile-1'),personalKeys=['age','weight','height','sex','level'];
 let profile=null;try{profile=JSON.parse(store6.getItem(profileKey))}catch{}
-function profileDialog(){if(profile&&profile.age)for(let k of personalKeys)$(k).value=profile[k];$('forget').hidden=!profile?.age;$('profile').showModal()}
-function writeProfile(p){try{store6.setItem(profileKey,JSON.stringify(p))}catch{$('perror').textContent='El navegador no permite guardar el perfil.';return}profile=p;$('profile').close();energy();updateFuel();drawMenus()}
-$('editProfile').onclick=profileDialog;$('skip').onclick=()=>{if(!profile)writeProfile({skip:true});else $('profile').close()};$('forget').onclick=()=>{if(confirm('¿Eliminar los datos del perfil y conservar el diario?')){$('personal').reset();writeProfile({skip:true})}};
-$('personal').onsubmit=e=>{e.preventDefault();let p=Object.fromEntries(personalKeys.map(k=>[k,$(k).value]));if(p.age>=19&&p.age<=78&&p.sex&&rest(p)<=0){$('perror').textContent='Comprueba peso y altura.';return}writeProfile(p)};
+let setupStep=0,setupPhysical=null,setupToken=0;
+const weekdays73=['Lunes','Martes','Miércoles','Jueves','Viernes','Sábado','Domingo'];
+function sessionsFor(day,p=plan){
+ return p.days?.[day]??p.routine?.[(new Date(day+'T12:00:00').getDay()+6)%7]
+}
+function setupView(step){
+ setupStep=step;$('setupTitle').textContent=['Tu perfil','Tu alimentación','Tus entrenamientos'][step];$('setupProgress').textContent=(step+1)+' de 3';
+ for(let section of $('personal').querySelectorAll('[data-setup]'))section.hidden=+section.dataset.setup!==step;
+ [...$('personal').querySelectorAll('.setupSteps i')].forEach((el,i)=>el.classList.toggle('done',i<=step));
+ $('setupBack').hidden=step===0;$('setupNext').textContent=step===2?'Guardar y ver mi menú':'Siguiente';$('perror').textContent='';$('profile').scrollTop=0
+}
+function setupWeek(){
+ const host=$('setupWeek');host.replaceChildren();
+ for(let [i,label] of weekdays73.entries()){
+  let box=make('details',host,null,'setupDay'),sum=make('summary',box),rows=make('div',box,null,'setupSessions');
+  const update=()=>{let n=rows.children.length;sum.textContent=label+' · '+(n?n+' '+(n===1?'sesión':'sesiones'):'Descanso')};
+  function add(row){let field=newField(rows,row);let remove=field.querySelector('button');if(remove)remove.addEventListener('click',update);update()}
+  for(let row of plan.routine?.[i]||[])add(row);
+  button('+ Añadir sesión',()=>add({type:'Sin definir',time:'',min:'',effort:'Sin definir'}),box,'wide');update()
+ }
+}
+function setupSourceView(){
+ let source=$('setupSource').value;$('setupManual').hidden=source!=='manual';$('setupImport').hidden=source!=='ics'
+}
+function profileDialog(){
+ $('personal').reset();setupPhysical=null;setupToken++;
+ if(profile?.age)for(let k of personalKeys)$(k).value=profile[k];
+ $('forget').hidden=!profile?.age;$('setupDiet').value=plan.diet||'';$('setupAvoid').value=plan.avoid||'';
+ $('setupSource').value=plan.routine||Object.keys(plan.days||{}).length?'keep':'later';
+ $('setupICSRows').replaceChildren();$('setupICSStatus').textContent='';setupWeek();setupSourceView();setupView(0);
+ if(!$('profile').open)$('profile').showModal()
+}
+function writeProfile(p){
+ try{store6.setItem(profileKey,JSON.stringify(p))}catch{$('perror').textContent='El navegador no permite guardar el perfil.';return}
+ profile=p;$('profile').close();load()
+}
+$('editProfile').onclick=profileDialog;
+$('skip').onclick=()=>{setupToken++;if(!profile)writeProfile({skip:true});else $('profile').close()};
+$('forget').onclick=()=>{if(confirm('¿Eliminar los datos físicos y conservar el diario y tu planificación?'))writeProfile({skip:true})};
+$('setupBack').onclick=()=>setupView(setupStep-1);
+$('noPhysical').onclick=()=>{setupPhysical=profile?.age?{...profile}:{skip:true};setupView(1)};
+$('setupSource').onchange=setupSourceView;
+$('setupICS').onchange=async e=>{
+ const file=e.target.files[0];if(!file)return;const token=++setupToken;e.target.value='';$('setupICSRows').replaceChildren();$('setupICSStatus').textContent='Leyendo calendario…';
+ try{
+  if(file.size>5000000)throw Error('Elige un archivo inferior a 5 MB.');
+  let events=parseICS(await file.text()).filter(x=>x.date>=today);
+  if(token!==setupToken)return;
+  if(!events.length)throw Error('No hay eventos con fecha actual o futura.');
+  if(events.length>150)throw Error('Usa un archivo con hasta 150 eventos futuros.');
+  for(let row of events)newField($('setupICSRows'),row,true);
+  $('setupICSStatus').textContent=events.length+' eventos. Marca las sesiones a incluir y confirma deporte, duración, hora e intensidad.'
+ }catch(err){if(token===setupToken)$('setupICSStatus').textContent=err.message}
+};
+function setupSave(){
+ let source=$('setupSource').value,diet=$('setupDiet').value,next=JSON.parse(JSON.stringify(plan)),rows=[];
+ try{
+  if(source==='manual'){
+   next.routine=[...$('setupWeek').querySelectorAll('.setupSessions')].map(list=>[...list.children].map(field=>{
+    let row=field.getRow();
+    if(row.type==='Sin definir'||row.effort==='Sin definir'){field.closest('details').open=true;throw Error('Indica el deporte y la intensidad de cada sesión.')}
+    delete row.date;return row
+   }).sort((a,b)=>a.time.localeCompare(b.time)));
+  }
+  if(source==='ics'){
+   rows=[...$('setupICSRows').children].map(field=>field.getRow()).filter(Boolean);
+   if(!rows.length)throw Error('Importa un calendario y selecciona al menos una sesión, o cambia el método.');
+   if(rows.some(r=>r.type==='Sin definir'))throw Error('Confirma el deporte de todas las sesiones seleccionadas.');
+   let days=[...new Set(rows.map(r=>r.date))];
+   if(days.some(k=>Object.hasOwn(next.days,k))&&!confirm('¿Sustituir las sesiones previstas de los días importados?'))return;
+   for(let day of days)next.days[day]=rows.filter(r=>r.date===day).sort((a,b)=>a.time.localeCompare(b.time));
+  }
+  next.diet=diet;next.avoid=$('setupAvoid').value.trim();next.weeks={};
+  if(source!=='keep'&&source!=='later')next.source=source;
+  const previous=store6.getItem(planKey);
+  try{
+   store6.setItem(planKey,JSON.stringify(next));store6.setItem(profileKey,JSON.stringify(setupPhysical??profile??{skip:true}))
+  }catch(err){
+   try{if(previous===null)store6.removeItem(planKey);else store6.setItem(planKey,previous)}catch{}
+   throw Error('No se pudo guardar el plan en este dispositivo. Revisa el almacenamiento.')
+  }
+  plan=next;profile=setupPhysical??profile??{skip:true};setupToken++;
+  $('diet').value=plan.diet;$('avoid').value=plan.avoid;
+  $('profile').close();load();
+  if(plan.diet){choosePlan();$('coach').scrollIntoView({block:'start'});toast(rows.length?rows.length+' sesiones importadas · menú preparado':'Plan nutricional preparado')}
+  else toast('Perfil guardado. Puedes elegir una dieta en Configurar mi plan.')
+ }catch(err){$('perror').textContent=err.message}
+}
+$('personal').onsubmit=e=>{
+ e.preventDefault();
+ if(setupStep===0){
+  for(const k of personalKeys)if(!$(k).reportValidity())return;
+  let p=Object.fromEntries(personalKeys.map(k=>[k,$(k).value]));
+  if(p.age>=19&&p.age<=78&&p.sex&&rest(p)<=0){$('perror').textContent='Comprueba peso y altura.';return}
+  setupPhysical=p;setupView(1)
+ }else if(setupStep===1)setupView(2);else setupSave()
+};
 function rest(p){return 10*p.weight+6.25*p.height-5*p.age+(p.sex==='m'?5:-161)}
 function energy(){energyView7();teamView7();
  let d=current(),p=profile,b=p?.sex&&p.age>=19&&p.age<=78?rest(p):0,food=totals(d.entries).k,tef=food*.10,mode=d.method||(d.expense!==''?'total':'estimate'),val=mode==='total'?d.expense:d.activity;
@@ -592,7 +718,7 @@ function newField(container,s,imported=false){
  let ok;if(imported){ok=field('Incluir esta sesión','ok',null,'checkbox');ok.checked=s.type!=='Sin definir'&&!!s.min&&!s.review;ok.style.cssText='width:24px;min-height:22px;vertical-align:middle;margin-left:12px';if(s.review)el.append('Verifica el huso horario o la recurrencia. Solo se muestra el evento explícito.')}
  field('Deporte','type',sports);field('Hora de inicio (opcional)','time',null,'time');let min=field('Duración en minutos','min',null,'number');min.min=1;min.max=1440;field('Intensidad','effort',intensities);
  if(!imported)button('Quitar sesión',()=>el.remove(),el,'red');
- el.getRow=()=>{if(ok&&!ok.checked)return null;if(!min.value||!min.checkValidity()){min.focus();throw Error('Indica los minutos de cada sesión seleccionada.')}let r={date:s.date};for(let x of el.querySelectorAll('[data-key]'))if(x.dataset.key!=='ok')r[x.dataset.key]=x.value;r.min=+r.min;return r};return el
+ el.getRow=()=>{if(ok&&!ok.checked)return null;if(!min.value||!min.checkValidity()){let detail=el.closest('details');if(detail)detail.open=true;min.focus();throw Error('Indica los minutos de cada sesión seleccionada.')}let r={date:s.date};for(let x of el.querySelectorAll('[data-key]'))if(x.dataset.key!=='ok')r[x.dataset.key]=x.value;r.min=+r.min;return r};return el
 }
 // Gram weights refer to the preparation state in the food catalogue.
 const recipeFoods=Object.fromEntries(foods.map((f,i)=>[i,f]));
@@ -638,7 +764,7 @@ function ingredient(id,qty){
 }
 function portions(day,label,key,seed){
  let diet=groups6[plan.diet]||groups6.plant,avoid=plan.avoid.split(',').map(x=>norm(x.trim())).filter(Boolean);
- let history=plan.servings||{},choices=[],templates=menus6[key],train=plan.days[day]||[],next=plan.days[shiftDate(day,1)]||[];
+ let history=plan.servings||{},choices=[],templates=menus6[key],train=sessionsFor(day)||[],next=sessionsFor(shiftDate(day,1))||[];
  let demanding=xs=>xs.reduce((s,x)=>s+x.min,0)>=90||xs.some(x=>x.effort==='Intensa');
  let high=demanding(train)||label==='Cena'&&demanding(next);
  for(let i=0;i<templates.length;i++){
@@ -672,7 +798,7 @@ function list6(days){
 function foodGroup(id){return id===3||id>=11&&id<=34?'Frutas y verduras':[0,1,6,39,40,41,42,43,44,45].includes(id)?'Pan y cereales':[4,5,7,8,9,35,36,53,55,58,60,62,63,64,65,66,67].includes(id)?'Proteínas y refrigerados':'Despensa'}
 function macroLine(t){return Math.round(t.k)+' kcal · '+fmt6(t.c)+' g HC · '+fmt6(t.p)+' g proteínas · '+fmt6(t.f)+' g grasas'}
 function dayMenu(day){
- let sessions=plan.days[day],list=sessions||[],tomorrow=plan.days[shiftDate(day,1)]||[],long=a=>a.some(x=>x.min>=90||x.effort==='Intensa')||a.reduce((s,x)=>s+x.min,0)>=100;
+ let sessions=sessionsFor(day),list=sessions||[],tomorrow=sessionsFor(shiftDate(day,1))||[],long=a=>a.some(x=>x.min>=90||x.effort==='Intensa')||a.reduce((s,x)=>s+x.min,0)>=100;
  let seed=Math.floor(Date.parse(day)/86400000)+(list.length?1:0)+(long(list)?2:0)+(long(tomorrow)?1:0),swaps=plan.swaps[day]||{},menu=[],adult=profile?.age>=19&&profile.age<=78;
  function meal(label,key,delta,extra=''){let r=portions(day,label,key,seed+delta);r.extra=extra;menu.push(r)}
  meal('Desayuno','breakfast',0);meal('Almuerzo','main',1);meal('Cena','main',4);meal('Snacks','snack',3);
@@ -693,7 +819,7 @@ function dayMenu(day){
  return menu
 }
 function sessionTitle(day){
- let rows=plan.days[day];return !rows?'Sin planificación · menú base':!rows.length?'Descanso':rows.map(x=>(x.time||'Sin hora')+' · '+x.type+' · '+x.min+' min').join(' / ')
+ let rows=sessionsFor(day);return !rows?'Sin planificación · menú base':!rows.length?'Descanso':rows.map(x=>(x.time||'Sin hora')+' · '+x.type+' · '+x.min+' min').join(' / ')
 }
 function savePlan(){if(writeLocal(planKey,plan))return true;plan=readLocal(planKey,{diet:'',avoid:'',days:{},weeks:{},swaps:{}});return false}
 const make=(tag,parent,text,cls)=>{let x=document.createElement(tag);if(cls)x.className=cls;if(text!=null)x.textContent=text;parent.append(x);return x};
@@ -701,6 +827,7 @@ let activePane='menu',visibleWeek={};
 function pane(which){activePane=which;for(let b of document.querySelectorAll('[data-pane]')){let yes=b.dataset.pane===which;b.setAttribute('aria-pressed',String(yes));$(b.dataset.pane+'Pane').hidden=!yes}}
 for(let b of document.querySelectorAll('[data-pane]'))b.onclick=()=>{pane(b.dataset.pane);if(activePane==='menu')$('dayPlan').open=true};
 function choosePlan(){pane('menu');$('dayPlan').open=true}
+$('configure73').onclick=profileDialog;$('openTodayMenu').onclick=()=>{if(!plan.diet)return profileDialog();choosePlan();$('coach').scrollIntoView({block:'start'})};
 function change6(fn){fn();plan.weeks={};let result=savePlan();drawMenus();return result}
 function log6(day,r){
  if(day>date(new Date()))return toast('Solo puedes registrar comidas de hoy o anteriores.');
@@ -738,7 +865,7 @@ function graph6(days,d){
  let scale=Math.max(1,...days.flatMap(k=>[visibleWeek[k].goal.k,visibleWeek[k].real.k]));$('strip').replaceChildren();
  for(let [i,k] of days.entries()){let v=visibleWeek[k],b=button('',()=>jump(k),$('strip'));make('span',b,['L','M','X','J','V','S','D'][i]);b.append(k.slice(-2));let bars=make('div',b,null,'bars');
  for(let n of [v.goal.k,v.real.k])make('i',bars).style.height=n?Math.max(3,Math.round(n/scale*35))+'px':'0px';
- make('i',b,null,'sportDot'+(plan.days[k]?.length?'':' empty'));b.setAttribute('aria-label',prettyDay(k)+' · '+sessionTitle(k)+' · '+Math.round(v.goal.k)+' kcal previstas · '+(v.count?Math.round(v.real.k)+' kcal registradas':'sin registros'));b.setAttribute('aria-pressed',String(k===d))}
+ make('i',b,null,'sportDot'+(sessionsFor(k)?.length?'':' empty'));b.setAttribute('aria-label',prettyDay(k)+' · '+sessionTitle(k)+' · '+Math.round(v.goal.k)+' kcal previstas · '+(v.count?Math.round(v.real.k)+' kcal registradas':'sin registros'));b.setAttribute('aria-pressed',String(k===d))}
 }
 function compare6(days,d){
  let el=$('comparison');el.replaceChildren();let v=visibleWeek[d];
@@ -782,7 +909,7 @@ function drawMenus(){
  graph6(days,d);compare6(days,d);shop6();
  let v=visibleWeek[d];$('brief').replaceChildren();
  if(v.has){make('strong',$('brief'),Math.round(v.goal.k)+' kcal '+(v.missing?'· plan parcial':'previstas'));make('p',$('brief'),fmt6(v.goal.c)+' g HC · '+fmt6(v.goal.p)+' g proteínas · '+fmt6(v.goal.f)+' g grasas');if(v.missing)make('p',$('brief'),'Revisa las recetas sin ingredientes compatibles.','notice')}
- $('agenda').textContent=sessionTitle(d);showMenu($('todayPlan'),d,true);$('fullWeek').replaceChildren();$('sharePlan').hidden=!plan.diet;
+ $('openTodayMenu').textContent=d===today?'Mi menú de hoy':'Mi menú del día';$('agenda').textContent=sessionTitle(d);showMenu($('todayPlan'),d,true);$('fullWeek').replaceChildren();$('sharePlan').hidden=!plan.diet;
  for(let k of days){let details=make('details',$('fullWeek'));make('summary',details,prettyDay(k)+' · '+sessionTitle(k));let body=make('div',details);showMenu(body,k,false)}
 }
 function rollSunday(){
@@ -793,7 +920,7 @@ function coachRefresh(){
  rollSunday();let d=$('day').value,start=mondayKey(d),end=shiftDate(start,6);
  $('period').textContent=prettyDay(start)+' – '+prettyDay(end);$('strip').replaceChildren();
  $('weekInfo').textContent=plan.diet?'La semana se prepara al abrir la app el domingo o en la primera apertura posterior. Se actualiza al cambiar sesiones. Las propuestas no se anotan como consumidas.':'Selecciona tus preferencias en Perfiles.';
- $('scheduleMsg').textContent='';$('sessions').replaceChildren();for(let x of plan.days[d]||[])newField($('sessions'),x);drawMenus()
+ $('scheduleMsg').textContent='';$('sessions').replaceChildren();for(let x of sessionsFor(d)||[])newField($('sessions'),x);drawMenus()
 }
 function jump(k){$('day').value=k;load()}
 function switchTo(id){if(writeLocal(activeKey,id))location.reload()}
@@ -840,7 +967,7 @@ function teamView7(){
  let k=$('day').value,days=inWeek(shiftDate(k,-6));
  for(let a of roster){
  let key=s=>a.id==='me'?s:s+'-'+a.id,data=a===who?db:readLocal(key('nutridiario-v1'),{}),p=a===who?plan:readLocal(key('nd-plan5'),{}),goal=a===who?race:readLocal(key('nutri-race-v1'),null);
- let logged=days.filter(x=>data[x]?.entries?.length),min=days.flatMap(x=>p.days?.[x]||[]).reduce((s,x)=>s+Number(x.min||0),0),tr=days.map(x=>data[x]?.trial).filter(t=>t?.gut),box=make('div',el,null,'box7');
+ let logged=days.filter(x=>data[x]?.entries?.length),min=days.flatMap(x=>sessionsFor(x,p)||[]).reduce((s,x)=>s+Number(x.min||0),0),tr=days.map(x=>data[x]?.trial).filter(t=>t?.gut),box=make('div',el,null,'box7');
  make('strong',box,a.name);make('p',box,logged.length+'/7 días anotados · '+min+' min previstos');
  if(logged.length)make('p',box,'Media de HC anotados · '+fmt6(logged.reduce((s,x)=>s+totals(data[x].entries).c,0)/logged.length)+' g/día (incluye días parciales)');
  make('p',box,signal7(data,k,date(new Date())).label+' · '+tr.length+' ensayos · '+tr.filter(t=>t.gut!=='good').length+' con molestias');
