@@ -3,7 +3,7 @@
 <style>
 *{box-sizing:border-box}body{margin:0;background:#f4f8ff;color:#101e54;font:16px/1.4 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}main{max-width:570px;margin:auto;padding:max(15px,env(safe-area-inset-top)) 16px 40px}button,input,select{font:inherit;color:inherit;min-height:46px;border:0;border-radius:15px;min-width:0}button,summary{cursor:pointer}button{background:#e2edff;font-weight:650;padding:10px 14px;touch-action:manipulation}button:active{transform:scale(.97)}button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #0079ff}h1,h2,h3,p{margin:0}h1{font-size:23px;letter-spacing:-.9px}h2{font-size:19px;letter-spacing:-.45px;margin:20px 0 11px}h3{font-size:17px}small,.hint{color:#435577;font-size:14px}.row,header,.dates,.line{display:flex;align-items:center;justify-content:space-between;gap:8px}header img{border-radius:11px;width:35px}header button,.dates button{background:transparent;font-size:22px;min-width:44px;padding:5px}.dates{margin:5px 0 10px}.dates input{width:100%;text-align:center;background:transparent;font-weight:650}.hero{background:#0000b9;color:white;border-radius:25px;padding:19px 18px 21px}.hero strong{font-size:34px;letter-spacing:-1px}.hero small{color:#ecfaff}.ring{display:grid;place-items:center;width:64px;height:64px;border-radius:50%;background:conic-gradient(#31f6fb var(--v),#ffffff26 0)}.ring b{display:grid;place-items:center;background:#0000b9;width:53px;height:53px;border-radius:50%;font-size:14px}.mac{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:18px}.mac b{display:block;font-size:18px}.track{height:7px;background:#ffffff25;overflow:hidden;border-radius:8px;margin:6px 0}.track i{display:block;height:100%;border-radius:inherit}.mac small{font-size:13px}.tiles{display:grid;grid-template-columns:repeat(4,1fr);gap:6px}.tiles button{background:none;padding:0;display:flex;align-items:center;flex-direction:column;gap:8px;font-size:14px;line-height:1.2}.tiles span{display:grid;place-items:center;width:min(18vw,82px);aspect-ratio:1;border-radius:27%;box-shadow:inset 0 -3px 0 #00000008}.tiles svg{width:53%;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}.card,.list button{background:white;border-radius:20px;padding:14px;margin:9px 0}.line{width:100%;background:white;text-align:left;padding:3px 0}.line b{flex:1}.plus{font-size:24px;border-radius:50%;width:35px;text-align:center;background:#e2edff}.entry{width:100%;background:#eef5ff;text-align:left;margin-top:7px;overflow-wrap:anywhere}.entry img{width:54px;height:54px;object-fit:cover;border-radius:10px;float:left;margin-right:10px}summary{font-weight:bold;padding:10px 0}dialog{border:none;border-radius:25px;color:inherit;max-height:92dvh;background:#fff;width:min(95vw,500px);padding:18px;overscroll-behavior:contain}dialog::backdrop{background:#00104788}dialog h2{margin:0}dialog button,.wide{width:100%;margin:5px 0}.row button{width:auto}.primary{background:#0009ed;color:white}.red{color:#99362b;background:#ffede8}input,select{width:100%;border:1px solid #b6c8e8;padding:10px;background:white;margin:4px 0}label{display:block;font-size:15px;font-weight:600;margin:9px 0}input,select{font-size:17px}.two{display:grid;grid-template-columns:1fr 1fr;gap:0 12px}.list button{display:block;text-align:left;padding:12px;background:#eef5ff;margin:6px 0}.list small{display:block}.note{font-size:15px;margin:8px 0;color:#435577}#preview{max-height:150px;max-width:100%;border-radius:14px}#msg{color:#75451d}#toast:not(:empty){position:fixed;bottom:30px;left:50%;transform:translateX(-50%);background:#0000b9;color:white;padding:13px 20px;width:max-content;max-width:90vw;border-radius:18px;z-index:5}#week button{width:100%;margin:3px 0;text-align:left}#suggest{max-height:34vh;overflow:auto}#portion{background:#d2fbff;padding:11px;border-radius:15px;margin:10px 0}#unitBtns button{flex:1}#unitBtns [aria-pressed=true]{background:#0000b9;color:white}#name{font-weight:bold}#steps input{text-align:center}#steps button{min-width:47px;font-size:22px}.tiles button{overflow-wrap:anywhere} [hidden]{display:none!important}@media(max-width:355px){.tiles{grid-template-columns:repeat(2,1fr);row-gap:12px}.hero{padding:14px}.mac{gap:4px}.mac b{font-size:16px}}@media(prefers-reduced-motion:reduce){button:active{transform:none}}
 textarea{width:100%;font:inherit;border:1px solid #b6c8e8;border-radius:12px;padding:10px;color:inherit}#tpRows{max-height:210px;overflow:auto;font-size:14px}#tpRows p{padding:7px 0;border-bottom:1px solid #eee}#usual button,#memory button{background:#d2fbff;text-align:left}#predictions button{background:#e2edff}#picture{padding:10px;background:#eef5ff;border-radius:16px}#picture img{display:block;margin:auto}#picture button{font-size:15px}#picture summary{font-size:14px}#sport h3{margin-top:14px}#sport a{color:#0009ed}#tpStatus{font-size:14px}#report{border-left:3px solid #0079ff;padding-left:12px}a{overflow-wrap:anywhere}#fuel h3{margin-top:16px}#foodRange{font-size:15px}#fuel summary{line-height:1.55}#trialMsg{color:#0000b9;margin-top:8px}#trials{max-height:250px;overflow:auto}#coach{padding:14px}#coach h2{margin:12px 0}#coach select{flex:1;min-width:0}#coach .row button{font-size:14px;padding:8px 11px}#coach details{border-top:1px solid #dce6fa;margin-top:8px}#coach summary{min-height:44px;font-size:15px}#coach p{margin:9px 0}#strip{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px;margin:10px 0}#strip button{padding:5px 0;background:#eef5ff;font-size:14px;border-radius:12px}#strip button span{display:block;font-size:12px}#strip button[aria-pressed=true]{color:white;background:#0009ed}#strip button i{display:block;width:6px;height:6px;background:#00a6bc;margin:4px auto;border-radius:50%}#strip button i.empty{background:transparent}#agenda{font-size:15px;background:#d2fbff;border-radius:12px;padding:10px}#sessions fieldset,#icsPreview fieldset{margin:10px 0;padding:10px;border:1px solid #b6c8e8;border-radius:14px;min-width:0}#coach input{min-width:0;max-width:100%}#coach fieldset legend{overflow-wrap:anywhere;max-width:100%}#coach h3{margin-top:16px}#coach .plate{display:flex;align-items:center;justify-content:space-between;gap:6px;border-bottom:1px solid #dce6fa;padding:10px 0;font-size:15px}#coach .plate strong{display:block}#coach .plate button{font-size:13px;padding:8px}#icsPreview{max-height:52vh;overflow:auto}#coach #period{font-size:15px}#coach #icsMsg,#coach #scheduleMsg{color:#804214}#coach #weekInfo{font-size:13px}#newAthlete{border-top:1px solid #dce6fa;margin-top:10px}
-body{background:#f4f8ff}header h1{font-size:clamp(20px,5.6vw,24px)}header h1:after{content:'7.5';font-size:12px;letter-spacing:0;background:#31f6fb;border-radius:20px;padding:4px 8px;vertical-align:middle;margin-left:9px}
+body{background:#f4f8ff}header h1{font-size:clamp(20px,5.6vw,24px)}header h1:after{content:'8.0';font-size:12px;letter-spacing:0;background:#31f6fb;border-radius:20px;padding:4px 8px;vertical-align:middle;margin-left:9px}
 #coach{box-shadow:0 6px 26px #0027cc0a;padding:16px;border-radius:24px}
 #vnav{display:flex;gap:4px;background:#e2edff;border-radius:16px;margin:12px 0;padding:4px}
 #vnav button{flex:1;background:transparent;font-size:15px;padding:7px 3px;border-radius:13px}
@@ -85,18 +85,18 @@ main{padding-bottom:max(30px,env(safe-area-inset-bottom))}
 .plannedEnergy{display:grid;gap:3px;background:#eef5ff;border:1px solid #dce6fa;border-radius:14px;padding:12px;margin:8px 0}.plannedEnergy strong{font-size:23px;color:#0000b9}.plannedEnergy small{font-size:13px;color:#435577}
 
 .catalog-tools{display:flex;gap:8px;align-items:center;margin:8px 0}.catalog-tools label{flex:1;margin:0}.catalog-tools select{width:100%}.catalog-note{color:#405a80;font-size:12px;line-height:1.4;margin:8px 0}.catalog-row{display:flex;align-items:baseline;justify-content:space-between;gap:10px;padding:8px 0;border-bottom:1px solid #e4ecfc}.catalog-row b{font-size:14px;white-space:nowrap}.catalog-row small{color:#526789;display:block;font-size:11px}.microGrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}.microGrid label{font-size:12px;margin:2px 0}.microGrid input{padding:9px;min-width:0}.microGrid output{display:block;color:#385778;font-size:11px}.sourceBox{border:1px solid #d5e4ff;background:#f2f7ff;border-radius:12px;padding:10px;margin:8px 0;overflow-wrap:anywhere}.sourceBox small{display:block}.portionChoices{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}.portionChoices button{font-size:12px;min-height:44px;padding:8px 10px}.list button small{white-space:normal}.catalog-more{margin-top:8px}.catalog-more button{margin-top:3px}
-</style></head><body><main><div id="demoBanner" hidden style="background:#d2fbff;border-radius:16px;padding:13px;margin:0 0 14px"><b>Semana de prueba</b><p style="font-size:14px">Datos ficticios. Los cambios se descartan al recargar.</p><a href="./" style="color:#0000b9;font-weight:bold">Salir de la demo</a></div>
+</style><link rel="stylesheet" href="style80.css"></head><body><main><div id="demoBanner" hidden style="background:#d2fbff;border-radius:16px;padding:13px;margin:0 0 14px"><b>Semana de prueba</b><p style="font-size:14px">Datos ficticios. Los cambios se descartan al recargar.</p><a href="./" style="color:#0000b9;font-weight:bold">Salir de la demo</a></div>
 <header><div class="row"><img alt="NP" src="np-180.png"><h1>NutritionPeaks</h1></div><button id="options" aria-label="Ajustar objetivos">⚙︎</button></header>
 <div class="dates"><button aria-label="Día anterior" id="prev">‹</button><input id="day" type="date" aria-label="Fecha del diario"><button id="next" aria-label="Día siguiente">›</button></div>
 <section class="hero"><div class="row"><div><small>Energía registrada</small><div><strong id="total">0</strong> <small id="target"></small></div></div><div class="ring" id="ring"><b id="percent"></b></div></div><div id="macros" class="mac"></div></section>
+<h2 class="quickTitle">Registrar</h2><div class="tiles quickTiles">
+<button id="searchBtn" aria-label="Registrar alimento"><span style="background:#31f6fb"><svg viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="M15 15l6 6M7 10h6M10 7v6"/></svg></span>Buscar</button>
+<button id="picBtn" aria-label="Fotografiar alimento"><span style="background:#0048e8;color:#ffffff"><svg viewBox="0 0 24 24"><path d="M3 6h4l2-3h6l2 3h4q1 0 1 2v10q0 2-2 2H4q-2 0-2-2V8q0-2 1-2Z"/><circle cx="12" cy="13" r="4"/></svg></span>Foto</button>
+<button id="barBtn" aria-label="Código de barras"><span style="background:#aadcff;color:#071b6a"><svg viewBox="0 0 24 24"><path d="M2 7V3h4m12 0h4v4M2 17v4h4m12 0h4v-4M5 7v10M8 7v10M12 7v10M14 7v10M19 7v10"/></svg></span>Código</button>
+<button id="voiceBtn" aria-label="Buscar por voz"><span style="background:#0000b9;color:#ffffff"><svg viewBox="0 0 24 24"><rect x="9" y="2" width="6" height="13" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v4M9 22h6"/></svg></span>Voz</button></div>
 <section id="dailyMeals" aria-labelledby="mealsTitle"><h2 id="mealsTitle">Mis comidas</h2><div id="mealGrid" class="diaryGrid"></div></section>
-<section id="trainingNutrition" aria-labelledby="trainingTitle"><h2 id="trainingTitle">Entrenamiento</h2><div id="trainingGrid" class="diaryGrid trainingGrid"></div></section>
-<h2 class="quickTitle">Registro rápido</h2><div class="tiles quickTiles">
-<button id="searchBtn"><span style="background:#31f6fb"><svg viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="M15 15l6 6M7 10h6M10 7v6"/></svg></span>Registrar<br>alimento</button>
-<button id="picBtn"><span style="background:#0048e8;color:#ffffff"><svg viewBox="0 0 24 24"><path d="M3 6h4l2-3h6l2 3h4q1 0 1 2v10q0 2-2 2H4q-2 0-2-2V8q0-2 1-2Z"/><circle cx="12" cy="13" r="4"/></svg></span>Fotografiar<br>alimento</button>
-<button id="barBtn"><span style="background:#aadcff;color:#071b6a"><svg viewBox="0 0 24 24"><path d="M2 7V3h4m12 0h4v4M2 17v4h4m12 0h4v-4M5 7v10M8 7v10M12 7v10M14 7v10M19 7v10"/></svg></span>Código<br>de barras</button>
-<button id="voiceBtn"><span style="background:#0000b9;color:#ffffff"><svg viewBox="0 0 24 24"><rect x="9" y="2" width="6" height="13" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v4M9 22h6"/></svg></span>Buscar<br>por voz</button></div>
-<div class="row planAccess"><button class="primary" id="openTodayMenu">Mi menú de hoy</button><button id="configure73">Configurar mi plan</button></div>
+<section id="trainingNutrition" aria-labelledby="trainingTitle"><h2 id="trainingTitle">Nutrición del entrenamiento</h2><div id="trainingGrid" class="diaryGrid trainingGrid"></div></section>
+<button class="connectionBanner" id="openConnections"><span class="connDot"></span><span><b>Conexiones deportivas</b><small id="connectionSummary">Configura tus fuentes de actividad</small></span><span aria-hidden="true">›</span></button><div class="row planAccess"><button class="primary" id="openTodayMenu">Mi menú de hoy</button><button id="configure73">Configurar mi plan</button></div>
 <section id="coach" class="card">
 <div class="row"><label for="athlete">Perfil</label><select id="athlete" aria-label="Perfil activo"></select><button id="manage">Perfiles</button></div>
 <details id="team"><summary>Preferencias y deportistas</summary>
@@ -139,7 +139,7 @@ main{padding-bottom:max(30px,env(safe-area-inset-bottom))}
 <textarea hidden readonly id="shopFallback" aria-label="Pendientes para copiar"></textarea></div>
 <p id="weekInfo" class="hint"></p><details><summary>Cómo se calculan las raciones</summary><p class="hint">Las cantidades de partida son ejemplos, no objetivos de ingesta. En perfiles adultos las kcal de entrenamiento previstas aumentan ligeramente la ración de ejemplo del primer ingrediente del desayuno y las comidas principales: hasta un 30 % de ajuste ilustrativo (kcal previstas ÷ 5000, si supera el ajuste habitual por duración/intensidad). El ajuste habitual de 15 % se conserva para sesiones exigentes y la cena de la víspera. Son reglas de presentación editables, no cálculos de necesidades ni límites de ingesta. El gasto previsto no se divide entre 4 para calcular hidratos: también se usan grasas como combustible. Ajusta las raciones para cubrir las necesidades individuales.</p><p class="hint">Tus cantidades guardadas tienen prioridad. Recordarlas cambia otras propuestas del mismo tipo en este perfil, incluidas las de fechas anteriores sin ración propia. Los registros del diario no cambian. Las kcal del menú son la suma de ingredientes, independiente de tu objetivo diario. Las tomas opcionales solo cuentan cuando las seleccionas.</p></details></section>
 <section id="s7" class="card">
-<div class="row"><h2>Resistencia</h2><strong style="color:#0000b9">7.5</strong></div>
+<div class="row"><h2>Resistencia</h2><strong style="color:#0000b9">8.0</strong></div>
 <div class="access7"><button id="goGut">Ensayos</button><button id="goRace">Competición</button><button id="goTeam">Equipo</button></div>
 <details id="energy7"><summary id="status7">Balance de energía</summary>
 <p id="reason7"></p>
@@ -209,8 +209,9 @@ main{padding-bottom:max(30px,env(safe-area-inset-bottom))}
 <details><summary>Cómo se calcula</summary><p class="note">Mifflin–St Jeor estima el gasto en reposo, una aproximación al basal. Usamos factores orientativos de actividad de 1,5, 1,8 o 2,1. El total habitual ya incluye la digestión. Reservamos un 10 % del total para estimar la parte de actividad y sustituimos esa reserva por un 10 % de la ingesta anotada. Con el día incompleto puede quedar corto.</p><p class="note">La energía activa sustituye toda la actividad estimada. Si solo aportas entrenamientos se muestra un subtotal sin el resto de movimientos. El gasto total del dispositivo se respeta sin sumarle otros conceptos. Los objetivos se ajustan aparte.</p><a href="https://pubmed.ncbi.nlm.nih.gov/2305711/">Fórmula de reposo</a> · <a href="https://www.fao.org/4/Y5686e/y5686e07.htm">Actividad</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC524030/">Termogénesis</a></details></details>
 <details class="card" id="microDay"><summary>Vitaminas, minerales y fibra del día</summary><p class="note" id="microCoverage"></p><div id="microTotals"></div><p class="hint">Totales de los alimentos con datos. Un dato ausente no equivale a cero. No se diagnostican déficits ni se fijan límites.</p></details>
 <details class="card"><summary>Últimos 7 días</summary><div id="week"></div><small>Hidratos · proteínas · grasas, en gramos</small></details>
-<details class="card"><summary>Datos y privacidad</summary><a href="./?demo=1">Probar una semana sin modificar mi diario</a><p class="note">El diario se guarda en este dispositivo. Las fotos se guardan en miniatura. Los valores son aproximados. Las fichas oficiales se descargan sin enviar términos de búsqueda; la búsqueda de productos o códigos de barras envía la consulta a Open Food Facts. El dictado puede usar el servicio de voz del navegador.</p><button class="wide" id="export">Exportar diario en CSV</button><button class="wide" id="demo">Cargar 7 días de ejemplo en días vacíos</button><button class="wide" id="refreshApp">Buscar actualización</button><details><summary>Catálogos y licencias</summary><div id="catalogSources"></div><p class="note">Fuentes consultables por separado: <a href="https://www.bedca.net/bdpub/index.php">BEDCA (España)</a>, <a href="https://ciqual.anses.fr/">Anses Ciqual 2025</a>, <a href="https://frida.fooddata.dk/">Frida (Dinamarca)</a>, <a href="https://fineli.fi/">Fineli (Finlandia)</a>. No se han importado esas cuatro bases. <a href="https://github.com/google-research-datasets/Nutrition5k">Nutrition5k</a> es una referencia de investigación visual, no un modelo integrado.</p><p class="hint">Los catálogos se descargan desde NutritionPeaks, sin enviar la consulta al exterior. Open Food Facts solo se consulta cuando pulsas su botón o buscas un código de barras. Las fotos no se envían a los catálogos.</p></details><small>NutritionPeaks 7.5</small></details>
+<details class="card"><summary>Datos y privacidad</summary><a href="./?demo=1">Probar una semana sin modificar mi diario</a><p class="note">El diario se guarda en este dispositivo. Las fotos se guardan en miniatura. Los valores son aproximados. Las fichas oficiales se descargan sin enviar términos de búsqueda; la búsqueda de productos o códigos de barras envía la consulta a Open Food Facts. El dictado puede usar el servicio de voz del navegador.</p><button class="wide" id="export">Exportar diario en CSV</button><button class="wide" id="demo">Cargar 7 días de ejemplo en días vacíos</button><button class="wide" id="refreshApp">Buscar actualización</button><details><summary>Catálogos y licencias</summary><div id="catalogSources"></div><p class="note">Fuentes consultables por separado: <a href="https://www.bedca.net/bdpub/index.php">BEDCA (España)</a>, <a href="https://ciqual.anses.fr/">Anses Ciqual 2025</a>, <a href="https://frida.fooddata.dk/">Frida (Dinamarca)</a>, <a href="https://fineli.fi/">Fineli (Finlandia)</a>. No se han importado esas cuatro bases. <a href="https://github.com/google-research-datasets/Nutrition5k">Nutrition5k</a> es una referencia de investigación visual, no un modelo integrado.</p><p class="hint">Los catálogos se descargan desde NutritionPeaks, sin enviar la consulta al exterior. Open Food Facts se consulta al buscar en línea, por código de barras o al solicitar la foto de un producto comercial seleccionado (solo código EAN). Las ilustraciones de alimentos genéricos no representan la marca exacta. Las fotos no se envían a los catálogos.</p></details><small>NutritionPeaks 8.0</small></details>
 <div role="status" id="toast"></div></main>
+<nav class="bottomNav" aria-label="Navegación principal"><button id="navDiary" aria-current="page"><span class="navSymbol">▤</span>Diario</button><button id="navPlan"><span class="navSymbol">▦</span>Plan</button><button id="navProfile"><span class="navSymbol">◎</span>Perfil</button></nav>
 <input hidden id="photo" type="file" accept="image/*" capture="environment"><input hidden id="scan" type="file" accept="image/*" capture="environment">
 <dialog id="profile"><form id="personal" novalidate>
 <div class="setupHead"><h2 id="setupTitle">Tu perfil</h2><span id="setupProgress" aria-live="polite">1 de 3</span></div>
@@ -231,8 +232,8 @@ main{padding-bottom:max(30px,env(safe-area-inset-bottom))}
 </section>
 <section data-setup="2" hidden>
 <p class="note">Ajustaremos las propuestas de comidas a tus sesiones, sus kcal previstas, duración, horario e intensidad.</p>
-<label>¿Cómo quieres añadir tus entrenamientos?<select id="setupSource">
-<option value="keep">Conservar mi planificación actual</option><option value="manual">Crear mi semana habitual</option><option value="ics">Importar desde TrainingPeaks (.ics, CSV o JSON)</option><option value="later">Configurar más adelante</option>
+<label>¿Cómo quieres añadir tus entrenamientos previstos?<select id="setupSource">
+<option value="keep">Conservar mi planificación actual</option><option value="manual">Crear mi semana habitual</option><option value="ics">Importar desde TrainingPeaks (.ics, CSV o JSON)</option><option value="later">Conectar mis fuentes después de guardar</option>
 </select></label>
 <div id="setupManual" hidden><p class="hint">Añade una o varias sesiones en tus días de entrenamiento. La semana se repite; podrás modificar días concretos más adelante.</p><div id="setupWeek"></div><p class="hint">Los días sin sesiones se marcarán como descanso. Las sesiones de fechas específicas que ya hayas guardado tendrán prioridad.</p></div>
 <div id="setupImport" hidden><p class="note">Importa una copia del calendario .ics o un CSV/JSON de sesiones previstas. Solo se guardan las kcal previstas y los datos mínimos de horario, deporte y duración. Si faltan kcal, introdúcelas en la revisión. Repite la importación si cambia tu planificación.</p>
@@ -245,19 +246,49 @@ main{padding-bottom:max(30px,env(safe-area-inset-bottom))}
 </section>
 <p id="perror" role="alert"></p>
 <div class="row setupActions"><button type="button" id="setupBack" hidden>Atrás</button><button class="primary" id="setupNext" type="submit">Siguiente</button></div><button type="button" id="skip">Ahora no</button></form></dialog>
+<dialog id="connections" aria-labelledby="connectionsTitle">
+ <div class="row"><h2 id="connectionsTitle">Conecta tus entrenamientos</h2><button id="closeConnections" type="button" aria-label="Cerrar conexiones">Cerrar</button></div>
+ <p class="note">Elige tus fuentes. Solo se guardan los datos necesarios para la nutrición. No pedimos contraseñas ni claves API.</p>
+ <section class="syncCard">
+  <h3>TrainingPeaks o Garmin · planificación</h3><div id="tpConnState" class="syncStatus">Sin importar</div>
+  <small>Selecciona un calendario de entrenamiento. TrainingPeaks Premium ofrece hasta 14 días futuros; Garmin permite compartir su calendario de sesiones previsto por separado.</small>
+  <details id="tpHow"><summary>Configurar mi calendario en iPhone</summary>
+   <ol class="note"><li>Abre TrainingPeaks → Settings → Account → Calendar y copia el enlace webcal privado.</li><li>En Atajos de iPhone crea «NP Calendario». Añade URL (tu enlace, cambiando webcal:// por https://), Obtener contenido de URL (GET) y Guardar archivo. Guarda el resultado con extensión .ics en Archivos. También puedes suscribirte en Calendario de Apple.</li><li>Ejecuta el atajo cada vez que quieras actualizar la planificación. Selecciona aquí el archivo. No compartas el enlace privado. No se guarda en NutritionPeaks.</li></ol>
+   <a href="https://help.trainingpeaks.com/hc/en-us/articles/204072184-Sync-your-calendar" target="_blank" rel="noopener noreferrer">Guía oficial de TrainingPeaks ↗</a>
+  </details>
+  <details><summary>Alternativa: calendario de Garmin Connect</summary><ol class="note"><li>En TrainingPeaks, vincula Garmin Connect y activa únicamente Workouts (sesiones estructuradas previstas). Las sesiones elegibles de los siguientes 15 días se envían a Garmin.</li><li>En Garmin Connect web → Calendario → menú de tres puntos → Publicar calendario. El enlace da acceso a sesiones y eventos a quien lo conozca; consérvalo privado. No se publican actividades realizadas, notas ni peso.</li><li>Abre el enlace en tu navegador para descargar el ICS, o utiliza un atajo privado similar al anterior. Importa el archivo aquí. No se garantiza que incluya gasto previsto, duración ni todas las sesiones de TrainingPeaks.</li></ol><a href="https://help.trainingpeaks.com/hc/en-us/articles/204070854-How-to-Sync-Garmin-Connect-With-TrainingPeaks" target="_blank" rel="noopener noreferrer">Vincular TrainingPeaks con Garmin ↗</a><br><a href="https://support.garmin.com/en-CA/?faq=UVAoDoRAgl1d75WQc4aGEA" target="_blank" rel="noopener noreferrer">Exportar calendario Garmin ↗</a></details>
+  <label>Origen del calendario<select id="connPlanSource"><option value="trainingpeaks">TrainingPeaks</option><option value="garmin">Garmin Connect</option><option value="other">Otro calendario o archivo</option></select></label><label class="srOnly" for="connPlanFile">Archivo de calendario de entrenamiento</label><input id="connPlanFile" type="file" accept=".ics,.csv,.json,text/calendar,text/csv,application/json">
+  <details><summary>O pegar el calendario o CSV</summary><label>Contenido del archivo (no el enlace)<textarea id="connPlanText" rows="3" placeholder="BEGIN:VCALENDAR…"></textarea></label><button id="connPlanPaste" type="button">Revisar el contenido</button></details>
+  <p class="hint" id="connPlanStatus" role="status"></p><div id="connPlanReview" class="syncReview"></div>
+  <button type="button" class="primary" id="connPlanApply" hidden>Confirmar entrenamientos previstos</button>
+ </section>
+ <section class="syncCard">
+  <h3>Apple Salud / Garmin · gasto realizado</h3><div id="healthConnState" class="syncStatus">Sin importar</div>
+  <small>Garmin Connect puede compartir entrenamientos y energía activa con Salud. La web actual no tiene acceso directo a HealthKit. Actívalo en tu móvil primero.</small>
+  <details><summary>Configurar Garmin y Apple Salud</summary><ol class="note"><li>Garmin Connect → Más → Configuración → Aplicaciones conectadas → Apple Salud.</li><li>Autoriza Energía activa y Entrenamientos. Abre Garmin Connect y sincroniza tu dispositivo.</li><li>En Salud → Explorar → Actividad → Energía activa, consulta el total del día. Pégalo debajo o usa CSV con fecha,activas. No sumes muestras superpuestas de varios dispositivos.</li></ol><a href="https://support.garmin.com/es-ES/?faq=lK5FPB9iPF5PXFkIpFlFPA" target="_blank" rel="noopener noreferrer">Guía de Garmin ↗</a></details>
+  <label>Fecha a revisar<input type="date" id="connDay"></label>
+  <label>Energía activa de todo el día (kcal)<textarea id="connActiveText" rows="2" placeholder="Ej. 850, o CSV: fecha,activas"></textarea></label>
+  <button type="button" id="connActiveReviewBtn">Revisar energía activa</button><div id="connActiveReview" class="syncReview"></div><button id="connActiveApply" type="button" class="primary" hidden>Aplicar energía activa</button>
+  <p class="hint" id="connActiveStatus" role="status"></p>
+  <details><summary>Importar sesiones desde Apple Salud (XML)</summary><small>En Salud → Perfil → Exportar todos los datos de salud → guardar ZIP y descomprimir en Archivos. Elige export.xml; solo se leen los entrenamientos de la fecha elegida, localmente. Si el archivo es grande, usa el total activo anterior o un TCX.</small><input type="file" id="connHealthFile" accept=".xml,text/xml,application/xml"><div class="syncReview" id="connHealthReview"></div><p class="hint" id="connHealthStatus" role="status"></p><button id="connHealthApply" type="button" class="primary" hidden>Confirmar sesiones realizadas</button></details>
+  <button type="button" id="connTCX">Importar TCX o CSV de Garmin</button>
+ </section>
+ <section class="syncCard"><h3>Garmin · acceso personal</h3><small>Garmin ofrece una API personal para consultar tu propia cuenta. Es para pruebas personales; no se utiliza como conexión multiusuario. No introduzcas aquí una clave.</small><a href="https://developer.garmin.com/gc-developer-program/personal/personal-faq/" target="_blank" rel="noopener noreferrer">Información oficial ↗</a></section>
+ <section class="syncCard"><h3>Strava y otras plataformas</h3><small>Sin conexión directa. Las condiciones de Strava limitan el uso de datos en IA. Para el plan y gasto usa el calendario autorizado, los originales de tu dispositivo o Apple Salud.</small></section>
+ <button type="button" id="skipConnections" class="wide">Ahora no · continuar</button>
+</dialog>
 <dialog id="settings"><div class="row"><h2>Objetivos del día</h2><button onclick="$('settings').close()">Cerrar</button></div><p class="note">Los valores iniciales son ejemplos editables.</p><div class="two"><label>Objetivo (kcal)<input type="number" id="goal" min="1"></label><label>Gasto total (kcal)<input type="number" id="expense" min="0" placeholder="Opcional"></label><label>Hidratos (g)<input type="number" id="tc" min="0"></label><label>Proteínas (g)<input type="number" id="tp" min="0"></label><label>Grasas (g)<input type="number" id="tf" min="0"></label></div><p id="balance"></p><button class="primary" id="apply">Guardar objetivos</button></dialog>
-<dialog id="panel"><div class="row"><h2 id="heading">Registrar alimento</h2><button id="closePanel">Cerrar</button></div>
-<label>Registrar en<select id="meal"><optgroup label="Comidas"><option>Desayuno</option><option value="Comida">Almuerzo</option><option>Cena</option><option>Snacks</option></optgroup><optgroup label="Entrenamiento"><option value="before">Antes del entrenamiento</option><option value="during">Durante el entrenamiento</option><option value="after">Después del entrenamiento</option></optgroup></select></label>
+<dialog id="panel"><div class="panelHead"><div class="row"><button id="closePanel" aria-label="Cerrar" type="button">×</button><h2 id="heading">Registrar alimento</h2></div><label class="mealSelect"><span>Registrar en</span><select id="meal" aria-label="Comida"><optgroup label="Comidas"><option>Desayuno</option><option value="Comida">Almuerzo</option><option>Cena</option><option>Snacks</option></optgroup><optgroup label="Entrenamiento"><option value="before">Antes del entrenamiento</option><option value="during">Durante el entrenamiento</option><option value="after">Después del entrenamiento</option></optgroup></select></label></div><div class="panelBody" id="panelBody">
 <div id="panelTools" class="panelTools" aria-label="Método de registro"><button type="button" data-method="search">Buscar</button><button type="button" data-method="photo">Foto</button><button type="button" data-method="scan">Código</button><button type="button" data-method="voice">Voz</button></div>
 <details id="groupRecords" class="recordList" hidden><summary id="groupSummary">Alimentos registrados</summary><div id="groupEntries"></div></details>
 <div id="picture" hidden><img alt="Foto del alimento" id="preview"><p class="hint">La comparación con tus fotos anteriores es local. Confirma la ración antes de guardar.</p><div id="memory"></div><button id="analyze" type="button" class="primary">Reconocer plato con IA</button><small>Primera descarga de unos 93 MB más el motor. Usa wifi. El modelo Food-101 propone platos y busca fichas en los catálogos. No mide el peso ni conoce todos los ingredientes.</small><div id="predictions"></div><p class="hint">Si hay varios ingredientes, regístralos por separado; puedes conservar la misma foto mientras los añades. Evita registrar a la vez el plato completo y sus ingredientes.</p><p class="hint">Modelo de Hugging Face y motor desde jsDelivr. No se envía la foto a una API de análisis.</p></div>
 <div id="barcode" hidden><button class="primary" id="take">Fotografiar código</button><small>Centra las barras en horizontal, con los números debajo. Incluye los dos márgenes blancos.</small><div class="row"><input aria-label="Código de barras" placeholder="Introduce el número" id="digits" inputmode="numeric"><button id="lookup">Buscar</button></div></div>
-<p id="msg" role="status"></p><div id="finder"><div id="usual"></div><input type="search" id="search" placeholder="Busca un alimento" aria-label="Buscar alimento"><div class="catalog-tools"><label>Catálogo<select id="catalogFilter" aria-label="Catálogo de alimentos"><option value="all">Todas las fuentes</option><option value="foundation">USDA Foundation</option><option value="sr">USDA SR Legacy</option><option value="fndds">USDA FNDDS · platos</option><option value="cofid">CoFID · Reino Unido</option><option value="cnf">Canadian Nutrient File</option><option value="local">Básico y habituales</option></select></label></div><p class="catalog-note" id="catalogStatus" role="status">Catálogos ampliados disponibles al abrir el buscador.</p><div class="list" id="suggest"></div><button id="catalogRetry" hidden>Volver a cargar catálogos</button><button id="online">Buscar productos en Open Food Facts</button><button id="manual">Añadir alimento manualmente</button></div>
-<form id="editor" hidden><label>Alimento<input id="name" required maxlength="120"></label>
+<p id="msg" role="status"></p><div id="finder"><input type="search" id="search" placeholder="Busca un alimento" aria-label="Buscar alimento"><div class="searchTabs"><button id="allFood" aria-pressed="true" type="button">Todos</button><button id="spanishFood" aria-pressed="false" type="button">Productos de España</button></div><details class="catalog-options"><summary>Otras fuentes y filtros</summary><div class="catalog-tools"><label>Catálogo<select id="catalogFilter" aria-label="Catálogo de alimentos"><option value="all">Todas las fuentes</option><option value="es">AESAN · Productos de España</option><option value="foundation">USDA Foundation</option><option value="sr">USDA SR Legacy</option><option value="fndds">USDA FNDDS · platos</option><option value="cofid">CoFID · Reino Unido</option><option value="cnf">Canadian Nutrient File</option><option value="local">Básico y habituales</option></select></label></div></details><div id="usual"></div><p class="catalog-note" id="catalogStatus" role="status">Catálogos ampliados disponibles al abrir el buscador.</p><div class="list" id="suggest"></div><button id="catalogRetry" hidden>Volver a cargar catálogos</button><button id="online">Buscar más productos en línea</button><button id="manual">Añadir alimento manualmente</button></div>
+<form id="editor" hidden><div class="chosenFood"><div id="chosenThumb" class="foodThumb bigThumb" aria-label="Imagen identificativa"></div><div class="chosenText"><label for="name" class="srOnly">Alimento</label><input id="name" required maxlength="120"><small id="chosenBrand"></small><small id="photoCaption" hidden></small></div><button type="button" id="again">Cambiar</button></div>
 <div id="unitBtns" class="row"><button type="button" data-u="g">Gramos</button><button type="button" data-u="puños">Puños</button><button type="button" data-u="ml">ml</button></div>
-<label for="qty" id="amount">Cantidad</label><div class="row" id="steps"><button type="button" id="less" aria-label="Restar">−</button><input type="number" step="any" min="0.01" required inputmode="decimal" id="qty"><button type="button" id="more" aria-label="Sumar">+</button></div><div id="portion"></div><div id="portionHint" class="catalog-note" hidden></div><div id="portionChoices" class="portionChoices"></div><div id="foodSource" class="sourceBox" hidden></div>
+<label for="qty" id="amount">Cantidad</label><div class="row" id="steps"><button type="button" id="less" aria-label="Restar">−</button><input type="number" step="any" min="0.01" required inputmode="decimal" id="qty"><button type="button" id="more" aria-label="Sumar">+</button></div><div id="quickQty" class="quickQty" aria-label="Cantidades rápidas"></div><div id="portion" aria-live="polite"></div><div id="portionHint" class="catalog-note" hidden></div><details id="extraPortions" hidden><summary>Otras raciones de referencia</summary><div id="portionChoices" class="portionChoices"></div></details>
 <small id="approx" hidden>1 puño ≈ 100 g como referencia. El peso real varía según el alimento y la mano.</small>
-<details id="nutrients"><summary id="per">Valores por 100 g</summary><div class="two"><label>kcal<input id="k" type="number" required min="0" step="any"></label><label>Hidratos (g)<input id="c" type="number" required min="0" step="any"></label><label>Proteínas (g)<input id="p" type="number" required min="0" step="any"></label><label>Grasas (g)<input id="f" type="number" required min="0" step="any"></label></div></details><details id="microEditor"><summary id="microTitle">Vitaminas, minerales y fibra (por 100 g)</summary><p class="hint">Corrige solo si conoces la composición. Vacío = sin dato; 0 = cero declarado. Debajo de cada nutriente se muestra lo que aporta la cantidad seleccionada.</p><div class="microGrid" id="microInputs"></div></details><button class="primary" id="saveFood">Guardar alimento</button><button type="submit" id="saveMorePhoto" hidden>Guardar y añadir otro ingrediente de esta foto</button><button type="button" id="again">Cambiar alimento</button><button type="button" class="red" id="remove" hidden>Borrar registro</button></form></dialog><script type="text/plain" id="modelCode">
+<details id="nutrients"><summary id="per">Valores por 100 g</summary><div id="foodSource" class="sourceBox" hidden></div><div class="two"><label>kcal<input id="k" type="number" required min="0" step="any"></label><label>Hidratos (g)<input id="c" type="number" required min="0" step="any"></label><label>Proteínas (g)<input id="p" type="number" required min="0" step="any"></label><label>Grasas (g)<input id="f" type="number" required min="0" step="any"></label></div></details><details id="microEditor"><summary id="microTitle">Vitaminas, minerales y fibra (por 100 g)</summary><p class="hint">Corrige solo si conoces la composición. Vacío = sin dato; 0 = cero declarado. Debajo de cada nutriente se muestra lo que aporta la cantidad seleccionada.</p><div class="microGrid" id="microInputs"></div></details><button type="button" class="red" id="remove" hidden>Borrar registro</button></form></div><div class="panelSave" id="panelSave" hidden><button class="primary" type="submit" form="editor" id="saveFood">Guardar alimento</button><button type="submit" form="editor" id="saveMorePhoto" hidden>Guardar y añadir otro ingrediente</button></div></dialog><script type="text/plain" id="modelCode">
 let pipe,lib;
 self.onmessage=async({data:{image}})=>{
  try{
@@ -272,7 +303,7 @@ self.onmessage=async({data:{image}})=>{
  }catch{postMessage({error:true})}
 }
 </script>
-<script src="food75.js"></script>
+<script src="food75.js"></script><script src="connect80.js"></script>
 <script>
 const demo6=new URLSearchParams(location.search).get('demo')==='1';
 const demoData=new Map();
@@ -327,6 +358,7 @@ function renderDiary(es){
    const b=button('',()=>openPanel('search',m),grid,'diaryTile');
    b.setAttribute('aria-label',categoryLabel(m,true)+', '+Math.round(t.k)+' kcal, '+items.length+' alimentos. Ver o añadir alimentos');
    b.innerHTML='<span class="tileTop"><span class="tileIcon"><svg viewBox="0 0 24 24" aria-hidden="true">'+groupIcons[m]+'</svg></span><span class="tileAdd" aria-hidden="true">+</span></span><b>'+categoryLabel(m)+'</b><small>'+Math.round(t.k)+' kcal'+(isTraining?' · '+Math.round(t.c)+' g HC':'')+'</small>';
+   if(!isTraining){let th=document.createElement('span');thumbnail80(th,null,({Desayuno:'avena',Comida:'ensalada',Cena:'salmon',Snacks:'manzana'})[m]);th.setAttribute('aria-hidden','true');th.classList.add('mealThumb');b.prepend(th)}
   }
  }
 }
@@ -350,26 +382,26 @@ $('day').onchange=load;for(let i of [-1,1])$(i===1?'next':'prev').onclick=()=>{$
 $('options').onclick=()=>{let d=current();fields.forEach(k=>$(k).value=d[k]);$('balance').textContent=d.expense===''?'':'Ingesta menos gasto: '+Math.round(totals(d.entries).k-d.expense)+' kcal';$('settings').showModal()};
 $('apply').onclick=()=>{for(let k of fields){if(!$(k).reportValidity()||(!$(k).value&&k!=='expense')){$(k).focus();return}}if(String(current().expense)!==$('expense').value)current().method=$('expense').value?'total':'estimate';for(let k of fields)current()[k]=$(k).value===''?'':+$(k).value;save();load();$('settings').close()};
 function openPanel(mode,m,e){
- if(rec){rec.abort();rec=null}clearAI();let hr=new Date().getHours();$('meal').value=m||(hr<11?'Desayuno':hr<16?'Comida':hr<20?'Snacks':'Cena');editing=e?.id??null;photo=e?.photo||'';aiQuery75='';catalogView75='local';$('catalogFilter').value='all';initial=e?.qty??100;initialUnit=e?.unit||'g';seq++;tell('');$('digits').value=$('search').value='';$('heading').textContent=({edit:'Editar registro',scan:'Código de barras',voice:'Buscar por voz',photo:'Fotografiar alimento'})[mode]||(m?categoryLabel(m,true):'Registrar alimento');$('barcode').hidden=mode!=='scan';$('picture').hidden=!photo;if(photo)$('preview').src=photo;$('editor').hidden=true;$('finder').hidden=false;results([]);if(!panel.open)panel.showModal();panel.scrollTop=0;
+ if(rec){rec.abort();rec=null}clearAI();let hr=new Date().getHours();$('meal').value=m||(hr<11?'Desayuno':hr<16?'Comida':hr<20?'Snacks':'Cena');editing=e?.id??null;photo=e?.photo||'';aiQuery75='';catalogView75='local';$('catalogFilter').value='all';initial=e?.qty??100;initialUnit=e?.unit||'g';seq++;tell('');$('digits').value=$('search').value='';$('heading').textContent=({edit:'Editar registro',scan:'Código de barras',voice:'Buscar por voz',photo:'Fotografiar alimento'})[mode]||(m?categoryLabel(m,true):'Registrar alimento');$('barcode').hidden=mode!=='scan';$('picture').hidden=!photo;if(photo)$('preview').src=photo;$('editor').hidden=true;$('panelSave').hidden=true;$('finder').hidden=false;results([]);if(!panel.open)panel.showModal();$('panelBody').scrollTop=0;
  $('panelTools').hidden=!!editing;for(let b of $('panelTools').querySelectorAll('button'))b.setAttribute('aria-pressed',String(b.dataset.method===mode));$('groupRecords').open=false;renderGroupRecords($('meal').value);
  if(e)choose([e.name,...keys.map(k=>e[k]),null,recordForEntry75(e)]);else if(mode==='search'){search();if(!m)$('search').focus()}else if(mode==='voice')listen();else if(mode==='photo')$('photo').click()
 }
 $('searchBtn').onclick=()=>openPanel('search');$('picBtn').onclick=()=>openPanel('photo');$('barBtn').onclick=()=>openPanel('scan');$('voiceBtn').onclick=()=>openPanel('voice');
 $('panelTools').querySelectorAll('button').forEach(b=>b.onclick=()=>openPanel(b.dataset.method,$('meal').value));
-$('closePanel').onclick=()=>panel.close();panel.onclose=()=>{clearAI();seq++;rec?.abort();rec=null;photo='';$('preview').removeAttribute('src')};
+$('closePanel').onclick=()=>panel.close();panel.onclose=()=>{$('panelSave').hidden=true;clearAI();seq++;rec?.abort();rec=null;photo='';$('preview').removeAttribute('src')};
 
-let catalog75=[],catalogLoaded75=false,catalogPromise75=null,catalogErrors75=[],aiQuery75='',selected75=null,catalogView75='local';
+let catalogSpain80=[],catalogSpainPromise80=null,catalogSpainReady80=false,foodImageCache80=new Map(),catalog75=[],catalogLoaded75=false,catalogPromise75=null,catalogErrors75=[],aiQuery75='',selected75=null,catalogView75='local';
 const catalogKeys75=['foundation','sr','fndds','cofid','cnf'];
 function sourceText75(key){let src=NPFood.sources[key];return src?src.name+' · '+src.version:'Registro manual'}
 function recordForEntry75(e){return e?.catalog?{...e.catalog,name:e.name,k:e.k,c:e.c,p:e.p,f:e.f,micros:e.micros||{},portions:e.catalog.portions||[]}:e?.micros?{micros:e.micros,portions:[],name:e.name}:null}
 function sourceLinks75(){
- let box=$('catalogSources');box.replaceChildren();for(let key of [...catalogKeys75,'off']){
+ let box=$('catalogSources');box.replaceChildren();for(let key of ['es',...catalogKeys75,'off']){
   let row=document.createElement('p'),a=document.createElement('a'),source=NPFood.sources[key];row.className='note';a.href=source.url;a.target='_blank';a.rel='noopener noreferrer';a.textContent=source.name+' · '+source.version;row.append(a,document.createTextNode(' · '+source.license));box.append(row)
  }
 }
 sourceLinks75();
 async function ensureCatalog75(retry=false){
- if(catalogPromise75)return catalogPromise75;
+ ensureSpain80(retry);if(catalogPromise75)return catalogPromise75;
  if(catalogLoaded75&&!retry)return;
  if(retry){catalogLoaded75=false;catalog75=[]}
  $('catalogStatus').textContent='Cargando catálogos oficiales… (la búsqueda básica sigue disponible)';
@@ -382,32 +414,70 @@ async function ensureCatalog75(retry=false){
   catalogErrors75=values.flatMap((v,i)=>v.status==='rejected'?[catalogKeys75[i]]:[]);
   catalog75=values.flatMap(v=>v.status==='fulfilled'?v.value:[]);catalogLoaded75=true;catalogPromise75=null;
   $('catalogRetry').hidden=!catalogErrors75.length;
-  $('catalogStatus').textContent=catalog75.length.toLocaleString('es-ES')+' fichas oficiales listas'+(catalogErrors75.length?' · faltan '+catalogErrors75.length+' fuentes.':' · busca en español o inglés.');
+  catalogStatus80();
   for(let opt of $('catalogFilter').options){if(catalogKeys75.includes(opt.value)){let n=catalog75.filter(x=>x.source===opt.value).length;opt.textContent=NPFood.sources[opt.value].name+' ('+n.toLocaleString('es-ES')+')'}}
   if(panel.open&&!$('finder').hidden&&$('barcode').hidden&&catalogView75==='local')search();
  });
  return catalogPromise75
 }
+function catalogStatus80(){
+ $('catalogStatus').textContent=(catalogSpainReady80?catalogSpain80.length.toLocaleString('es-ES')+' productos de España · ':'')+(catalogLoaded75?catalog75.length.toLocaleString('es-ES')+' fichas internacionales':'Cargando fichas internacionales…')+(catalogErrors75.length?' · Algunas fuentes no disponibles':'');
+}
+function ensureSpain80(retry=false){
+ if(catalogSpainPromise80)return catalogSpainPromise80;if(catalogSpainReady80&&!retry)return Promise.resolve();
+ catalogSpainPromise80=fetch('./foods-es.json',{signal:AbortSignal.timeout(45000)}).then(r=>{if(!r.ok)throw Error('HTTP '+r.status);return r.json()}).then(data=>{
+ if(data.source!=='es'||data.count!==data.rows?.length)throw Error('Catálogo no válido');
+ catalogSpain80=data.rows.map(r=>NPFood.rowToRecord('es',r)).filter(Boolean);catalogSpainReady80=true;let opt=[...$('catalogFilter').options].find(o=>o.value==='es');opt.textContent='AESAN · Productos de España ('+catalogSpain80.length.toLocaleString('es-ES')+')';catalogStatus80();
+ if(panel.open&&!$('finder').hidden&&catalogView75==='local')search();
+ }).catch(()=>{catalogSpainReady80=false;$('catalogRetry').hidden=false;catalogStatus80();$('catalogStatus').textContent+=' · España: pulsa volver a cargar'}).finally(()=>{catalogSpainPromise80=null});return catalogSpainPromise80
+}
 $('catalogRetry').onclick=()=>ensureCatalog75(true);
+function thumbnail80(el,r,name,actual=''){
+ el.replaceChildren();el.className='foodThumb'+(el.id==='chosenThumb'?' bigThumb':'');el.style.backgroundImage='none';el.setAttribute('aria-label','Sin foto disponible');
+ let direct=actual||NPFood.safeImage(r?.image);
+ if(direct){const img=document.createElement('img');img.src=direct;img.alt=actual?'Foto del alimento':'Foto de producto · Open Food Facts';img.referrerPolicy='no-referrer';img.onerror=()=>thumbnail80(el,null,name);el.append(img);el.setAttribute('aria-label',img.alt);return actual?'Tu foto':'Foto: Open Food Facts'}
+ let hay=NPFood.normalize(name+' '+(r?.original||'')+' '+(r?.subcategory||''));
+ let terms=[/platano|banana/,/manzana|apple/,/aguacate|avocado/,/naranja|orange/,/arroz|rice/,/avena|oatmeal|oats/,/pan |pan$|bread/,/pasta |macarron|espagueti|pasta$|noodle/,/leche|milk/,/yogur|yoghurt|yogurt/,/huevo|egg/,/queso|cheese/,/pollo|chicken/,/salmon/,/lenteja|lentil/,/ensalada|salad/];
+ // prefer yogurt over its milk ingredient.
+ let i=/yogur|yoghurt|yogurt/.test(hay)?9:terms.findIndex(t=>t.test(hay));
+ if(i>=0){el.style.backgroundImage='url(food-thumbs.jpg)';el.style.backgroundPosition=(i%4)*100/3+'% '+Math.floor(i/4)*100/3+'%';el.setAttribute('aria-label','Imagen orientativa');return 'Imagen orientativa'}
+ el.textContent='—';return '';
+}
+async function selectedPhoto80(r){
+ let el=$('chosenThumb'),caption=$('photoCaption'),tag=selected75;
+ caption.textContent=thumbnail80(el,r,$('name').value,photo);caption.hidden=!caption.textContent;
+ if(photo||r?.image||!['es','off'].includes(r?.source)||!validCode(String(r.id||'')))return;
+ let code=String(r.id),url=foodImageCache80.get(code);
+ if(url===undefined){
+  if(foodImageCache80.size>=15)return; // a small, bounded session cache; no search-as-you-type external requests.
+  foodImageCache80.set(code,'');
+  try{let resp=await fetch('https://world.openfoodfacts.org/api/v2/product/'+encodeURIComponent(code)+'?fields=code,image_front_small_url',{signal:AbortSignal.timeout(6500)});if(!resp.ok)return;let j=await resp.json();url=String(j.product?.code)===code?NPFood.safeImage(j.product?.image_front_small_url):'';foodImageCache80.set(code,url)}catch{return}
+ }
+ if(url&&tag===selected75&&panel.open&&!$('editor').hidden){r.image=url;caption.textContent=thumbnail80(el,r,$('name').value)+' · CC BY-SA';caption.hidden=false}
+}
+function setFilter80(){
+ let source=$('catalogFilter').value;$('allFood').setAttribute('aria-pressed',String(source==='all'));$('spanishFood').setAttribute('aria-pressed',String(source==='es'));
+}
+$('allFood').onclick=()=>{$('catalogFilter').value='all';search()};$('spanishFood').onclick=()=>{$('catalogFilter').value='es';search()};
 function results(list){
  $('suggest').replaceChildren();for(let f of list){
-  let b=button(f[0],()=>f[5]?fromEntry(f[5]):choose(f),$('suggest')),s=document.createElement('small'),r=f[6];
-  s.textContent=(f[5]?'Última ración · '+round(f[5].qty)+(f[5].unit==='ml'?' ml':' g')+' · ':'')+Math.round(f[1])+' kcal / 100 '+(r?.unit==='ml'?'ml':r?.unit==='g'?'g':'g o ml')+' · '+(r?.source?sourceText75(r.source):f[5]?.catalog?.source?sourceText75(f[5].catalog.source):'Catálogo básico');
-  b.append(s);
-  if(r?.original&&r.original!==f[0]){let orig=document.createElement('small');orig.textContent=r.original;b.append(orig)}
+  let b=button('',()=>f[5]?fromEntry(f[5]):choose(f),$('suggest')),r=f[6],thumb=document.createElement('span'),txt=document.createElement('span'),title=document.createElement('b'),m=document.createElement('small'),plus=document.createElement('span');
+  thumbnail80(thumb,r,f[0]);title.textContent=f[0];title.title=f[0];txt.className='resultText';m.textContent=[r?.brand,Math.round(f[1])+' kcal / 100 '+(r?.unit==='ml'?'ml':r?.unit==='g'?'g':'g/ml'),r?.source==='es'?'AESAN 2022'+(r.id?' · EAN …'+r.id.slice(-4):''):r?.source?NPFood.sources[r.source]?.name:'Catálogo básico'].filter(Boolean).join(' · ');
+  txt.append(title,m);plus.textContent='+';plus.className='resultPlus';plus.setAttribute('aria-hidden','true');b.append(thumb,txt,plus);
  }
 }
 function search(english=''){
  catalogView75='local';if(typeof english==='string'&&english)aiQuery75=english;
- habits();seq++;let q=norm($('search').value.trim()),source=$('catalogFilter').value;
+ habits();seq++;setFilter80();let q=norm($('search').value.trim()),source=$('catalogFilter').value;
  let past=recent($('meal').value),freq=[...new Map(past.slice().reverse().map(x=>[norm(x.name),x])).values()].reverse();
  let local=q?[...freq.map(x=>[x.name,...keys.map(k=>x[k]),x,recordForEntry75(x)]),...foods]:foods;
  let a=local.filter(f=>q.split(/\s+/).every(v=>norm(f[0]).includes(v))).slice(0,12);
- let official=q||source!=='all'&&source!=='local'?NPFood.match(catalog75,q,source,24,aiQuery75).map(NPFood.array):[];
- let joined=source==='local'?a:source==='all'?(q?[...a.filter(x=>x[5]).slice(0,3),...official,...a.filter(x=>!x[5]).slice(0,6)].slice(0,30):a):official;
+ let official=(q||source!=='all'&&source!=='local')&&source!=='es'?NPFood.match(catalog75,q,source,24,aiQuery75).map(NPFood.array):[];
+ let spanish=(q||source==='es')?NPFood.matchSpain(catalogSpain80,q,24).map(NPFood.array):[];
+ let joined=source==='es'?spanish:source==='local'?a:source==='all'?(q?[...a.filter(x=>x[5]).slice(0,2),...official.slice(0,6),...spanish.slice(0,12),...official.slice(6,14),...a.filter(x=>!x[5]).slice(0,3)].slice(0,30):a):official;
  results(joined);
  tell(joined.length?'':catalogPromise75?'Buscando también en los catálogos ampliados…':'Prueba otro nombre, busca productos en Open Food Facts o añade el alimento a mano.');
- if(!catalogLoaded75&&!catalogPromise75)ensureCatalog75();
+ if(!catalogLoaded75&&!catalogPromise75)ensureCatalog75();else if(!catalogSpainReady80&&!catalogSpainPromise80)ensureSpain80();
  return joined
 }
 $('search').oninput=()=>{aiQuery75='';search()};$('catalogFilter').onchange=()=>search();$('search').onkeydown=e=>{if(e.key==='Enter'){e.preventDefault();let a=search();if(a.length===1){if(a[0][5])fromEntry(a[0][5]);else choose(a[0])}else if(!a.length&&!catalogPromise75)online()}};
@@ -421,7 +491,7 @@ function displaySource75(r){
  let b=document.createElement('b');b.textContent=sourceText75(r.source)+(r.edited?' · ficha corregida':'');box.append(b);
  if(r.original){let p=document.createElement('small');p.textContent=r.original+(r.id?' · ID '+r.id:'');box.append(p)}
  const url=NPFood.officialURL(r);if(url){let a=document.createElement('a');a.textContent='Consultar fuente ↗';a.href=url;a.target='_blank';a.rel='noopener noreferrer';box.append(a)}
- let note=document.createElement('small');note.textContent=r.basis==='net'?'HC disponibles aproximados: HC totales − fibra (fuente: '+NPFood.fmt(r.total)+' g de HC totales).':r.basis==='cofid'?'HC estimados a partir de equivalentes de monosacáridos CoFID (÷ 1,05, factor orientativo).':r.basis==='off'?'Comprueba la etiqueta y si sus valores son por 100 g o 100 ml.':'Valores medios de referencia.';
+ let note=document.createElement('small');note.textContent=r.basis==='net'?'HC disponibles aproximados: HC totales − fibra (fuente: '+NPFood.fmt(r.total)+' g de HC totales).':r.basis==='cofid'?'HC estimados a partir de equivalentes de monosacáridos CoFID (÷ 1,05, factor orientativo).':r.basis==='off'?'Comprueba la etiqueta y si sus valores son por 100 g o 100 ml.':r.basis==='aesan'?'Datos de etiqueta del mercado español en 2022. Comprueba la composición actual y si es por 100 g o 100 ml. Sodio estimado desde la sal declarada.':'Valores medios de referencia.';
  box.append(note)
 }
 function setFood75(r,f){
@@ -434,7 +504,7 @@ function setFood75(r,f){
  $('portionHint').textContent=photo?'La foto no permite medir gramos. Elige una ración de referencia o introduce el peso real.':'Raciones de referencia de la ficha (peso medio comestible).';
  if(r?.unit!=='ml'&&photo)for(const g of [50,100,150,200])button(g/100+' puño'+(g===100?'':'s')+' ≈ '+g+' g',()=>{unit='puños';$('qty').value=g/100;update()},opts);
  for(const [label,g] of r?.portions||[])button(NPFood.portionLabel(label)+' · '+NPFood.fmt(g)+' g',()=>{unit='g';$('qty').value=g;update()},opts);
- $('saveMorePhoto').hidden=!photo||!!editing;
+ $('extraPortions').hidden=!opts.children.length;$('extraPortions').open=false;$('saveMorePhoto').hidden=!photo||!!editing;
 }
 function renderMicroDay75(entries){
  let box=$('microTotals'),coverage=$('microCoverage');box.replaceChildren();
@@ -448,20 +518,22 @@ function renderMicroDay75(entries){
 }
 
 function choose(f){
- clearAI();seq++;tell('');$('finder').hidden=$('barcode').hidden=true;$('editor').hidden=false;$('groupRecords').hidden=true;$('panelTools').hidden=true;$('name').value=(f?.[0]||$('search').value).slice(0,120);keys.forEach((k,i)=>$(k).value=f?.[i+1]??'');
+ clearAI();seq++;tell('');$('finder').hidden=$('barcode').hidden=true;$('editor').hidden=false;$('panelSave').hidden=false;$('picture').hidden=true;$('groupRecords').hidden=true;$('panelTools').hidden=true;$('name').value=(f?.[0]||$('search').value).slice(0,120);keys.forEach((k,i)=>$(k).value=f?.[i+1]??'');
  $('nutrients').open=!f;$('remove').hidden=!editing;$('saveFood').textContent=editing?'Guardar cambios':'Guardar alimento';
  let r=f?.[6]||null;unit=initialUnit;
  let compatible=!(r?.unit==='g'&&unit==='ml'||r?.unit==='ml'&&unit!=='ml');
  if(r?.unit==='ml')unit='ml';else if(r?.unit==='g'&&unit==='ml')unit='g';
  $('qty').value=!compatible||photo&&!editing&&initial===100&&initialUnit==='g'?'':unit==='puños'?initial/100:initial;
- setFood75(r,f);update();panel.scrollTop=0
+ setFood75(r,f);$('chosenBrand').textContent=r?.brand|| (r?.source?sourceText75(r.source):'');if(r?.basis==='aesan'||r?.basis==='off')$('chosenBrand').textContent+=(r?.brand?' · ':'')+'Comprueba etiqueta y g/ml';selectedPhoto80(r);update();document.activeElement?.blur();$('panelBody').scrollTop=0
 }
-$('manual').onclick=()=>choose();$('again').onclick=()=>{$('editor').hidden=true;$('finder').hidden=false;$('panelTools').hidden=!!editing;renderGroupRecords($('meal').value);$('search').focus();search()};
+$('manual').onclick=()=>choose();$('again').onclick=()=>{$('editor').hidden=true;$('panelSave').hidden=true;$('picture').hidden=!photo;$('finder').hidden=false;$('panelTools').hidden=!!editing;renderGroupRecords($('meal').value);$('search').focus();search()};
 const amount=()=>+ $('qty').value*(unit==='puños'?100:1);
 
 function update(){
- let q=amount();$('amount').textContent='Cantidad en '+unit;$('approx').hidden=unit!=='puños';$('per').textContent='Valores por 100 '+(unit==='ml'?'ml':'g');
- $('portion').textContent=q>0?(unit==='puños'?'≈ ':'')+round(q)+(unit==='ml'?' ml':' g')+' · '+Math.round(q*+$('k').value/100)+' kcal · '+round(q*+$('c').value/100)+' g HC':'Elige o introduce la cantidad';
+ let q=amount();let quick=$('quickQty'),vs=unit==='puños'?[.5,1,1.5,2]:[50,100,150,200];
+ if(quick.dataset.unit!==unit){quick.dataset.unit=unit;quick.replaceChildren();for(let v of vs)button(v+' '+unit,()=>{$('qty').value=v;update()},quick)}
+ for(let b of quick.children)b.setAttribute('aria-pressed',String(parseFloat(b.textContent)===Number($('qty').value)));$('amount').textContent='Cantidad en '+unit;$('approx').hidden=unit!=='puños';$('per').textContent='Valores por 100 '+(unit==='ml'?'ml':'g');
+ let portion=$('portion');portion.replaceChildren();if(q>0){for(let [label,value] of [['Energía',Math.round(q*+$('k').value/100)+' kcal'],['HC',round(q*+$('c').value/100)+' g'],['Prot.',round(q*+$('p').value/100)+' g'],['Grasas',round(q*+$('f').value/100)+' g']]){let box=document.createElement('span'),b=document.createElement('b'),small=document.createElement('small');b.textContent=value;small.textContent=label;box.append(small,b);portion.append(box)}}else portion.textContent='Elige o introduce la cantidad';
  let base=unit==='ml'?'ml':'g';$('microTitle').textContent='Vitaminas, minerales y fibra · por 100 '+base;
  for(const [key,{input,out}] of Object.entries(microFields75)){let n=input.value===''?null:Number(input.value);out.textContent=NPFood.num(n)&&q>0?'Ración: '+NPFood.fmt(q*n/100)+' '+NPFood.nutrients[key][1]:''}
  document.querySelectorAll('[data-u]').forEach(b=>{b.setAttribute('aria-pressed',String(b.dataset.u===unit));b.disabled=selected75?.unit==='g'&&b.dataset.u==='ml'||selected75?.unit==='ml'&&b.dataset.u!=='ml'})
@@ -484,12 +556,12 @@ $('editor').onsubmit=e=>{
  if(selected75?.source){
   let r=selected75;
   let changed=r.edited||x.name!==String(r.name||'').slice(0,120)||keys.some(k=>x[k]!==r[k])||JSON.stringify(x.micros)!==JSON.stringify(NPFood.clean(r.micros));
-  x.catalog={source:r.source,id:r.id,original:r.original,basis:r.basis,total:r.total,unit:r.unit,edited:!!changed,portions:r.portions||[]};
+  x.catalog={source:r.source,id:r.id,original:r.original,basis:r.basis,total:r.total,unit:r.unit,edited:!!changed,portions:r.portions||[],brand:r.brand,subcategory:r.subcategory,salt:r.salt,image:NPFood.safeImage(r.image)};
  }
  let a=current().entries,more=e.submitter?.id==='saveMorePhoto'&&photo&&!editing;
  if(persist(editing?a.map(y=>y.id===editing?x:y):[...a,x],more)){
   toast('Guardado en '+categoryLabel(categoryOf(x),true));
-  if(more){initial=100;initialUnit='g';selected75=null;aiQuery75='';$('search').value='';$('editor').hidden=true;$('finder').hidden=false;$('panelTools').hidden=false;$('catalogFilter').value='all';renderGroupRecords($('meal').value);search();tell('Ingrediente guardado. Busca el siguiente de la misma foto.');$('search').focus()}
+  if(more){initial=100;initialUnit='g';selected75=null;aiQuery75='';$('search').value='';$('editor').hidden=true;$('panelSave').hidden=true;$('picture').hidden=false;$('finder').hidden=false;$('panelTools').hidden=false;$('catalogFilter').value='all';renderGroupRecords($('meal').value);search();tell('Ingrediente guardado. Busca el siguiente de la misma foto.');$('search').focus()}
  }
 };
 
@@ -500,7 +572,8 @@ try{let r=rec=new R();r.lang='es-ES';tell('Escuchando… Di, por ejemplo, «dos 
 async function online(code){
  let q=$('search').value.trim();if(!code&&!q)return tell('Escribe un nombre.');
  catalogView75='online';let n=++seq;tell('Buscando en Open Food Facts…');
- let url='https://world.openfoodfacts.org/'+(code?'api/v2/product/'+encodeURIComponent(code)+'?':'cgi/search.pl?search_simple=1&action=process&json=1&page_size=20&search_terms='+encodeURIComponent(q)+'&')+'fields=code,product_name,product_name_es,brands,nutriments,nutrition_data_per';
+ if(code){await ensureSpain80();if(n!==seq)return;let found=catalogSpain80.find(r=>r.id===code);if(found){choose(NPFood.array(found));return}}
+ let url='https://es.openfoodfacts.org/'+(code?'api/v2/product/'+encodeURIComponent(code)+'?':'cgi/search.pl?search_simple=1&action=process&json=1&page_size=20&search_terms='+encodeURIComponent(q)+'&')+'fields=code,product_name,product_name_es,brands,nutriments,nutrition_data_per,image_front_small_url';
  try{
   let resp=await fetch(url,{signal:AbortSignal.timeout(15000)});if(!resp.ok)throw Error(resp.status);
   let j=await resp.json();if(n!==seq)return;
@@ -902,7 +975,10 @@ function parseICS(input){
  let min=dur?Math.round(+(dur[1]||0)*60+ +(dur[2]||0)+ +(dur[3]||0)/60):a.ms&&z?.ms?Math.round((z.ms-a.ms)/60000):0;
  let title=get('SUMMARY').replace(/\\([,;])/g,'$1').slice(0,100)||'Evento',uid=get('UID')+'|'+get('DTSTART')+'|'+title;if(seen.has(uid))continue;seen.add(uid);
  let type=category(title);if(/swim|piscina|nadar|agua/.test(norm(title)))type='Natación';else if(/rodillo|ciclismo|ride|btt/.test(norm(title)))type='Ciclismo';else if(/correr|rodaje|trail/.test(norm(title)))type='Carrera';
- events.push({date:a.day,time:a.time,min:min>0&&min<=1440?min:null,type:type==='Otro'||type==='Descanso'?'Sin definir':type||'Sin definir',title:type||'Sesión',effort:'Sin definir',kcal:plannedKcal(get('X-CALORIES-PLANNED')||get('X-PLANNED-CALORIES')||get('X-PLANNED-KCAL')),review:!!a.review||!!data.RRULE})
+ let description=get('DESCRIPTION').replace(/\\n/gi,'\n');
+ let explicitK=description.match(/(?:planned (?:calories|kcal)|(?:calories|kcal) planned|(?:calorías|kcal) previstas)\s*[:=]\s*(\d+(?:[.,]\d+)?)(?:\s*kcal)?/i)?.[1];
+ if(!min){let dm=description.match(/(?:planned duration|duración prevista)\s*[:=]\s*(\d{1,2}):(\d{2})(?::(\d{2}))?/i);if(dm)min=Number(dm[1])*60+Number(dm[2])+(Number(dm[3]||0)/60)}
+ events.push({date:a.day,time:a.time,min:min>0&&min<=1440?min:null,type:type==='Otro'||type==='Descanso'?'Sin definir':type||'Sin definir',title:type||'Sesión',effort:'Sin definir',kcal:plannedKcal(get('X-CALORIES-PLANNED')||get('X-PLANNED-CALORIES')||get('X-PLANNED-KCAL')||explicitK),review:!!a.review||!!data.RRULE})
  }return events.sort((a,b)=>(a.date+a.time).localeCompare(b.date+b.time))
 }
 function newField(container,s,imported=false){
@@ -1292,6 +1368,110 @@ function receiveActivity(){
  $('day').value=day;load();$('mode').value='active';$('countLabel').hidden=false;$('active').value=v.replace(',','.');$('energyBox').open=true;$('importMsg').textContent='Actividad recibida. Pulsa Aplicar al día para guardarla.';$('updateEnergy').scrollIntoView({block:'center'});
 }
 if(!demo6&&new Date().getDay()===0&&plan.diet){$('weekInfo').textContent='Semana siguiente preparada. Pulsa › para consultarla.'}if(!profile)profileDialog();receiveActivity();
+/* Explicit, minimal-data source manager. All review happens in this browser. */
+const connKey80=localKey('np-connections-80');
+let conn80=readLocal(connKey80,{}),pendingActive80=[],pendingHealth80=[],pendingCalendar80=false;
+const connModal80=$('connections');
+function connUpdate80(){
+ $('tpConnState').textContent=conn80.plan?'Última importación: '+conn80.plan+' · '+(conn80.planSource||'Calendario'):'Sin importar · actualización manual';
+ $('healthConnState').textContent=conn80.active||conn80.health?'Última importación: '+(conn80.active&&conn80.health?[conn80.active,conn80.health].sort().at(-1):conn80.active||conn80.health):'Sin importar · conexión nativa pendiente';
+ $('connectionSummary').textContent=conn80.plan||conn80.active||conn80.health?'Actualiza tus fuentes · '+[conn80.plan?'Calendario':'',conn80.active||conn80.health?'Actividad':''].filter(Boolean).join(' + '):'TrainingPeaks, Garmin y Apple Salud';
+}
+function connRemember80(key){conn80[key]=new Date().toLocaleDateString('es-ES');writeLocal(connKey80,conn80);connUpdate80()}
+function connOpen80(){
+ $('connDay').value=$('day').value;
+ connUpdate80();if(!connModal80.open)connModal80.showModal();
+}
+$('openConnections').onclick=connOpen80;$('closeConnections').onclick=$('skipConnections').onclick=()=>connModal80.close();
+connModal80.onclose=()=>{conn80.asked=true;writeLocal(connKey80,conn80);$('connPlanText').value=$('connActiveText').value='';$('connPlanReview').replaceChildren();$('connActiveReview').replaceChildren();$('connHealthReview').replaceChildren();$('connPlanApply').hidden=$('connActiveApply').hidden=$('connHealthApply').hidden=true;$('connPlanStatus').textContent=$('connActiveStatus').textContent=$('connHealthStatus').textContent='';pendingActive80=[];pendingHealth80=[];pendingCalendar80=false;connUpdate80()};
+function maybeConnections80(){if(!demo6&&!conn80.asked&&!$('profile').open&&profile&&!connModal80.open)connOpen80()}
+$('profile').addEventListener('close',maybeConnections80);
+function nav80(id,dest){
+ for(let key of ['navDiary','navPlan','navProfile'])key===id?$(key).setAttribute('aria-current','page'):$(key).removeAttribute('aria-current');
+ if(dest)$(dest).scrollIntoView({block:'start',behavior:'smooth'});else scrollTo({top:0,behavior:'smooth'})
+}
+$('navDiary').onclick=()=>nav80('navDiary');$('navPlan').onclick=()=>{pane('menu');nav80('navPlan','coach')};$('navProfile').onclick=()=>{nav80('navProfile','coach');$('team').open=true};
+function reviewCalendar80(text,name){
+ let out=$('connPlanStatus'),box=$('connPlanReview');box.replaceChildren();$('connPlanApply').hidden=true;pendingCalendar80=false;
+ try{
+  if(!text.trim()||text.length>5000000)throw Error('Selecciona un calendario o CSV de menos de 5 MB.');
+  if(!name)name=/^\s*BEGIN:VCALENDAR/i.test(text)?'calendar.ics':/^\s*[\[{]/.test(text)?'calendar.json':'calendar.csv';
+  let rows=parsePlannedFile(text,name,'us').filter(r=>r.date>=date(new Date())&&r.date<=shiftDate(date(new Date()),30));
+  if(!rows.length||rows.length>150)throw Error('No hay sesiones válidas de hoy a los próximos 30 días (máximo 150).');
+  for(let row of rows)newField(box,row,true);out.textContent=rows.length+' sesiones encontradas. Revisa duración, deporte, intensidad y kcal previstas. Si faltan kcal, quedan sin dato. No se toman kcal realizadas.';
+  pendingCalendar80=true;$('connPlanApply').hidden=false;
+ }catch(e){out.textContent=e.message}
+}
+$('connPlanPaste').onclick=()=>reviewCalendar80($('connPlanText').value);
+$('connPlanFile').onchange=async e=>{let f=e.target.files[0];e.target.value='';if(!f)return;if(f.size>5000000){$('connPlanStatus').textContent='Archivo superior a 5 MB.';return}try{reviewCalendar80(await f.text(),f.name)}catch{$('connPlanStatus').textContent='No se pudo leer el archivo.'}};
+$('connPlanApply').onclick=()=>{
+ if(!pendingCalendar80)return;
+ try{
+  let rows=[...$('connPlanReview').children].map(el=>el.getRow()).filter(Boolean);
+  if(!rows.length||rows.some(r=>r.type==='Sin definir'))throw Error('Selecciona sesiones e indica el deporte y los minutos.');
+  let days=[...new Set(rows.map(r=>r.date))];
+  if(days.some(k=>Object.hasOwn(plan.days,k))&&!confirm('¿Sustituir la planificación de los días seleccionados? Los demás días y los gastos realizados se mantienen.'))return;
+  for(let k of days)plan.days[k]=rows.filter(r=>r.date===k).sort((a,b)=>a.time.localeCompare(b.time));
+  plan.weeks={};plan.source='ics';if(!savePlan())return;
+  conn80.planSource=$('connPlanSource').selectedOptions[0].textContent;connRemember80('plan');$('connPlanReview').replaceChildren();$('connPlanText').value='';$('connPlanApply').hidden=true;pendingCalendar80=false;
+  jump(days[0]);load();$('connPlanStatus').textContent=rows.length+' sesiones previstas guardadas. Se actualiza el menú del día.';
+ }catch(e){$('connPlanStatus').textContent=e.message}
+};
+$('connActiveReviewBtn').onclick=()=>{
+ let box=$('connActiveReview');box.replaceChildren();pendingActive80=[];$('connActiveApply').hidden=true;
+ try{
+  let rows=NPConnect.daily($('connActiveText').value,$('connDay').value);
+  if(rows.length>31||rows.some(r=>r.day>date(new Date())))throw Error('Usa como máximo 31 días, sin fechas futuras.');
+  pendingActive80=rows;
+  for(let r of rows){let line=document.createElement('p');line.className='row';line.textContent=r.day+' · '+round(r.kcal)+' kcal activas';box.append(line)}
+  $('connActiveStatus').textContent='Comprueba que son el total activo diario, no el total de reposo ni solo las sesiones. Este valor sustituye la actividad estimada; no suma otra vez los entrenamientos.';
+  $('connActiveApply').hidden=false;
+ }catch(e){$('connActiveStatus').textContent=e.message}
+};
+$('connActiveApply').onclick=()=>{
+ if(!pendingActive80.length)return;
+ if(pendingActive80.some(r=>db[r.day]?.method&&db[r.day].method!=='estimate')&&!confirm('¿Sustituir el gasto de actividad guardado en estos días por el total activo indicado? No se cambian entrenamientos previstos ni comidas.'))return;
+ let previous=JSON.stringify(db);
+ try{
+  for(let r of pendingActive80){let d=db[r.day]??={entries:[],goal:2500,expense:'',tc:313,tp:156,tf:69};d.method='active';d.activity=r.kcal;d.expense='';d.activeSource='Apple Salud/Garmin · total confirmado';}
+  store6.setItem(diaryKey,JSON.stringify(db));
+ }catch{db=JSON.parse(previous);$('connActiveStatus').textContent='No se pudo guardar. No se aplicaron los cambios.';return}
+ $('day').value=pendingActive80.at(-1).day;load();connRemember80('active');pendingActive80=[];$('connActiveApply').hidden=true;$('connActiveReview').replaceChildren();$('connActiveText').value='';$('connActiveStatus').textContent='Energía activa guardada. No se duplica con el gasto de entrenamiento.';
+};
+$('connHealthFile').onchange=async e=>{
+ const f=e.target.files[0];e.target.value='';if(!f)return;
+ let box=$('connHealthReview'),out=$('connHealthStatus'),day=$('connDay').value;box.replaceChildren();pendingHealth80=[];$('connHealthApply').hidden=true;
+ try{
+  if(f.size>70000000)throw Error('El XML supera 70 MB. Usa un TCX o el total activo de Salud.');
+  let rows=NPConnect.healthWorkouts(await f.text(),day);
+  if(!rows.length)throw Error('No hay entrenamientos de esa fecha en el XML.');
+  if(rows.length>60)throw Error('El archivo incluye demasiadas sesiones en un día.');
+  pendingHealth80=rows;let selected=[];
+  for(let r of rows){
+   let field=document.createElement('fieldset'),head=document.createElement('legend'),label=document.createElement('label'),check=document.createElement('input'),s=document.createElement('span'),k=document.createElement('input');
+   head.textContent=r.type+' · '+r.min+' min';check.type='checkbox';check.checked=!selected.some(v=>NPConnect.overlapping(v,r));if(check.checked)selected.push(r);
+   s.textContent=' Incluir · '+r.source;label.className='row';label.append(check,s);
+   k.type='number';k.min=0;k.max=50000;k.step='any';k.value=r.kcal===null?'':round(r.kcal);k.placeholder='kcal activas, si se conocen';k.setAttribute('aria-label','Kcal activas de '+r.type);
+   field.append(head,label,k);if(r.kcal===null&&r.legacy!==null){let note=document.createElement('small');note.textContent='El XML declara '+round(r.legacy)+' kcal de energía total; no se presupone que sean activas. Confirma la cifra si corresponde.';field.append(note)}
+   field.getRow=()=>{if(!check.checked)return null;if(k.value!==''&&!k.checkValidity())throw Error('Revisa las kcal de esta sesión.');return {...r,kcal:k.value===''?null:Number(k.value)}};
+   box.append(field);
+  }
+  out.textContent='Revisa las sesiones. Si aparecen duplicadas en dos dispositivos, conserva una sola. Las kcal ausentes no se estiman.';$('connHealthApply').hidden=false;
+ }catch(err){out.textContent=err.message}
+};
+$('connHealthApply').onclick=()=>{
+ try{
+  let rows=[...$('connHealthReview').children].map(x=>x.getRow()).filter(Boolean),w=NPConnect.totalWorkouts(rows),day=$('connDay').value;
+  if(!NPConnect.dayOK(day)||day>date(new Date()))throw Error('Revisa la fecha.');if(db[day]?.sport&&!confirm('¿Sustituir las sesiones realizadas de ese día? Se conserva el gasto activo total si existe.'))return;
+  if(!sportSave([[day,{...w,source:'Apple Salud · XML confirmado'}]]))return;
+  $('day').value=day;load();connRemember80('health');$('connHealthReview').replaceChildren();$('connHealthApply').hidden=true;pendingHealth80=[];$('connHealthStatus').textContent=rows.length+' sesiones guardadas. Si hay energía activa diaria, no se vuelven a sumar sus kcal.';
+ }catch(e){$('connHealthStatus').textContent=e.message}
+};
+$('connDay').onchange=()=>{pendingActive80=[];pendingHealth80=[];$('connHealthReview').replaceChildren();$('connActiveReview').replaceChildren();$('connHealthApply').hidden=$('connActiveApply').hidden=true};
+$('connTCX').onclick=()=>{connModal80.close();$('day').value=$('connDay').value;load();$('energyBox').open=true;$('activityFile').closest('details').open=true;$('energyBox').scrollIntoView({block:'start'});$('activityFile').click()};
+connUpdate80();
+if(!demo6&&!$('profile').open&&profile)maybeConnections80();
+
 $('refreshApp').onclick=async()=>{
  if(demo6)return location.reload();
  try{if('serviceWorker' in navigator){let r=await navigator.serviceWorker.getRegistration();if(r)await r.update()}}catch{}

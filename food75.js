@@ -6,6 +6,7 @@ const sources={
  fndds:{name:'USDA FNDDS (platos)',version:'2021–2023',url:'https://fdc.nal.usda.gov/download-datasets/',license:'CC0 1.0'},
  cofid:{name:'CoFID · Reino Unido',version:'2021',url:'https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid',license:'© Crown copyright 2021 · OGL v3'},
  cnf:{name:'Canadian Nutrient File',version:'2026',url:'https://open.canada.ca/data/en/dataset/1b6139bd-ed7e-4043-bc28-ff00e10f3109',license:'Health Canada · Open Government Licence – Canada'},
+ es:{name:'AESAN · Productos de España',version:'etiquetado 2022',url:'https://www.aesan.gob.es/datos-abiertos/alimentos-y-bebidas',license:'Datos abiertos AESAN · aviso legal; origen y fecha conservados'},
  off:{name:'Open Food Facts',version:'consulta en línea',url:'https://world.openfoodfacts.org/',license:'ODbL'},
  local:{name:'Catálogo básico',version:'aproximado',url:'',license:''}};
 const nutrients={
@@ -281,12 +282,33 @@ function score(record,q){
 }
 function rowToRecord(source,r){
  if(!Array.isArray(r)||r.length<11||!r.slice(2,6).every(num)||typeof r[1]!=='string'||!sources[source])return null;
- const [id,original,k,c,p,f,micros,portions,basis,total,unit]=r;
+ const [id,original,k,c,p,f,micros,portions,basis,total,unit,brand='',subcategory='',salt=null]=r;
+ if(source==='es'){
+  const name=original===original.toUpperCase()?original.charAt(0)+original.slice(1).toLowerCase():original;
+  const brandNorm=normalize(brand), aliases=brandNorm==='hacendado'?' mercadona':/^(milbona|crownfield|deluxe|lupilu|chef select|solevita|alesto|pikok)$/.test(brandNorm)?' lidl':brandNorm==='auchan'?' alcampo':'';
+  return {source,id,original,name,k,c,p,f,micros:clean(micros),portions:[],basis,total,unit:'label',brand,subcategory,salt,originalNorm:normalize(original),displayNorm:normalize(name),search:normalize(original+' '+brand+' '+subcategory)+aliases}
+ }
  const originalNorm=normalize(original),name=exact[originalNorm]||original;
  return {source,id,original,name,k,c,p,f,micros:clean(micros),portions:Array.isArray(portions)?portions.filter(v=>Array.isArray(v)&&typeof v[0]==='string'&&num(v[1])&&v[1]>0):[],basis,total,unit:unit==='ml'?'ml':'g',originalNorm,displayNorm:normalize(name),search:originalNorm+' '+normalize(name)};
 }
+function matchSpain(records,q,limit=20){
+ const tokens=queryTokens(q),direct=normalize(q);
+ if(!tokens.length)return records.slice(0,limit);
+ const scored=[];
+ for(const r of records){
+  if(!tokens.every(t=>r.search.includes(t)))continue;
+  const n=r.displayNorm, b=normalize(r.brand),exact=n===direct||b===direct;
+  const rank=(exact?1000:0)+(n.startsWith(direct)?170:0)+(n.includes(direct)?90:0)+(b===direct?100:0)+tokens.filter(t=>(' '+n+' ').includes(' '+t+' ')).length*25-tokens.filter(t=>!n.includes(t)&&!b.includes(t)).length*10-Math.min(n.length/6,30);
+  scored.push([r,rank])
+ }
+ return scored.sort((a,b)=>b[1]-a[1]).slice(0,limit).map(a=>a[0])
+}
 function match(records,q,source='all',limit=24,english=''){
- return records.filter(r=>source==='all'||r.source===source).map(r=>[r,Math.max(score(r,q),english?score(r,english):-1)]).filter(x=>x[1]>=0).sort((a,b)=>b[1]-a[1]||a[0].original.length-b[0].original.length).slice(0,limit).map(x=>x[0])
+ if(source==='es')return matchSpain(records.filter(r=>r.source==='es'),q,limit);
+ // inexpensive shortlist before the more expensive bilingual ranker.
+ const possible=term=>{let ts=queryTokens(term);return r=>ts.every(t=>[t,...(lex[t]||[])].some(a=>r.search.includes(a)|| (a.endsWith('s')&&r.search.includes(a.slice(0,-1)))||(a.endsWith('ies')&&r.search.includes(a.slice(0,-3)+'y'))))};
+ const a=possible(q),b=english?possible(english):()=>false;
+ return records.filter(r=>r.source!=='es'&&(a(r)||b(r))).filter(r=>source==='all'||r.source===source).map(r=>[r,Math.max(score(r,q),english?score(r,english):-1)]).filter(x=>x[1]>=0).sort((a,b)=>b[1]-a[1]||a[0].original.length-b[0].original.length).slice(0,limit).map(x=>x[0])
 }
 function array(r){return [r.name,r.k,r.c,r.p,r.f,null,r]}
 function officialURL(r){
@@ -298,6 +320,9 @@ function portionLabel(s){return String(s).replace(/\b(cups?|tablespoons?|teaspoo
 // OFF _100g values for vitamins/minerals are normalized in grams, not the label's chosen unit.
 // Only map comparable fields; vitamin A and K forms, folate variants are not assumed.
 const offMap={fiber:['fiber',1],sugar:['sugars',1],saturated:['saturated-fat',1],na:['sodium',1000],potassium:['potassium',1000],ca:['calcium',1000],mg:['magnesium',1000],phos:['phosphorus',1000],iron:['iron',1000],zinc:['zinc',1000],copper:['copper',1000],mn:['manganese',1000],se:['selenium',1e6],iodine:['iodine',1e6],c:['vitamin-c',1000],d:['vitamin-d',1e6],b1:['vitamin-b1',1000],b2:['vitamin-b2',1000],b3:['vitamin-pp',1000],b5:['pantothenic-acid',1000],b6:['vitamin-b6',1000],b12:['vitamin-b12',1e6],biotin:['biotin',1e6]};
+function safeImage(u){
+ try{let x=new URL(u);return x.protocol==='https:'&&x.hostname==='images.openfoodfacts.org'?x.href:''}catch{return ''}
+}
 function offProduct(p){
  if(!p||!p.nutriments)return null;
  const n=p.nutriments,name=p.product_name_es||p.product_name;
@@ -307,13 +332,13 @@ function offProduct(p){
  const micros={};
  for(const [k,[field,mul]] of Object.entries(offMap)){let v=n[field+'_100g'];if(num(v))micros[k]=v*mul}
  const basis=p.nutrition_data_per==='100ml'?'ml':'label'; // label may be g or ml; require confirmation.
- return {source:'off',id:String(p.code||''),original:name+(p.brands?' · '+p.brands:''),name:name+(p.brands?' · '+p.brands:''),k:vals[0],c:vals[1],p:vals[2],f:vals[3],micros,portions:[],basis:'off',total:null,unit:basis==='ml'?'ml':'label'};
+ return {source:'off',id:String(p.code||''),original:name+(p.brands?' · '+p.brands:''),name:name+(p.brands?' · '+p.brands:''),k:vals[0],c:vals[1],p:vals[2],f:vals[3],micros,portions:[],basis:'off',total:null,unit:basis==='ml'?'ml':'label',brand:String(p.brands||''),image:safeImage(p.image_front_small_url||p.image_small_url)};
 }
 function dayMicros(entries){
  const sums={};
  for(const k of Object.keys(nutrients)){let value=0,known=0;for(const e of entries){let n=e.micros?.[k];if(num(n)&&num(e.qty)&&e.qty>0){known++;value+=e.qty*n/100}}sums[k]={value,known,count:entries.length}}
  return sums;
 }
-return {sources,nutrients,num,clean,normalize,score,rowToRecord,match,array,officialURL,portionLabel,offProduct,dayMicros,fmt};
+return {sources,nutrients,num,clean,normalize,score,rowToRecord,match,matchSpain,safeImage,array,officialURL,portionLabel,offProduct,dayMicros,fmt};
 })();
 if(typeof module!=='undefined')module.exports=NPFood;
