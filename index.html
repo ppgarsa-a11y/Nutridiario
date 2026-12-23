@@ -3,7 +3,7 @@
 <style>
 *{box-sizing:border-box}body{margin:0;background:#f4f8ff;color:#101e54;font:16px/1.4 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}main{max-width:570px;margin:auto;padding:max(15px,env(safe-area-inset-top)) 16px 40px}button,input,select{font:inherit;color:inherit;min-height:46px;border:0;border-radius:15px;min-width:0}button,summary{cursor:pointer}button{background:#e2edff;font-weight:650;padding:10px 14px;touch-action:manipulation}button:active{transform:scale(.97)}button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #0079ff}h1,h2,h3,p{margin:0}h1{font-size:23px;letter-spacing:-.9px}h2{font-size:19px;letter-spacing:-.45px;margin:20px 0 11px}h3{font-size:17px}small,.hint{color:#435577;font-size:14px}.row,header,.dates,.line{display:flex;align-items:center;justify-content:space-between;gap:8px}header img{border-radius:11px;width:35px}header button,.dates button{background:transparent;font-size:22px;min-width:44px;padding:5px}.dates{margin:5px 0 10px}.dates input{width:100%;text-align:center;background:transparent;font-weight:650}.hero{background:#0000b9;color:white;border-radius:25px;padding:19px 18px 21px}.hero strong{font-size:34px;letter-spacing:-1px}.hero small{color:#ecfaff}.ring{display:grid;place-items:center;width:64px;height:64px;border-radius:50%;background:conic-gradient(#31f6fb var(--v),#ffffff26 0)}.ring b{display:grid;place-items:center;background:#0000b9;width:53px;height:53px;border-radius:50%;font-size:14px}.mac{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:18px}.mac b{display:block;font-size:18px}.track{height:7px;background:#ffffff25;overflow:hidden;border-radius:8px;margin:6px 0}.track i{display:block;height:100%;border-radius:inherit}.mac small{font-size:13px}.tiles{display:grid;grid-template-columns:repeat(4,1fr);gap:6px}.tiles button{background:none;padding:0;display:flex;align-items:center;flex-direction:column;gap:8px;font-size:14px;line-height:1.2}.tiles span{display:grid;place-items:center;width:min(18vw,82px);aspect-ratio:1;border-radius:27%;box-shadow:inset 0 -3px 0 #00000008}.tiles svg{width:53%;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}.card,.list button{background:white;border-radius:20px;padding:14px;margin:9px 0}.line{width:100%;background:white;text-align:left;padding:3px 0}.line b{flex:1}.plus{font-size:24px;border-radius:50%;width:35px;text-align:center;background:#e2edff}.entry{width:100%;background:#eef5ff;text-align:left;margin-top:7px;overflow-wrap:anywhere}.entry img{width:54px;height:54px;object-fit:cover;border-radius:10px;float:left;margin-right:10px}summary{font-weight:bold;padding:10px 0}dialog{border:none;border-radius:25px;color:inherit;max-height:92dvh;background:#fff;width:min(95vw,500px);padding:18px;overscroll-behavior:contain}dialog::backdrop{background:#00104788}dialog h2{margin:0}dialog button,.wide{width:100%;margin:5px 0}.row button{width:auto}.primary{background:#0009ed;color:white}.red{color:#99362b;background:#ffede8}input,select{width:100%;border:1px solid #b6c8e8;padding:10px;background:white;margin:4px 0}label{display:block;font-size:15px;font-weight:600;margin:9px 0}input,select{font-size:17px}.two{display:grid;grid-template-columns:1fr 1fr;gap:0 12px}.list button{display:block;text-align:left;padding:12px;background:#eef5ff;margin:6px 0}.list small{display:block}.note{font-size:15px;margin:8px 0;color:#435577}#preview{max-height:150px;max-width:100%;border-radius:14px}#msg{color:#75451d}#toast:not(:empty){position:fixed;bottom:30px;left:50%;transform:translateX(-50%);background:#0000b9;color:white;padding:13px 20px;width:max-content;max-width:90vw;border-radius:18px;z-index:5}#week button{width:100%;margin:3px 0;text-align:left}#suggest{max-height:34vh;overflow:auto}#portion{background:#d2fbff;padding:11px;border-radius:15px;margin:10px 0}#unitBtns button{flex:1}#unitBtns [aria-pressed=true]{background:#0000b9;color:white}#name{font-weight:bold}#steps input{text-align:center}#steps button{min-width:47px;font-size:22px}.tiles button{overflow-wrap:anywhere} [hidden]{display:none!important}@media(max-width:355px){.tiles{grid-template-columns:repeat(2,1fr);row-gap:12px}.hero{padding:14px}.mac{gap:4px}.mac b{font-size:16px}}@media(prefers-reduced-motion:reduce){button:active{transform:none}}
 textarea{width:100%;font:inherit;border:1px solid #b6c8e8;border-radius:12px;padding:10px;color:inherit}#tpRows{max-height:210px;overflow:auto;font-size:14px}#tpRows p{padding:7px 0;border-bottom:1px solid #eee}#usual button,#memory button{background:#d2fbff;text-align:left}#predictions button{background:#e2edff}#picture{padding:10px;background:#eef5ff;border-radius:16px}#picture img{display:block;margin:auto}#picture button{font-size:15px}#picture summary{font-size:14px}#sport h3{margin-top:14px}#sport a{color:#0009ed}#tpStatus{font-size:14px}#report{border-left:3px solid #0079ff;padding-left:12px}a{overflow-wrap:anywhere}#fuel h3{margin-top:16px}#foodRange{font-size:15px}#fuel summary{line-height:1.55}#trialMsg{color:#0000b9;margin-top:8px}#trials{max-height:250px;overflow:auto}#coach{padding:14px}#coach h2{margin:12px 0}#coach select{flex:1;min-width:0}#coach .row button{font-size:14px;padding:8px 11px}#coach details{border-top:1px solid #dce6fa;margin-top:8px}#coach summary{min-height:44px;font-size:15px}#coach p{margin:9px 0}#strip{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px;margin:10px 0}#strip button{padding:5px 0;background:#eef5ff;font-size:14px;border-radius:12px}#strip button span{display:block;font-size:12px}#strip button[aria-pressed=true]{color:white;background:#0009ed}#strip button i{display:block;width:6px;height:6px;background:#00a6bc;margin:4px auto;border-radius:50%}#strip button i.empty{background:transparent}#agenda{font-size:15px;background:#d2fbff;border-radius:12px;padding:10px}#sessions fieldset,#icsPreview fieldset{margin:10px 0;padding:10px;border:1px solid #b6c8e8;border-radius:14px;min-width:0}#coach input{min-width:0;max-width:100%}#coach fieldset legend{overflow-wrap:anywhere;max-width:100%}#coach h3{margin-top:16px}#coach .plate{display:flex;align-items:center;justify-content:space-between;gap:6px;border-bottom:1px solid #dce6fa;padding:10px 0;font-size:15px}#coach .plate strong{display:block}#coach .plate button{font-size:13px;padding:8px}#icsPreview{max-height:52vh;overflow:auto}#coach #period{font-size:15px}#coach #icsMsg,#coach #scheduleMsg{color:#804214}#coach #weekInfo{font-size:13px}#newAthlete{border-top:1px solid #dce6fa;margin-top:10px}
-body{background:#f4f8ff}header h1{font-size:clamp(20px,5.6vw,24px)}header h1:after{content:'7.3';font-size:12px;letter-spacing:0;background:#31f6fb;border-radius:20px;padding:4px 8px;vertical-align:middle;margin-left:9px}
+body{background:#f4f8ff}header h1{font-size:clamp(20px,5.6vw,24px)}header h1:after{content:'7.4';font-size:12px;letter-spacing:0;background:#31f6fb;border-radius:20px;padding:4px 8px;vertical-align:middle;margin-left:9px}
 #coach{box-shadow:0 6px 26px #0027cc0a;padding:16px;border-radius:24px}
 #vnav{display:flex;gap:4px;background:#e2edff;border-radius:16px;margin:12px 0;padding:4px}
 #vnav button{flex:1;background:transparent;font-size:15px;padding:7px 3px;border-radius:13px}
@@ -81,6 +81,8 @@ main{padding-bottom:max(30px,env(safe-area-inset-bottom))}
 #setupWeek{margin:10px 0}#setupWeek .setupDay{border:1px solid #dce6fa;border-radius:12px;padding:2px 10px 6px;margin:6px 0;background:#f4f8ff}#setupWeek summary{font-size:15px;min-height:44px}
 #setupWeek fieldset,#setupICSRows fieldset{margin:8px 0;border:1px solid #b6c8e8;border-radius:12px;padding:8px;min-width:0;background:white}
 #setupWeek fieldset legend,#setupICSRows fieldset legend{font-size:13px;overflow-wrap:anywhere;max-width:100%}#setupICSRows{max-height:48vh;overflow:auto}
+
+.plannedEnergy{display:grid;gap:3px;background:#eef5ff;border:1px solid #dce6fa;border-radius:14px;padding:12px;margin:8px 0}.plannedEnergy strong{font-size:23px;color:#0000b9}.plannedEnergy small{font-size:13px;color:#435577}
 </style></head><body><main><div id="demoBanner" hidden style="background:#d2fbff;border-radius:16px;padding:13px;margin:0 0 14px"><b>Semana de prueba</b><p style="font-size:14px">Datos ficticios. Los cambios se descartan al recargar.</p><a href="./" style="color:#0000b9;font-weight:bold">Salir de la demo</a></div>
 <header><div class="row"><img alt="NP" src="np-180.png"><h1>NutritionPeaks</h1></div><button id="options" aria-label="Ajustar objetivos">⚙︎</button></header>
 <div class="dates"><button aria-label="Día anterior" id="prev">‹</button><input id="day" type="date" aria-label="Fecha del diario"><button id="next" aria-label="Día siguiente">›</button></div>
@@ -106,13 +108,15 @@ main{padding-bottom:max(30px,env(safe-area-inset-bottom))}
 </details>
 <div class="row"><h2>Plan semanal</h2><button id="calendarBtn">Entrenos</button></div>
 <div class="row"><button aria-label="Semana anterior" id="back7">‹</button><b id="period"></b><button aria-label="Semana siguiente" id="ahead7">›</button></div>
-<div id="strip"></div><div class="legend6"><span>Plan kcal</span><span>Diario kcal</span><span>Entreno</span></div><div id="agenda"></div>
+<div id="strip"></div><div class="legend6"><span>Menú kcal</span><span>Diario kcal</span><span>Entreno</span></div><div id="agenda"></div><div id="plannedEnergy" class="plannedEnergy" hidden aria-live="polite"></div>
 <details id="schedule"><summary>Planificar e importar sesiones</summary>
-<p class="hint">Entrenamientos previstos para el día seleccionado. Puedes añadir varios. Los datos realizados se guardan aparte.</p>
+<p class="hint">Entrenamientos previstos para el día seleccionado. Indica las kcal previstas de cada sesión, si las conoces. Los gastos reales se guardan aparte.</p>
 <div id="sessions"></div><button id="addRun" class="wide">+ Otra sesión</button><button id="restDay" class="wide">Marcar descanso</button><button id="saveSessions" class="primary wide">Guardar día y actualizar menú</button>
-<details><summary>Importar calendario de TrainingPeaks</summary>
-<p class="note">En TrainingPeaks Premium, consulta Settings → Account → Calendar. Importa una copia .ics del calendario. La dirección privada de suscripción no se necesita aquí. Repite la importación si cambian tus entrenamientos.</p>
-<input type="file" id="ics" accept=".ics,text/calendar" aria-label="Calendario ICS">
+<details><summary>Importar planificación de TrainingPeaks</summary>
+<p class="note">Importa el calendario .ics o un archivo de sesiones previstas CSV/JSON que incluya las kcal planificadas. Solo se guardan fecha, hora, deporte, duración, intensidad indicada y kcal previstas. Si el archivo no trae kcal previstas, complétalas en la revisión. No se usan kcal realizadas ni kJ de trabajo.</p>
+<label>Formato de fechas del CSV (si no son ISO)<select id="icsDateOrder"><option value="us">Mes/día/año</option><option value="eu">Día/mes/año</option></select></label>
+<input type="file" id="ics" accept=".ics,.csv,.json,text/calendar,text/csv,application/json" aria-label="Archivo de planificación">
+<p class="hint">TrainingPeaks: Settings → Account → Calendar (Premium) o Export Data → Workout Summary. Un archivo de resumen puede no contener calorías previstas. Conexión automática pendiente de autorización oficial; no introduzcas credenciales aquí.</p>
 <div id="icsPreview"></div><p role="status" id="icsMsg"></p>
 <button id="acceptICS" hidden class="primary wide">Importar selección</button></details>
 <p id="scheduleMsg" role="status"></p></details>
@@ -131,9 +135,9 @@ main{padding-bottom:max(30px,env(safe-area-inset-bottom))}
 <p class="hint" id="cartDate"></p><div id="basket"></div><p class="hint">Cantidades para el perfil activo. Los pesos cocidos son los del plato, no los del producto seco. Se excluyen opciones sin activar y pautas sin ingredientes.</p>
 <div class="row"><button id="copyShop" class="primary">Copiar pendientes</button><button id="fileShop">Descargar lista</button></div>
 <textarea hidden readonly id="shopFallback" aria-label="Pendientes para copiar"></textarea></div>
-<p id="weekInfo" class="hint"></p><details><summary>Cómo se calculan las raciones</summary><p class="hint">Las cantidades de partida son ejemplos, no objetivos de ingesta. En un perfil adulto, si el día tiene 90 minutos de ejercicio o una sesión intensa, el plan ofrece un 15 % más del primer ingrediente del desayuno y de las comidas principales. También lo hace en la cena de la víspera. Es una regla editable de la aplicación, no una pauta clínica.</p><p class="hint">Tus cantidades guardadas tienen prioridad. Recordarlas cambia otras propuestas del mismo tipo en este perfil, incluidas las de fechas anteriores sin ración propia. Los registros del diario no cambian. Las kcal del menú son la suma de ingredientes, independiente de tu objetivo diario. Las tomas opcionales solo cuentan cuando las seleccionas.</p></details></section>
+<p id="weekInfo" class="hint"></p><details><summary>Cómo se calculan las raciones</summary><p class="hint">Las cantidades de partida son ejemplos, no objetivos de ingesta. En perfiles adultos las kcal de entrenamiento previstas aumentan ligeramente la ración de ejemplo del primer ingrediente del desayuno y las comidas principales: hasta un 30 % de ajuste ilustrativo (kcal previstas ÷ 5000, si supera el ajuste habitual por duración/intensidad). El ajuste habitual de 15 % se conserva para sesiones exigentes y la cena de la víspera. Son reglas de presentación editables, no cálculos de necesidades ni límites de ingesta. El gasto previsto no se divide entre 4 para calcular hidratos: también se usan grasas como combustible. Ajusta las raciones para cubrir las necesidades individuales.</p><p class="hint">Tus cantidades guardadas tienen prioridad. Recordarlas cambia otras propuestas del mismo tipo en este perfil, incluidas las de fechas anteriores sin ración propia. Los registros del diario no cambian. Las kcal del menú son la suma de ingredientes, independiente de tu objetivo diario. Las tomas opcionales solo cuentan cuando las seleccionas.</p></details></section>
 <section id="s7" class="card">
-<div class="row"><h2>Resistencia</h2><strong style="color:#0000b9">7.3</strong></div>
+<div class="row"><h2>Resistencia</h2><strong style="color:#0000b9">7.4</strong></div>
 <div class="access7"><button id="goGut">Ensayos</button><button id="goRace">Competición</button><button id="goTeam">Equipo</button></div>
 <details id="energy7"><summary id="status7">Balance de energía</summary>
 <p id="reason7"></p>
@@ -202,7 +206,7 @@ main{padding-bottom:max(30px,env(safe-area-inset-bottom))}
 <details><summary>Importar actividad</summary><p class="note">Exporta un entrenamiento TCX con calorías o un CSV con fecha y kcal. Elige el tipo de dato antes de importar el CSV. Se usa solo la fecha seleccionada. No hay sincronización automática.</p><p class="note">Desde Atajos de iPhone también puedes abrir esta web añadiendo al final <code>#activas=420</code> con el total diario de energía activa en kcal. Revisa y pulsa Aplicar al día. No incluyas datos personales en el enlace.</p><input id="activityFile" type="file" accept=".csv,.tcx"><p role="status" id="importMsg"></p></details>
 <details><summary>Cómo se calcula</summary><p class="note">Mifflin–St Jeor estima el gasto en reposo, una aproximación al basal. Usamos factores orientativos de actividad de 1,5, 1,8 o 2,1. El total habitual ya incluye la digestión. Reservamos un 10 % del total para estimar la parte de actividad y sustituimos esa reserva por un 10 % de la ingesta anotada. Con el día incompleto puede quedar corto.</p><p class="note">La energía activa sustituye toda la actividad estimada. Si solo aportas entrenamientos se muestra un subtotal sin el resto de movimientos. El gasto total del dispositivo se respeta sin sumarle otros conceptos. Los objetivos se ajustan aparte.</p><a href="https://pubmed.ncbi.nlm.nih.gov/2305711/">Fórmula de reposo</a> · <a href="https://www.fao.org/4/Y5686e/y5686e07.htm">Actividad</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC524030/">Termogénesis</a></details></details>
 <details class="card"><summary>Últimos 7 días</summary><div id="week"></div><small>Hidratos · proteínas · grasas, en gramos</small></details>
-<details class="card"><summary>Datos y privacidad</summary><a href="./?demo=1">Probar una semana sin modificar mi diario</a><p class="note">El diario se guarda en este dispositivo. Las fotos se guardan en miniatura. Los valores son aproximados. La búsqueda en línea envía la consulta o el código a Open Food Facts. El dictado puede usar el servicio de voz del navegador.</p><button class="wide" id="export">Exportar diario en CSV</button><button class="wide" id="demo">Cargar 7 días de ejemplo en días vacíos</button><button class="wide" id="refreshApp">Buscar actualización</button><small>NutritionPeaks 7.3 · <a href="https://world.openfoodfacts.org/">Open Food Facts</a> (ODbL)</small></details>
+<details class="card"><summary>Datos y privacidad</summary><a href="./?demo=1">Probar una semana sin modificar mi diario</a><p class="note">El diario se guarda en este dispositivo. Las fotos se guardan en miniatura. Los valores son aproximados. La búsqueda en línea envía la consulta o el código a Open Food Facts. El dictado puede usar el servicio de voz del navegador.</p><button class="wide" id="export">Exportar diario en CSV</button><button class="wide" id="demo">Cargar 7 días de ejemplo en días vacíos</button><button class="wide" id="refreshApp">Buscar actualización</button><small>NutritionPeaks 7.4 · <a href="https://world.openfoodfacts.org/">Open Food Facts</a> (ODbL)</small></details>
 <div role="status" id="toast"></div></main>
 <input hidden id="photo" type="file" accept="image/*" capture="environment"><input hidden id="scan" type="file" accept="image/*" capture="environment">
 <dialog id="profile"><form id="personal" novalidate>
@@ -223,14 +227,15 @@ main{padding-bottom:max(30px,env(safe-area-inset-bottom))}
 <p class="hint">Separa los ingredientes con comas. El filtro por palabras no comprueba alergias ni trazas.</p>
 </section>
 <section data-setup="2" hidden>
-<p class="note">Ajustaremos las propuestas de comidas a tus sesiones y a su duración, horario e intensidad.</p>
+<p class="note">Ajustaremos las propuestas de comidas a tus sesiones, sus kcal previstas, duración, horario e intensidad.</p>
 <label>¿Cómo quieres añadir tus entrenamientos?<select id="setupSource">
-<option value="keep">Conservar mi planificación actual</option><option value="manual">Crear mi semana habitual</option><option value="ics">Importar desde TrainingPeaks (.ics)</option><option value="later">Configurar más adelante</option>
+<option value="keep">Conservar mi planificación actual</option><option value="manual">Crear mi semana habitual</option><option value="ics">Importar desde TrainingPeaks (.ics, CSV o JSON)</option><option value="later">Configurar más adelante</option>
 </select></label>
 <div id="setupManual" hidden><p class="hint">Añade una o varias sesiones en tus días de entrenamiento. La semana se repite; podrás modificar días concretos más adelante.</p><div id="setupWeek"></div><p class="hint">Los días sin sesiones se marcarán como descanso. Las sesiones de fechas específicas que ya hayas guardado tendrán prioridad.</p></div>
-<div id="setupImport" hidden><p class="note">En TrainingPeaks Premium, abre Settings → Calendar y obtén una copia .ics del calendario. Importa el archivo aquí para preparar tu menú. Los cambios posteriores requieren volver a importar.</p>
+<div id="setupImport" hidden><p class="note">Importa una copia del calendario .ics o un CSV/JSON de sesiones previstas. Solo se guardan las kcal previstas y los datos mínimos de horario, deporte y duración. Si faltan kcal, introdúcelas en la revisión. Repite la importación si cambia tu planificación.</p>
 <a href="https://app.trainingpeaks.com/" target="_blank" rel="noopener noreferrer">Abrir TrainingPeaks</a> · <a href="https://help.trainingpeaks.com/hc/en-us/articles/204072184-Sync-your-calendar" target="_blank" rel="noopener noreferrer">Ayuda del calendario</a>
-<label>Archivo de calendario<input type="file" id="setupICS" accept=".ics,text/calendar"></label>
+<label>Formato de fechas del CSV (si no son ISO)<select id="setupDateOrder"><option value="us">Mes/día/año</option><option value="eu">Día/mes/año</option></select></label>
+<label>Archivo de planificación<input type="file" id="setupICS" accept=".ics,.csv,.json,text/calendar,text/csv,application/json"></label>
 <p id="setupICSStatus" role="status" class="hint"></p><div id="setupICSRows"></div>
 <p class="hint">La conexión automática directa requiere acceso aprobado a la API de TrainingPeaks. No introduzcas aquí tu contraseña ni el enlace privado del calendario.</p></div>
 <p class="hint">Las recetas y raciones son propuestas editables, no objetivos de ingesta ni prescripciones. Ningún alimento se añade al diario sin tu confirmación.</p>
@@ -442,12 +447,12 @@ $('setupICS').onchange=async e=>{
  const file=e.target.files[0];if(!file)return;const token=++setupToken;e.target.value='';$('setupICSRows').replaceChildren();$('setupICSStatus').textContent='Leyendo calendario…';
  try{
   if(file.size>5000000)throw Error('Elige un archivo inferior a 5 MB.');
-  let events=parseICS(await file.text()).filter(x=>x.date>=today);
+  let events=parsePlannedFile(await file.text(),file.name,$('setupDateOrder').value).filter(x=>x.date>=today);
   if(token!==setupToken)return;
   if(!events.length)throw Error('No hay eventos con fecha actual o futura.');
   if(events.length>150)throw Error('Usa un archivo con hasta 150 eventos futuros.');
   for(let row of events)newField($('setupICSRows'),row,true);
-  $('setupICSStatus').textContent=events.length+' eventos. Marca las sesiones a incluir y confirma deporte, duración, hora e intensidad.'
+  $('setupICSStatus').textContent=events.length+' sesiones. Confirma los datos y las kcal previstas. Las kcal ausentes se dejan en blanco.'
  }catch(err){if(token===setupToken)$('setupICSStatus').textContent=err.message}
 };
 function setupSave(){
@@ -699,6 +704,45 @@ function isoEvent(v,info){
  let d=new Date(a[7]||zone?utc:Date.parse(day+'T'+time));
  return {day:date(d),time:d.toTimeString().slice(0,5),ms:+d}
 }
+function plannedKcal(v){
+ if(v==null||String(v).trim()==='')return null;
+ const n=Number(String(v).trim().replace(',','.'));return Number.isFinite(n)&&n>0&&n<=99999?Math.round(n):null
+}
+function plannedTotal(rows){
+ const known=rows.filter(x=>plannedKcal(x.kcal)!=null);return {total:known.reduce((sum,x)=>sum+plannedKcal(x.kcal),0),known:known.length,count:rows.length}
+}
+function normalizePlanned(obj,order='us'){
+ const fields=Object.fromEntries(Object.entries(obj).map(([k,v])=>[norm(k).replace(/[^a-z0-9]/g,''),v]));
+ const get=(...keys)=>keys.map(k=>fields[k]).find(x=>x!==undefined&&x!==null&&String(x).trim()!=='');
+ let timeRaw=String(get('starttimeplanned','plannedstarttime','horaprevista','hora','time')??''),d=String(get('workoutday','workoutdate','planneddate','fecha','date')??timeRaw);
+ let day=workoutDate(d,order),time=timeRaw.match(/(?:^|T| )(\d{2}:\d{2})(?::\d{2})?(?:$|[Z.+-])/);
+ if(!day)return null;
+ let sport=String(get('workouttype','sport','deporte','tipo')??''),type=category(sport);
+ if(/day.?off|rest|descanso/.test(norm(sport)))return null;
+ if(/brick|multideporte|triathlon|triatlon/.test(norm(sport)))type='Multideporte';
+ let raw=get('minutosprevistos','plannedminutes','minutesplanned','plannedmin','minutos','min'),mins=raw==null?null:Number(String(raw).replace(',','.'));
+ if(raw==null){let hours=get('totaltimeplanned','timeplanned','plannedhours','hoursplanned','horasprevistas'),dur=get('plannedduration','durationplanned','duracionprevista');
+ let value=String(hours??dur??'');
+ if(/^\d{1,2}:\d\d(?::\d\d)?$/.test(value)){let [h,m,ss=0]=value.split(':').map(Number);if(m<60&&ss<60)mins=h*60+m+ss/60}
+ else if(hours!=null)mins=Number(value.replace(',','.'))*60
+ }
+ mins=Number.isFinite(mins)&&mins>=1&&mins<=1440?Math.round(mins):null;
+ let kcal=plannedKcal(get('caloriesplanned','plannedcalories','kcalplanned','plannedkcal','kcalprevistas','caloriasprevistas','kilocaloriasprevistas'));
+ // The adapter deliberately discards all names, metrics, workout details and IDs.
+ return {date:day,time:time?.[1]||'',min:mins,type:type&&type!=='Descanso'?type:'Sin definir',title:type||'Sesión',effort:'Sin definir',kcal,review:!mins||!type}
+}
+function parsePlannedFile(input,name,order='us'){
+ let ext=name.toLowerCase().split('.').pop();
+ if(ext==='ics')return parseICS(input);
+ let data;
+ if(ext==='json'){
+  let json=JSON.parse(input);data=Array.isArray(json)?json:Array.isArray(json.workouts)?json.workouts:null;
+  if(!data)throw Error('El JSON debe contener una lista de sesiones previstas.');
+ }else if(ext==='csv'){
+  let [head,...rows]=parseTable(input.replace(/^﻿/,''));data=rows.map(row=>Object.fromEntries(head.map((k,i)=>[k,row[i]??''])));
+ }else throw Error('Usa un archivo .ics, .csv o .json.');
+ return data.filter(r=>r&&typeof r==='object'&&!Array.isArray(r)).map(r=>normalizePlanned(r,order)).filter(Boolean).sort((a,b)=>(a.date+a.time).localeCompare(b.date+b.time))
+}
 function parseICS(input){
  let events=[],seen=new Set();
  for(let block of input.replace(/\r?\n[ \t]/g,'').split(/BEGIN:VEVENT\s*\r?\n/i).slice(1)){
@@ -709,16 +753,16 @@ function parseICS(input){
  let min=dur?Math.round(+(dur[1]||0)*60+ +(dur[2]||0)+ +(dur[3]||0)/60):a.ms&&z?.ms?Math.round((z.ms-a.ms)/60000):0;
  let title=get('SUMMARY').replace(/\\([,;])/g,'$1').slice(0,100)||'Evento',uid=get('UID')+'|'+get('DTSTART')+'|'+title;if(seen.has(uid))continue;seen.add(uid);
  let type=category(title);if(/swim|piscina|nadar|agua/.test(norm(title)))type='Natación';else if(/rodillo|ciclismo|ride|btt/.test(norm(title)))type='Ciclismo';else if(/correr|rodaje|trail/.test(norm(title)))type='Carrera';
- events.push({date:a.day,time:a.time,min:min>0&&min<=1440?min:null,type:type==='Otro'||type==='Descanso'?'Sin definir':type||'Sin definir',title,effort:'Sin definir',review:!!a.review||!!data.RRULE})
+ events.push({date:a.day,time:a.time,min:min>0&&min<=1440?min:null,type:type==='Otro'||type==='Descanso'?'Sin definir':type||'Sin definir',title:type||'Sesión',effort:'Sin definir',kcal:plannedKcal(get('X-CALORIES-PLANNED')||get('X-PLANNED-CALORIES')||get('X-PLANNED-KCAL')),review:!!a.review||!!data.RRULE})
  }return events.sort((a,b)=>(a.date+a.time).localeCompare(b.date+b.time))
 }
 function newField(container,s,imported=false){
  let el=document.createElement('fieldset'),l=document.createElement('legend');l.textContent=imported?prettyDay(s.date)+' · '+s.title:'Sesión';el.append(l);container.append(el);
  function field(label,key,options,kind){let lab=document.createElement('label'),x=document.createElement(options?'select':'input');lab.textContent=label;if(options)for(let v of options)x.add(new Option(v,v));else x.type=kind;x.value=s[key]??'';x.dataset.key=key;lab.append(x);el.append(lab);return x}
  let ok;if(imported){ok=field('Incluir esta sesión','ok',null,'checkbox');ok.checked=s.type!=='Sin definir'&&!!s.min&&!s.review;ok.style.cssText='width:24px;min-height:22px;vertical-align:middle;margin-left:12px';if(s.review)el.append('Verifica el huso horario o la recurrencia. Solo se muestra el evento explícito.')}
- field('Deporte','type',sports);field('Hora de inicio (opcional)','time',null,'time');let min=field('Duración en minutos','min',null,'number');min.min=1;min.max=1440;field('Intensidad','effort',intensities);
+ field('Deporte','type',sports);field('Hora de inicio (opcional)','time',null,'time');let min=field('Duración en minutos','min',null,'number');min.min=1;min.max=1440;field('Intensidad','effort',intensities);let kcal=field('Gasto previsto (kcal, opcional)','kcal',null,'number');kcal.min=1;kcal.max=99999;kcal.step=1;kcal.placeholder='Sin dato';
  if(!imported)button('Quitar sesión',()=>el.remove(),el,'red');
- el.getRow=()=>{if(ok&&!ok.checked)return null;if(!min.value||!min.checkValidity()){let detail=el.closest('details');if(detail)detail.open=true;min.focus();throw Error('Indica los minutos de cada sesión seleccionada.')}let r={date:s.date};for(let x of el.querySelectorAll('[data-key]'))if(x.dataset.key!=='ok')r[x.dataset.key]=x.value;r.min=+r.min;return r};return el
+ el.getRow=()=>{if(ok&&!ok.checked)return null;if(!min.value||!min.checkValidity()){let detail=el.closest('details');if(detail)detail.open=true;min.focus();throw Error('Indica los minutos de cada sesión seleccionada.')}let r={date:s.date};for(let x of el.querySelectorAll('[data-key]'))if(x.dataset.key!=='ok')r[x.dataset.key]=x.value;r.min=+r.min;if(kcal.value&&!kcal.checkValidity()){kcal.focus();throw Error('Revisa las kcal previstas de cada sesión.')}r.kcal=plannedKcal(kcal.value);return r};return el
 }
 // Gram weights refer to the preparation state in the food catalogue.
 const recipeFoods=Object.fromEntries(foods.map((f,i)=>[i,f]));
@@ -766,7 +810,8 @@ function portions(day,label,key,seed){
  let diet=groups6[plan.diet]||groups6.plant,avoid=plan.avoid.split(',').map(x=>norm(x.trim())).filter(Boolean);
  let history=plan.servings||{},choices=[],templates=menus6[key],train=sessionsFor(day)||[],next=sessionsFor(shiftDate(day,1))||[];
  let demanding=xs=>xs.reduce((s,x)=>s+x.min,0)>=90||xs.some(x=>x.effort==='Intensa');
- let high=demanding(train)||label==='Cena'&&demanding(next);
+ let high=demanding(train)||label==='Cena'&&demanding(next),energy=plannedTotal(train).total;
+ let extra=Math.max(high?0.15:0,Math.min(0.30,energy/5000));
  for(let i=0;i<templates.length;i++){
  let index=(seed+i)%templates.length,[title,recipe]=templates[index],items=[],valid=true;
  for(let [ref,g] of recipe){
@@ -774,7 +819,7 @@ function portions(day,label,key,seed){
  if(!ok.length){valid=false;break}
  let id=ok[(seed+i)%ok.length],mealKey=key+'-'+id,standard=history[mealKey]??g;
  if(key==='main'&&ref==='P')title+=' · '+recipeFoods[id][0];
- if(high&&['main','breakfast'].includes(key)&&items.length===0&&history[mealKey]==null&&profile?.age>=19&&profile.age<=78)standard=Math.round(standard*1.15/5)*5;
+ if(extra>0&&['main','breakfast'].includes(key)&&items.length===0&&history[mealKey]==null&&profile?.age>=19&&profile.age<=78)standard=Math.round(standard*(1+extra)/5)*5;
  items.push(ingredient(id,standard))
  }
  if(valid)choices.push({title,items,index})
@@ -802,24 +847,32 @@ function dayMenu(day){
  let seed=Math.floor(Date.parse(day)/86400000)+(list.length?1:0)+(long(list)?2:0)+(long(tomorrow)?1:0),swaps=plan.swaps[day]||{},menu=[],adult=profile?.age>=19&&profile.age<=78;
  function meal(label,key,delta,extra=''){let r=portions(day,label,key,seed+delta);r.extra=extra;menu.push(r)}
  meal('Desayuno','breakfast',0);meal('Almuerzo','main',1);meal('Cena','main',4);meal('Snacks','snack',3);
+ let energy=plannedTotal(list);
+ if(energy.known)menu.push({label:'Gasto de entrenamiento previsto',text:energy.total+' kcal'+(energy.known<energy.count?' conocidas · faltan '+(energy.count-energy.known)+' sesiones':' · suma de las sesiones')+'. Comprueba la energía total del día. Las kcal previstas orientan las raciones, pero no equivalen a gramos de HC.'});
  if(adult&&profile.weight&&list.length&&list.every(x=>x.effort!=='Sin definir')){let mins=list.reduce((a,x)=>a+x.min,0),band=mins>=240?[8,12]:mins>=120||mins>=60&&list.some(x=>x.effort==='Intensa')?[6,10]:mins>=60||list.some(x=>x.effort==='Intensa')?[5,7]:[3,5];menu.push({label:'Hidratos del día',text:band.map(n=>Math.round(profile.weight*n)).join('–')+' g en total, incluido el ejercicio. Orientación por carga prevista, no una ración calculada del menú. Revisa la carga en Plan de hidratos.'})}
  if(long(list))menu.push({label:'Prioridad de hoy',text:'Reparte las fuentes de hidratos entre las comidas y la sesión. Ajusta las raciones al esfuerzo y a lo que toleras.'});
  if(long(tomorrow))menu.push({label:'Pensando en mañana',text:'Mañana hay una sesión larga o intensa. Incluye una fuente de hidratos que toleres bien en la cena.'});
  for(let [i,x] of list.entries()){
- let tag=(x.time||'Sin hora')+' · '+x.type+' · '+x.min+' min · '+x.effort,pre=x.time?x.time<'11:00'?'desayuno':x.time<'16:00'?'desayuno o almuerzo':'almuerzo o merienda':'comida previa';
+ let tag=(x.time||'Sin hora')+' · '+x.type+' · '+x.min+' min · '+x.effort+(plannedKcal(x.kcal)!=null?' · '+plannedKcal(x.kcal)+' kcal previstas':' · kcal sin indicar'),pre=x.time?x.time<'11:00'?'desayuno':x.time<'16:00'?'desayuno o almuerzo':'almuerzo o merienda':'comida previa';
  let end=x.time?((Number(x.time.slice(0,2))*60+Number(x.time.slice(3))+x.min)%1440):null;
  let post=end===null?'la siguiente comida':end<660?'el desayuno':end<960?'el almuerzo':end<1140?'la merienda':'la cena';
  menu.push({label:'Sesión '+(i+1),text:tag+(x.effort==='Sin definir'?' · Confirma la intensidad.':'')});
- meal('Antes · '+(i+1),'before',i,' como opción si el '+pre+' queda lejos. Evita duplicar la toma.');
+ let endurance=['Natación','Ciclismo','Carrera','Multideporte'].includes(x.type),w=Number(profile?.weight),demanding=endurance&&x.min>60;
+ let preRef=adult&&w>0&&demanding?' Para sesiones prolongadas o importantes: referencia amplia de '+Math.round(w)+'–'+Math.round(4*w)+' g HC en las 1–4 h previas, contando las comidas según el tiempo y la tolerancia.':' Incluye fuentes de HC toleradas en la comida previa.';
+ meal('Antes · '+(i+1),'before',i,' como opción si el '+pre+' queda lejos. Evita duplicar la toma.'+(plannedKcal(x.kcal)!=null?' Considera las '+plannedKcal(x.kcal)+' kcal previstas al preparar las comidas.':'')+preRef);
  let dose=adult&&race?.type===x.type?guidedDose(race,x.min,day,allTrials()):'';
- menu.push({label:'Durante · '+(i+1),text:adult?fuelRange(x.min)+' '+dose+' Ten en cuenta hidratación, calor y tolerancia.':'Completa un perfil adulto para ver las referencias por hora.'});
+ let duringRef=endurance?fuelRange(x.min):'En esta modalidad, ajusta las tomas según la duración, intensidad y tolerancia; no se aplica automáticamente una pauta de resistencia.';
+ if(endurance&&x.min>75&&x.min<180)duringRef+=' Equivalente orientativo en '+x.min+' min: '+Math.round(x.min/60*30)+'–'+Math.round(x.min/60*60)+' g en total.';
+ menu.push({label:'Durante · '+(i+1),text:adult?duringRef+' '+dose+' Ten en cuenta hidratación, calor y tolerancia.':'Completa un perfil adulto para ver las referencias por hora.'});
  meal('En ruta · '+(i+1),'route',i,' opcional de alimento para la sesión. Ajusta la cantidad al total que llevarás y a tu tolerancia.');
- meal('Después · '+(i+1),'recovery',i,' si se retrasa '+post+'. Si comes pronto, aprovecha esa comida para recuperarte.');
+ let nextSession=list[i+1],startMin=t=>t?+t.slice(0,2)*60+ +t.slice(3):null,start=startMin(x.time),nextStart=startMin(nextSession?.time),gap=start==null||nextStart==null?null:nextStart-start-x.min;
+ let rapid=adult&&w>0&&demanding&&nextSession&&nextSession.min>=60&&gap!=null&&gap>=0&&gap<480;
+ meal('Después · '+(i+1),'recovery',i,' si se retrasa '+post+'. Si comes pronto, aprovecha esa comida para recuperarte. Combina hidratos y proteína.'+(rapid?' Si ambas sesiones son exigentes y tienes menos de 8 h entre ellas, la referencia para una recuperación rápida es '+Math.round(w)+'–'+Math.round(w*1.2)+' g HC/h durante las primeras 4 h, contando comidas y bebidas.':' Ajusta la comida de recuperación al gasto previsto y a la siguiente sesión.'));
  }
  return menu
 }
 function sessionTitle(day){
- let rows=sessionsFor(day);return !rows?'Sin planificación · menú base':!rows.length?'Descanso':rows.map(x=>(x.time||'Sin hora')+' · '+x.type+' · '+x.min+' min').join(' / ')
+ let rows=sessionsFor(day);return !rows?'Sin planificación · menú base':!rows.length?'Descanso':rows.map(x=>(x.time||'Sin hora')+' · '+x.type+' · '+x.min+' min'+(plannedKcal(x.kcal)!=null?' · '+plannedKcal(x.kcal)+' kcal previstas':'')).join(' / ')
 }
 function savePlan(){if(writeLocal(planKey,plan))return true;plan=readLocal(planKey,{diet:'',avoid:'',days:{},weeks:{},swaps:{}});return false}
 const make=(tag,parent,text,cls)=>{let x=document.createElement(tag);if(cls)x.className=cls;if(text!=null)x.textContent=text;parent.append(x);return x};
@@ -909,7 +962,10 @@ function drawMenus(){
  graph6(days,d);compare6(days,d);shop6();
  let v=visibleWeek[d];$('brief').replaceChildren();
  if(v.has){make('strong',$('brief'),Math.round(v.goal.k)+' kcal '+(v.missing?'· plan parcial':'previstas'));make('p',$('brief'),fmt6(v.goal.c)+' g HC · '+fmt6(v.goal.p)+' g proteínas · '+fmt6(v.goal.f)+' g grasas');if(v.missing)make('p',$('brief'),'Revisa las recetas sin ingredientes compatibles.','notice')}
- $('openTodayMenu').textContent=d===today?'Mi menú de hoy':'Mi menú del día';$('agenda').textContent=sessionTitle(d);showMenu($('todayPlan'),d,true);$('fullWeek').replaceChildren();$('sharePlan').hidden=!plan.diet;
+ $('openTodayMenu').textContent=d===today?'Mi menú de hoy':'Mi menú del día';$('agenda').textContent=sessionTitle(d);
+ let cost=plannedTotal(sessionsFor(d)||[]),block=$('plannedEnergy');block.hidden=!cost.count;block.replaceChildren();
+ if(cost.count){make('small',block,'Gasto previsto en entrenamientos');make('strong',block,cost.known?cost.total+' kcal':'Sin kcal previstas');make('small',block,cost.known+'/'+cost.count+' sesiones con kcal · '+(cost.known<cost.count?'completa las restantes en Entrenos':'estimación, no gasto realizado'))}
+ showMenu($('todayPlan'),d,true);$('fullWeek').replaceChildren();$('sharePlan').hidden=!plan.diet;
  for(let k of days){let details=make('details',$('fullWeek'));make('summary',details,prettyDay(k)+' · '+sessionTitle(k));let body=make('div',details);showMenu(body,k,false)}
 }
 function rollSunday(){
@@ -937,8 +993,8 @@ $('calendarBtn').onclick=()=>$('schedule').open=!$('schedule').open;
 $('addRun').onclick=()=>newField($('sessions'),{date:$('day').value,type:'Ciclismo',min:60,effort:'Moderada'});
 $('restDay').onclick=()=>{$('sessions').replaceChildren();$('scheduleMsg').textContent='Pulsa Guardar día para confirmar el descanso.'};
 $('saveSessions').onclick=()=>{try{let rows=Array.from($('sessions').children,x=>x.getRow());let d=$('day').value;plan.days[d]=rows.sort((a,b)=>a.time.localeCompare(b.time));plan.weeks={};if(!savePlan())return;coachRefresh();$('schedule').open=false;choosePlan();toast('Día actualizado')}catch(e){$('scheduleMsg').textContent=e.message}};
-$('ics').onchange=async e=>{let file=e.target.files[0];if(!file)return;e.target.value='';$('icsPreview').replaceChildren();$('acceptICS').hidden=true;let out=$('icsMsg');try{if(file.size>5000000)throw Error('Elige un calendario inferior a 5 MB.');let events=parseICS(await file.text()).filter(x=>x.date>=date(new Date()));if(!events.length)throw Error('No hay eventos con fecha actual o futura.');if(events.length>150)throw Error('Usa un archivo de hasta 150 eventos futuros.');
- for(let ev of events)newField($('icsPreview'),ev,true);out.textContent=events.length+' eventos. Revisa horarios, duración e intensidad. Se reemplazarán las sesiones previstas de los días seleccionados. Los días ausentes no se borran.';$('acceptICS').hidden=false
+$('ics').onchange=async e=>{let file=e.target.files[0];if(!file)return;e.target.value='';$('icsPreview').replaceChildren();$('acceptICS').hidden=true;let out=$('icsMsg');try{if(file.size>5000000)throw Error('Elige un calendario inferior a 5 MB.');let events=parsePlannedFile(await file.text(),file.name,$('icsDateOrder').value).filter(x=>x.date>=date(new Date()));if(!events.length)throw Error('No hay eventos con fecha actual o futura.');if(events.length>150)throw Error('Usa un archivo de hasta 150 eventos futuros.');
+ for(let ev of events)newField($('icsPreview'),ev,true);out.textContent=events.length+' sesiones. Revisa horarios, duración, intensidad y kcal previstas. Se reemplazarán las sesiones previstas de los días seleccionados. Los días ausentes no se borran.';$('acceptICS').hidden=false
  }catch(err){out.textContent=err.message}};
 $('acceptICS').onclick=()=>{try{let rows=Array.from($('icsPreview').children,x=>x.getRow()).filter(Boolean);if(!rows.length)throw Error('Selecciona al menos una sesión.');let days=[...new Set(rows.map(x=>x.date))];if(days.some(k=>plan.days[k])&&!confirm('¿Sustituir las sesiones previstas de los días seleccionados?'))return;
  for(let k of days)plan.days[k]=rows.filter(x=>x.date===k).sort((a,b)=>a.time.localeCompare(b.time));plan.weeks={};if(!savePlan())return;$('icsPreview').replaceChildren();$('acceptICS').hidden=true;$('icsMsg').textContent='';pane('menu');jump(days[0]);$('schedule').open=false;$('allPlans').open=true;toast(rows.length+' sesiones importadas')
