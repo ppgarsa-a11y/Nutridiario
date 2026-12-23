@@ -3,7 +3,7 @@
 <style>
 *{box-sizing:border-box}body{margin:0;background:#f4f8ff;color:#101e54;font:16px/1.4 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}main{max-width:570px;margin:auto;padding:max(15px,env(safe-area-inset-top)) 16px 40px}button,input,select{font:inherit;color:inherit;min-height:46px;border:0;border-radius:15px;min-width:0}button,summary{cursor:pointer}button{background:#e2edff;font-weight:650;padding:10px 14px;touch-action:manipulation}button:active{transform:scale(.97)}button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #0079ff}h1,h2,h3,p{margin:0}h1{font-size:23px;letter-spacing:-.9px}h2{font-size:19px;letter-spacing:-.45px;margin:20px 0 11px}h3{font-size:17px}small,.hint{color:#435577;font-size:14px}.row,header,.dates,.line{display:flex;align-items:center;justify-content:space-between;gap:8px}header img{border-radius:11px;width:35px}header button,.dates button{background:transparent;font-size:22px;min-width:44px;padding:5px}.dates{margin:5px 0 10px}.dates input{width:100%;text-align:center;background:transparent;font-weight:650}.hero{background:#0000b9;color:white;border-radius:25px;padding:19px 18px 21px}.hero strong{font-size:34px;letter-spacing:-1px}.hero small{color:#ecfaff}.ring{display:grid;place-items:center;width:64px;height:64px;border-radius:50%;background:conic-gradient(#31f6fb var(--v),#ffffff26 0)}.ring b{display:grid;place-items:center;background:#0000b9;width:53px;height:53px;border-radius:50%;font-size:14px}.mac{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:18px}.mac b{display:block;font-size:18px}.track{height:7px;background:#ffffff25;overflow:hidden;border-radius:8px;margin:6px 0}.track i{display:block;height:100%;border-radius:inherit}.mac small{font-size:13px}.tiles{display:grid;grid-template-columns:repeat(4,1fr);gap:6px}.tiles button{background:none;padding:0;display:flex;align-items:center;flex-direction:column;gap:8px;font-size:14px;line-height:1.2}.tiles span{display:grid;place-items:center;width:min(18vw,82px);aspect-ratio:1;border-radius:27%;box-shadow:inset 0 -3px 0 #00000008}.tiles svg{width:53%;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}.card,.list button{background:white;border-radius:20px;padding:14px;margin:9px 0}.line{width:100%;background:white;text-align:left;padding:3px 0}.line b{flex:1}.plus{font-size:24px;border-radius:50%;width:35px;text-align:center;background:#e2edff}.entry{width:100%;background:#eef5ff;text-align:left;margin-top:7px;overflow-wrap:anywhere}.entry img{width:54px;height:54px;object-fit:cover;border-radius:10px;float:left;margin-right:10px}summary{font-weight:bold;padding:10px 0}dialog{border:none;border-radius:25px;color:inherit;max-height:92dvh;background:#fff;width:min(95vw,500px);padding:18px;overscroll-behavior:contain}dialog::backdrop{background:#00104788}dialog h2{margin:0}dialog button,.wide{width:100%;margin:5px 0}.row button{width:auto}.primary{background:#0009ed;color:white}.red{color:#99362b;background:#ffede8}input,select{width:100%;border:1px solid #b6c8e8;padding:10px;background:white;margin:4px 0}label{display:block;font-size:15px;font-weight:600;margin:9px 0}input,select{font-size:17px}.two{display:grid;grid-template-columns:1fr 1fr;gap:0 12px}.list button{display:block;text-align:left;padding:12px;background:#eef5ff;margin:6px 0}.list small{display:block}.note{font-size:15px;margin:8px 0;color:#435577}#preview{max-height:150px;max-width:100%;border-radius:14px}#msg{color:#75451d}#toast:not(:empty){position:fixed;bottom:30px;left:50%;transform:translateX(-50%);background:#0000b9;color:white;padding:13px 20px;width:max-content;max-width:90vw;border-radius:18px;z-index:5}#week button{width:100%;margin:3px 0;text-align:left}#suggest{max-height:34vh;overflow:auto}#portion{background:#d2fbff;padding:11px;border-radius:15px;margin:10px 0}#unitBtns button{flex:1}#unitBtns [aria-pressed=true]{background:#0000b9;color:white}#name{font-weight:bold}#steps input{text-align:center}#steps button{min-width:47px;font-size:22px}.tiles button{overflow-wrap:anywhere} [hidden]{display:none!important}@media(max-width:355px){.tiles{grid-template-columns:repeat(2,1fr);row-gap:12px}.hero{padding:14px}.mac{gap:4px}.mac b{font-size:16px}}@media(prefers-reduced-motion:reduce){button:active{transform:none}}
 textarea{width:100%;font:inherit;border:1px solid #b6c8e8;border-radius:12px;padding:10px;color:inherit}#tpRows{max-height:210px;overflow:auto;font-size:14px}#tpRows p{padding:7px 0;border-bottom:1px solid #eee}#usual button,#memory button{background:#d2fbff;text-align:left}#predictions button{background:#e2edff}#picture{padding:10px;background:#eef5ff;border-radius:16px}#picture img{display:block;margin:auto}#picture button{font-size:15px}#picture summary{font-size:14px}#sport h3{margin-top:14px}#sport a{color:#0009ed}#tpStatus{font-size:14px}#report{border-left:3px solid #0079ff;padding-left:12px}a{overflow-wrap:anywhere}#fuel h3{margin-top:16px}#foodRange{font-size:15px}#fuel summary{line-height:1.55}#trialMsg{color:#0000b9;margin-top:8px}#trials{max-height:250px;overflow:auto}#coach{padding:14px}#coach h2{margin:12px 0}#coach select{flex:1;min-width:0}#coach .row button{font-size:14px;padding:8px 11px}#coach details{border-top:1px solid #dce6fa;margin-top:8px}#coach summary{min-height:44px;font-size:15px}#coach p{margin:9px 0}#strip{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px;margin:10px 0}#strip button{padding:5px 0;background:#eef5ff;font-size:14px;border-radius:12px}#strip button span{display:block;font-size:12px}#strip button[aria-pressed=true]{color:white;background:#0009ed}#strip button i{display:block;width:6px;height:6px;background:#00a6bc;margin:4px auto;border-radius:50%}#strip button i.empty{background:transparent}#agenda{font-size:15px;background:#d2fbff;border-radius:12px;padding:10px}#sessions fieldset,#icsPreview fieldset{margin:10px 0;padding:10px;border:1px solid #b6c8e8;border-radius:14px;min-width:0}#coach input{min-width:0;max-width:100%}#coach fieldset legend{overflow-wrap:anywhere;max-width:100%}#coach h3{margin-top:16px}#coach .plate{display:flex;align-items:center;justify-content:space-between;gap:6px;border-bottom:1px solid #dce6fa;padding:10px 0;font-size:15px}#coach .plate strong{display:block}#coach .plate button{font-size:13px;padding:8px}#icsPreview{max-height:52vh;overflow:auto}#coach #period{font-size:15px}#coach #icsMsg,#coach #scheduleMsg{color:#804214}#coach #weekInfo{font-size:13px}#newAthlete{border-top:1px solid #dce6fa;margin-top:10px}
-body{background:#f4f8ff}header h1{font-size:clamp(20px,5.6vw,24px)}header h1:after{content:'8.1';font-size:12px;letter-spacing:0;background:#31f6fb;border-radius:20px;padding:4px 8px;vertical-align:middle;margin-left:9px}
+body{background:#f4f8ff}header h1{font-size:clamp(20px,5.6vw,24px)}header h1:after{content:'8.2';font-size:12px;letter-spacing:0;background:#31f6fb;border-radius:20px;padding:4px 8px;vertical-align:middle;margin-left:9px}
 #coach{box-shadow:0 6px 26px #0027cc0a;padding:16px;border-radius:24px}
 #vnav{display:flex;gap:4px;background:#e2edff;border-radius:16px;margin:12px 0;padding:4px}
 #vnav button{flex:1;background:transparent;font-size:15px;padding:7px 3px;border-radius:13px}
@@ -85,17 +85,27 @@ main{padding-bottom:max(30px,env(safe-area-inset-bottom))}
 .plannedEnergy{display:grid;gap:3px;background:#eef5ff;border:1px solid #dce6fa;border-radius:14px;padding:12px;margin:8px 0}.plannedEnergy strong{font-size:23px;color:#0000b9}.plannedEnergy small{font-size:13px;color:#435577}
 
 .catalog-tools{display:flex;gap:8px;align-items:center;margin:8px 0}.catalog-tools label{flex:1;margin:0}.catalog-tools select{width:100%}.catalog-note{color:#405a80;font-size:12px;line-height:1.4;margin:8px 0}.catalog-row{display:flex;align-items:baseline;justify-content:space-between;gap:10px;padding:8px 0;border-bottom:1px solid #e4ecfc}.catalog-row b{font-size:14px;white-space:nowrap}.catalog-row small{color:#526789;display:block;font-size:11px}.microGrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}.microGrid label{font-size:12px;margin:2px 0}.microGrid input{padding:9px;min-width:0}.microGrid output{display:block;color:#385778;font-size:11px}.sourceBox{border:1px solid #d5e4ff;background:#f2f7ff;border-radius:12px;padding:10px;margin:8px 0;overflow-wrap:anywhere}.sourceBox small{display:block}.portionChoices{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}.portionChoices button{font-size:12px;min-height:44px;padding:8px 10px}.list button small{white-space:normal}.catalog-more{margin-top:8px}.catalog-more button{margin-top:3px}
-</style><link rel="stylesheet" href="style80.css"><link rel="stylesheet" href="community81.css"></head><body><main id="diary81"><div id="demoBanner" hidden style="background:#d2fbff;border-radius:16px;padding:13px;margin:0 0 14px"><b>Semana de prueba</b><p style="font-size:14px">Datos ficticios. Los cambios se descartan al recargar.</p><a href="./" style="color:#0000b9;font-weight:bold">Salir de la demo</a></div>
+</style><link rel="stylesheet" href="style80.css"><link rel="stylesheet" href="community81.css"><link rel="stylesheet" href="training82.css"></head><body><main id="diary81"><div id="demoBanner" hidden style="background:#d2fbff;border-radius:16px;padding:13px;margin:0 0 14px"><b>Semana de prueba</b><p style="font-size:14px">Datos ficticios. Los cambios se descartan al recargar.</p><a href="./" style="color:#0000b9;font-weight:bold">Salir de la demo</a></div>
 <header><div class="row"><img alt="NP" src="np-180.png"><h1>NutritionPeaks</h1></div><button id="options" aria-label="Ajustar objetivos">⚙︎</button></header>
 <div class="dates"><button aria-label="Día anterior" id="prev">‹</button><input id="day" type="date" aria-label="Fecha del diario"><button id="next" aria-label="Día siguiente">›</button></div>
 <section class="hero"><div class="row"><div><small>Energía registrada</small><div><strong id="total">0</strong> <small id="target"></small></div></div><div class="ring" id="ring"><b id="percent"></b></div></div><div id="macros" class="mac"></div></section>
+<section id="trainingToday82" class="trainingToday82" aria-labelledby="trainingTodayTitle82">
+ <div class="trainingTop82"><div><h2 id="trainingTodayTitle82">Hoy entrenas</h2><p id="trainingSource82" class="trainingSource82"></p></div><span id="trainingStatus82" class="state82"></span></div>
+ <div id="trainingSessions82" aria-live="polite"></div>
+ <div class="actual82"><span id="actualEnergy82"></span><button id="editActual82" type="button">Registrar gasto real</button></div><div class="health82"><span id="healthStatus82">Salud de Apple · sin conexión directa</span><button id="nativeHealth82" type="button">Conectar Salud</button><button id="healthDisconnect82" type="button" hidden>Desconectar</button></div><div class="trainingActions82"><button class="primary" id="syncToday82">Actualizar entrenos</button><button id="editToday82">Confirmar / editar</button></div>
+</section>
 <h2 class="quickTitle">Registrar</h2><div class="tiles quickTiles">
 <button id="searchBtn" aria-label="Registrar alimento"><span style="background:#31f6fb"><svg viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="M15 15l6 6M7 10h6M10 7v6"/></svg></span>Buscar</button>
 <button id="picBtn" aria-label="Fotografiar alimento"><span style="background:#0048e8;color:#ffffff"><svg viewBox="0 0 24 24"><path d="M3 6h4l2-3h6l2 3h4q1 0 1 2v10q0 2-2 2H4q-2 0-2-2V8q0-2 1-2Z"/><circle cx="12" cy="13" r="4"/></svg></span>Foto</button>
 <button id="barBtn" aria-label="Código de barras"><span style="background:#aadcff;color:#071b6a"><svg viewBox="0 0 24 24"><path d="M2 7V3h4m12 0h4v4M2 17v4h4m12 0h4v-4M5 7v10M8 7v10M12 7v10M14 7v10M19 7v10"/></svg></span>Código</button>
 <button id="voiceBtn" aria-label="Buscar por voz"><span style="background:#0000b9;color:#ffffff"><svg viewBox="0 0 24 24"><rect x="9" y="2" width="6" height="13" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v4M9 22h6"/></svg></span>Voz</button></div>
-<section id="dailyMeals" aria-labelledby="mealsTitle"><h2 id="mealsTitle">Mis comidas</h2><div id="mealGrid" class="diaryGrid"></div></section>
-<section id="trainingNutrition" aria-labelledby="trainingTitle"><h2 id="trainingTitle">Nutrición del entrenamiento</h2><div id="trainingGrid" class="diaryGrid trainingGrid"></div></section>
+<section id="dailyMeals" aria-labelledby="mealsTitle"><h2 id="mealsTitle">Mis comidas</h2><p id="mealGoalNote82"></p><div id="mealGrid" class="diaryGrid"></div></section>
+<section id="trainingNutrition" class="trainingNutrition82" aria-labelledby="trainingTitle">
+ <div class="trainingTop82"><div><h2 id="trainingTitle">Nutrición del entrenamiento</h2><p id="trainingSubtitle82" class="trainingSource82"></p></div><button id="nutritionDetail82" type="button" class="textAction82">Ver pauta ›</button></div>
+ <div id="trainingSelector82" hidden><label class="srOnly" for="nutritionSession82">Sesión para ver recomendaciones</label><select id="nutritionSession82"></select></div>
+ <div id="nutritionCards82"></div>
+ <div id="trainingGrid" class="diaryGrid trainingGrid" hidden></div>
+</section>
 <button class="connectionBanner" id="openConnections"><span class="connDot"></span><span><b>Conexiones deportivas</b><small id="connectionSummary">Configura tus fuentes de actividad</small></span><span aria-hidden="true">›</span></button><div class="row planAccess"><button class="primary" id="openTodayMenu">Mi menú de hoy</button><button id="configure73">Configurar mi plan</button></div>
 <section id="coach" class="card">
 <div class="row"><label for="athlete">Perfil</label><select id="athlete" aria-label="Perfil activo"></select><button id="manage">Perfiles</button></div>
@@ -139,7 +149,7 @@ main{padding-bottom:max(30px,env(safe-area-inset-bottom))}
 <textarea hidden readonly id="shopFallback" aria-label="Pendientes para copiar"></textarea></div>
 <p id="weekInfo" class="hint"></p><details><summary>Cómo se calculan las raciones</summary><p class="hint">Las cantidades de partida son ejemplos, no objetivos de ingesta. En perfiles adultos las kcal de entrenamiento previstas aumentan ligeramente la ración de ejemplo del primer ingrediente del desayuno y las comidas principales: hasta un 30 % de ajuste ilustrativo (kcal previstas ÷ 5000, si supera el ajuste habitual por duración/intensidad). El ajuste habitual de 15 % se conserva para sesiones exigentes y la cena de la víspera. Son reglas de presentación editables, no cálculos de necesidades ni límites de ingesta. El gasto previsto no se divide entre 4 para calcular hidratos: también se usan grasas como combustible. Ajusta las raciones para cubrir las necesidades individuales.</p><p class="hint">Tus cantidades guardadas tienen prioridad. Recordarlas cambia otras propuestas del mismo tipo en este perfil, incluidas las de fechas anteriores sin ración propia. Los registros del diario no cambian. Las kcal del menú son la suma de ingredientes, independiente de tu objetivo diario. Las tomas opcionales solo cuentan cuando las seleccionas.</p></details></section>
 <section id="s7" class="card">
-<div class="row"><h2>Resistencia</h2><strong style="color:#0000b9">8.1</strong></div>
+<div class="row"><h2>Resistencia</h2><strong style="color:#0000b9">8.2</strong></div>
 <div class="access7"><button id="goGut">Ensayos</button><button id="goRace">Competición</button><button id="goTeam">Equipo</button></div>
 <details id="energy7"><summary id="status7">Balance de energía</summary>
 <p id="reason7"></p>
@@ -238,7 +248,7 @@ main{padding-bottom:max(30px,env(safe-area-inset-bottom))}
 <dialog id="shareDialog81" aria-labelledby="shareTitle81"><div class="row"><h2 id="shareTitle81">Compartir logro</h2><button type="button" id="closeShare81" aria-label="Cerrar compartir">×</button></div><p id="sharePreview81"></p><p class="socialMuted">El enlace incluye solo el alias, la medalla, la fecha y tu comentario. No incluye foto, peso, edad, calorías ni diario. Quien reciba el enlace podrá reenviarlo. Elige a quién se lo envías.</p><label>Enlace al logro<textarea readonly id="shareLink81" rows="3"></textarea></label><div class="socialActionRow"><button class="primary" id="nativeShare81">Compartir</button><button id="copyShare81">Copiar enlace</button></div><p role="status" id="shareStatus81" class="socialStatus"></p></dialog>
 <dialog id="importDialog81" aria-labelledby="importTitle81"><div class="row"><h2 id="importTitle81">Recibir logro</h2><button type="button" id="closeImport81" aria-label="Cerrar recibir logro">×</button></div><p class="socialMuted">Pega un enlace de NutritionPeaks que te haya enviado otra persona. Su identidad y logro no se verifican.</p><label>Enlace compartido<textarea id="importLink81" rows="3" maxlength="8000" placeholder="Pega el enlace aquí"></textarea></label><button class="wide" id="reviewShare81">Revisar enlace</button><div id="importPreview81"></div><button id="applyImport81" class="primary wide" hidden>Añadir a mi muro</button><p class="socialStatus" id="importStatus81" role="status"></p></dialog>
 
-<nav class="bottomNav" aria-label="Navegación principal"><button id="navDiary" aria-current="page"><span class="navSymbol">▤</span>Diario</button><button id="navPlan"><span class="navSymbol">▦</span>Plan</button><button id="navCommunity"><span class="navSymbol" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2m20 0v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/><circle cx="9" cy="7" r="4"/></svg></span>Comunidad</button><button id="navProfile"><span class="navSymbol" aria-hidden="true">◎</span>Perfil</button></nav>
+<nav class="bottomNav" aria-label="Navegación principal"><button id="navDiary" aria-current="page"><span class="navSymbol">▤</span>Diario</button><button id="navTraining82"><span class="navSymbol">↗</span>Entreno</button><button id="navPlan"><span class="navSymbol">▦</span>Plan</button><button id="navCommunity"><span class="navSymbol" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2m20 0v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/><circle cx="9" cy="7" r="4"/></svg></span>Comunidad</button><button id="navProfile"><span class="navSymbol" aria-hidden="true">◎</span>Perfil</button></nav>
 <input hidden id="photo" type="file" accept="image/*" capture="environment"><input hidden id="scan" type="file" accept="image/*" capture="environment">
 <dialog id="profile"><form id="personal" novalidate>
 <div class="setupHead"><h2 id="setupTitle">Tu perfil</h2><span id="setupProgress" aria-live="polite">1 de 3</span></div>
@@ -273,6 +283,50 @@ main{padding-bottom:max(30px,env(safe-area-inset-bottom))}
 </section>
 <p id="perror" role="alert"></p>
 <div class="row setupActions"><button type="button" id="setupBack" hidden>Atrás</button><button class="primary" id="setupNext" type="submit">Siguiente</button></div><button type="button" id="skip">Ahora no</button></form></dialog>
+<dialog id="todayEdit82" class="trainDialog82" aria-labelledby="todayEditTitle82">
+ <div class="trainDialogHead82"><div><h2 id="todayEditTitle82">¿Qué vas a entrenar?</h2><small id="todayEditDate82"></small></div><button id="closeEdit82" type="button" aria-label="Cerrar editor de entrenamiento">×</button></div>
+ <p class="note">Confirma todas las sesiones previstas para este día. Las kcal son opcionales; no se confunden con gasto realizado.</p>
+ <div id="todayRows82"></div>
+ <button id="addToday82" class="wide">+ Otra sesión</button>
+ <button id="restToday82" class="wide">Confirmar día de descanso</button>
+ <div class="trainDialogFoot82"><p id="todayEditMsg82" role="status" class="hint"></p><button id="saveToday82" class="primary wide">Guardar y adaptar alimentación</button></div>
+</dialog>
+<dialog id="sync82" class="trainDialog82" aria-labelledby="syncTitle82">
+ <div class="trainDialogHead82"><div><h2 id="syncTitle82">Actualizar entrenamientos</h2><small>Solo planificación futura</small></div><button type="button" id="closeSync82" aria-label="Cerrar actualización">×</button></div>
+ <p class="syncBanner82" id="syncLast82"></p>
+ <label>¿Dónde planificas tus sesiones?<select id="source82"><option value="trainingpeaks">TrainingPeaks</option><option value="garmin">Garmin Connect</option><option value="other">Calendario Apple u otro</option></select></label>
+ <div id="sourceGuide82" class="syncGuide82"></div>
+ <section class="syncCard82">
+ <h3>Importar planificación</h3>
+ <div class="trainingActions82"><button id="clipboard82" class="primary">Pegar desde Atajos</button><button id="pickCalendar82">Elegir archivo</button></div>
+ <input id="calendarFile82" type="file" accept=".ics,.csv,.json,text/calendar,text/csv,application/json" hidden aria-label="Archivo de entrenamientos">
+ <details id="pasteDetails82"><summary>Pegar contenido ICS, CSV o JSON</summary><label>Contenido del calendario<textarea id="calendarText82" rows="3" placeholder="BEGIN:VCALENDAR…"></textarea></label><button id="reviewText82" class="wide">Revisar contenido</button></details>
+ <details id="directDetails82"><summary>Probar enlace de calendario (sin guardar)</summary><p class="hint">Solo enlaces HTTPS de TrainingPeaks o Garmin. Si el proveedor impide la descarga desde una web, utiliza Atajos o un archivo. Nunca compartas el enlace privado.</p><label>Enlace privado<input id="calendarURL82" type="url" autocomplete="off" placeholder="https://…"></label><button id="directFetch82" class="wide">Consultar calendario</button></details>
+ <details id="shortcutDetails82"><summary>Configurar un atajo de iPhone una sola vez</summary>
+ <p class="hint">Crea en Atajos un atajo llamado <b>NP Calendario</b> con cuatro acciones: URL (tu enlace privado, sustituye webcal:// por https://), Obtener contenido de URL (GET), Obtener texto de la entrada, Copiar al portapapeles. El enlace queda en tu Atajo, no en NutritionPeaks. Ejecuta el atajo, vuelve aquí y pulsa Pegar desde Atajos.</p><a class="shortcut82" href="shortcuts://run-shortcut?name=NP%20Calendario">Ejecutar NP Calendario</a> · <a target="_blank" rel="noopener noreferrer" href="https://support.apple.com/es-mx/guide/shortcuts/apd624386f42/ios">Ayuda Apple</a>
+ <p class="hint">Si tu calendario es local de Apple, puedes usar Buscar eventos del calendario filtrando solo tu calendario deportivo y preparar un CSV con fecha, deporte, hora, minutosprevistos y, si consta, kcalprevistas; o importa un archivo exportado. No se lee el calendario directamente desde esta web.</p></details>
+ </section>
+ <p id="syncMessage82" role="status" class="hint"></p>
+ <div id="syncReview82"></div>
+ <button id="applySync82" class="primary wide" hidden>Confirmar sesiones y actualizar menú</button>
+ <button id="syncManual82" class="wide">Prefiero indicar el entrenamiento de hoy</button>
+ <button id="openActual82" class="wide">Importar actividad realizada / Apple Salud</button>
+</dialog>
+<dialog id="nutritionDialog82" class="trainDialog82" aria-labelledby="nutritionDialogTitle82">
+ <div class="trainDialogHead82"><div><h2 id="nutritionDialogTitle82">Pauta del entrenamiento</h2><small id="nutritionDialogSession82"></small></div><button id="closeNutrition82" aria-label="Cerrar pauta" type="button">×</button></div>
+ <p class="note">Las propuestas son orientativas. Cuenta las tomas de tu comida habitual y ajusta a tu tolerancia; no tienes que duplicarlas.</p>
+ <div id="nutritionDetailBody82"></div>
+ <button class="wide" id="openPlan82">Editar menú completo y raciones</button>
+</dialog>
+
+<dialog id="actualEdit82" class="trainDialog82" aria-labelledby="actualTitle82">
+<div class="trainDialogHead82"><div><h2 id="actualTitle82">Gasto del entrenamiento</h2><small id="actualDate82"></small></div><button id="closeActual82" aria-label="Cerrar">×</button></div>
+<p class="note">Introduce el total de kcal activas de las sesiones realizadas, no las calorías activas de todo el día. Sustituye el valor previo, no lo suma.</p>
+<label>Kcal del entrenamiento<input id="actualKcal82" type="number" min="0" max="99999" step="1" inputmode="numeric"></label>
+<label class="row"><input type="checkbox" id="actualComplete82" style="width:24px;min-height:24px"> Ya he terminado todos los entrenamientos de este día</label>
+<button id="saveActual82" class="primary wide">Guardar y actualizar objetivos</button>
+<button id="healthConnect82" class="wide">Conectar / importar desde Salud de Apple</button>
+</dialog>
 <dialog id="connections" aria-labelledby="connectionsTitle">
  <div class="row"><h2 id="connectionsTitle">Conecta tus entrenamientos</h2><button id="closeConnections" type="button" aria-label="Cerrar conexiones">Cerrar</button></div>
  <p class="note">Elige tus fuentes. Solo se guardan los datos necesarios para la nutrición. No pedimos contraseñas ni claves API.</p>
@@ -330,7 +384,7 @@ self.onmessage=async({data:{image}})=>{
  }catch{postMessage({error:true})}
 }
 </script>
-<script src="food75.js"></script><script src="connect80.js"></script><script src="community81.js"></script>
+<script src="food75.js"></script><script src="connect80.js"></script><script src="community81.js"></script><script src="training82.js"></script>
 <script>
 const demo6=new URLSearchParams(location.search).get('demo')==='1';
 const demoData=new Map();
@@ -385,9 +439,10 @@ function renderDiary(es){
    const b=button('',()=>openPanel('search',m),grid,'diaryTile');
    b.setAttribute('aria-label',categoryLabel(m,true)+', '+Math.round(t.k)+' kcal, '+items.length+' alimentos. Ver o añadir alimentos');
    b.innerHTML='<span class="tileTop"><span class="tileIcon"><svg viewBox="0 0 24 24" aria-hidden="true">'+groupIcons[m]+'</svg></span><span class="tileAdd" aria-hidden="true">+</span></span><b>'+categoryLabel(m)+'</b><small>'+Math.round(t.k)+' kcal'+(isTraining?' · '+Math.round(t.c)+' g HC':'')+'</small>';
-   if(!isTraining){let th=document.createElement('span');thumbnail80(th,null,({Desayuno:'avena',Comida:'ensalada',Cena:'salmon',Snacks:'manzana'})[m]);th.setAttribute('aria-hidden','true');th.classList.add('mealThumb');b.prepend(th)}
+   if(!isTraining){b.dataset.meal82=m;let goal=document.createElement('span');goal.className='mealGoal82';goal.textContent='Sin menú';b.prepend(goal);let th=document.createElement('span');thumbnail80(th,null,({Desayuno:'avena',Comida:'ensalada',Cena:'salmon',Snacks:'manzana'})[m]);th.setAttribute('aria-hidden','true');th.classList.add('mealThumb');b.prepend(th)}
   }
  }
+ window.npRefreshMeal82?.();
 }
 function renderGroupRecords(m){
  let area=$('groupEntries'),items=current().entries.filter(e=>categoryOf(e)===m);
@@ -753,7 +808,7 @@ function energy(){energyView7();teamView7();
  else el.append('Completa tu perfil para estimar el gasto en reposo y el gasto diario.');
 }
 $('mode').onchange=()=>{$('countLabel').hidden=$('mode').value==='estimate';$('active').value=''};
-$('updateEnergy').onclick=()=>{let d=current(),m=$('mode').value,v=$('active').value;if(m!=='estimate'&&(!v||!$('active').reportValidity()))return $('active').focus();if(m==='workout')d.sport={...d.sport,kcal:+v};d.method=m;d.expense=m==='total'?+v:'';d.activity=['active','workout'].includes(m)?+v:null;save();energy();stats();toast('Actividad actualizada')};
+$('updateEnergy').onclick=()=>{let d=current(),m=$('mode').value,v=$('active').value;if(m!=='estimate'&&(!v||!$('active').reportValidity()))return $('active').focus();if(m==='workout')d.sport={...d.sport,kcal:+v};d.method=m;d.expense=m==='total'?+v:'';d.activity=['active','workout'].includes(m)?+v:null;save();load();toast('Actividad actualizada')};
 $('activityFile').onchange=async e=>{let f=e.target.files[0];if(!f)return;e.target.value='';let day=$('day').value,out=$('importMsg');try{if(f.size>15000000)throw Error('Archivo demasiado grande. Usa un CSV de menos de 15 MB.');let s=await f.text(),m=$('mode').value,values=[];
 if(/\.tcx$/i.test(f.name)){m='workout';let doc=new DOMParser().parseFromString(s,'application/xml');for(let l of doc.getElementsByTagNameNS('*','Lap')){let t=new Date(l.getAttribute('StartTime')),k=l.getElementsByTagNameNS('*','Calories')[0]?.textContent;if(k&&date(t)===day)values.push(Number(k))}}
 else{let rows=s.trim().split(/\r?\n/),sep=rows[0].includes(';')?';':',',cells=l=>l.split(sep).map(x=>x.trim().replace(/^"|"$/g,'')),names=cells(rows.shift()).map(norm),di=names.findIndex(x=>['fecha','date'].includes(x)),ki=names.findIndex(x=>['kcal','calorias','calories'].includes(x));if(di<0||ki<0||m==='estimate')throw Error('Selecciona el tipo de calorías y usa columnas fecha,kcal con fecha AAAA-MM-DD.');for(let row of rows){let a=cells(row);if(a[di]===day&&a[ki])values.push(Number(a[ki].replace(',','.')))}}
@@ -1062,7 +1117,7 @@ function portions(day,label,key,seed){
  let diet=groups6[plan.diet]||groups6.plant,avoid=plan.avoid.split(',').map(x=>norm(x.trim())).filter(Boolean);
  let history=plan.servings||{},choices=[],templates=menus6[key],train=sessionsFor(day)||[],next=sessionsFor(shiftDate(day,1))||[];
  let demanding=xs=>xs.reduce((s,x)=>s+x.min,0)>=90||xs.some(x=>x.effort==='Intensa');
- let high=demanding(train)||label==='Cena'&&demanding(next),energy=plannedTotal(train).total;
+ let high=demanding(train)||label==='Cena'&&demanding(next),energy=NPTraining.mealEnergy(plannedTotal(train).total,db[day]?.sport).value;
  let extra=Math.max(high?0.15:0,Math.min(0.30,energy/5000));
  for(let i=0;i<templates.length;i++){
  let index=(seed+i)%templates.length,[title,recipe]=templates[index],items=[],valid=true;
@@ -1071,7 +1126,7 @@ function portions(day,label,key,seed){
  if(!ok.length){valid=false;break}
  let id=ok[(seed+i)%ok.length],mealKey=key+'-'+id,standard=history[mealKey]??g;
  if(key==='main'&&ref==='P')title+=' · '+recipeFoods[id][0];
- if(extra>0&&['main','breakfast'].includes(key)&&items.length===0&&history[mealKey]==null&&profile?.age>=19&&profile.age<=78)standard=Math.round(standard*(1+extra)/5)*5;
+ if(extra>0&&['main','breakfast','snack'].includes(key)&&items.length===0&&history[mealKey]==null&&profile?.age>=19&&profile.age<=78)standard=Math.round(standard*(1+extra)/5)*5;
  items.push(ingredient(id,standard))
  }
  if(valid)choices.push({title,items,index})
@@ -1219,6 +1274,7 @@ function drawMenus(){
  if(cost.count){make('small',block,'Gasto previsto en entrenamientos');make('strong',block,cost.known?cost.total+' kcal':'Sin kcal previstas');make('small',block,cost.known+'/'+cost.count+' sesiones con kcal · '+(cost.known<cost.count?'completa las restantes en Entrenos':'estimación, no gasto realizado'))}
  showMenu($('todayPlan'),d,true);$('fullWeek').replaceChildren();$('sharePlan').hidden=!plan.diet;
  for(let k of days){let details=make('details',$('fullWeek'));make('summary',details,prettyDay(k)+' · '+sessionTitle(k));let body=make('div',details);showMenu(body,k,false)}
+ window.npRenderTraining82?.();window.npRefreshMeal82?.();
 }
 function rollSunday(){
  if(!plan.diet)return;let now=date(new Date()),target=nextWeekFor(now);
@@ -1566,7 +1622,7 @@ function renderCommunity81(){
 function tab81(t){socialTab81=t;$('wall81').hidden=t!=='wall';$('challenges81').hidden=t!=='challenges';$('wallTab81').setAttribute('aria-pressed',String(t==='wall'));$('challengesTab81').setAttribute('aria-pressed',String(t==='challenges'))}
 function showView81(id){
  $('diary81').hidden=id==='navCommunity'||id==='navProfile';$('community81').hidden=id!=='navCommunity';$('profile81').hidden=id!=='navProfile';
- for(let k of ['navDiary','navPlan','navCommunity','navProfile'])k===id?$(k).setAttribute('aria-current','page'):$(k).removeAttribute('aria-current');
+ for(let k of ['navDiary','navTraining82','navPlan','navCommunity','navProfile'])k===id?$(k).setAttribute('aria-current','page'):$(k).removeAttribute('aria-current');
  if(id==='navCommunity'){renderCommunity81();tab81(socialTab81)}
  if(id==='navProfile')renderProfile81();
  if(id==='navPlan'){pane('menu');$('coach').scrollIntoView({block:'start'});}else scrollTo(0,0)
@@ -1633,6 +1689,203 @@ function maybeShared81(){
 }
 for(let id of ['profile','connections'])$(id).addEventListener('close',()=>setTimeout(maybeShared81,0));
 maybeShared81();
+/* Review today's plan without silently treating an empty feed as rest. */
+const syncPrefsKey82=localKey('np-plan-source-82');let syncPrefs82=readLocal(syncPrefsKey82,{}),syncPending82=false,syncToken82=0,syncAbort82=null,editDay82=null,selectedTraining82=0,selectedDate82='',detailStage82='all';
+const stageInfo82=[{key:'before',name:'Antes',short:'Comida previa',recipe:'Antes'},{key:'during',name:'Durante',short:'Avituallamiento',recipe:'En ruta'},{key:'after',name:'Después',short:'Recuperación',recipe:'Después'}];
+function stamp82(){let d=new Date();return date(d)+'T'+d.toTimeString().slice(0,5)}
+function planCommit82(next){let old=plan;plan=next;if(!savePlan()){plan=old;return false}load();return true}
+function validSessions82(day){let r=sessionsFor(day);return Array.isArray(r)?r:undefined}
+function timeLabel82(min){return min>=60?Math.floor(min/60)+' h'+(min%60?' '+min%60+' min':''):min+' min'}
+function note82(msg){$('syncMessage82').textContent=msg}
+function sourceName82(){return NPTraining.sources[$('source82').value]||NPTraining.sources.other}
+function renderSourceGuide82(){
+ let source=$('source82').value,host=$('sourceGuide82');host.replaceChildren();
+ let text=source==='trainingpeaks'?'TrainingPeaks Premium: calendario de entrenos futuros (hasta 14 días; los cambios pueden tardar hasta 24 h).':source==='garmin'?'Garmin: calendario de sesiones previstas. Si usas TrainingPeaks, vincula Workouts; no incluye todos los tipos de entrenamiento.':'Importa un calendario deportivo (ICS), CSV o JSON. El calendario de Apple requiere un archivo o Atajos; la web no lo lee por sí sola.';
+ make('p',host,text);
+ let a=make('a',host,source==='trainingpeaks'?'Configurar calendario en TrainingPeaks ↗':source==='garmin'?'Publicar calendario Garmin ↗':'Suscribir calendario en iPhone ↗');
+ a.href=source==='trainingpeaks'?'https://help.trainingpeaks.com/hc/en-us/articles/204072184-Sync-your-calendar':source==='garmin'?'https://support.garmin.com/en-CA/?faq=UVAoDoRAgl1d75WQc4aGEA':'https://support.apple.com/es-es/guide/iphone/-iph3d1110d4/ios';a.target='_blank';a.rel='noopener noreferrer';
+ if(source==='garmin'){make('br',host);let b=make('a',host,'Vincular TrainingPeaks con Garmin ↗');b.href='https://help.trainingpeaks.com/hc/en-us/articles/204070854-How-to-Sync-Garmin-Connect-With-TrainingPeaks';b.target='_blank';b.rel='noopener noreferrer'}
+ $('directDetails82').hidden=source==='other';
+}
+function renderMealGoals82(){
+ let day=$('day').value,rows=visibleWeek[day]?.rows||[],energy=NPTraining.mealEnergy(plannedTotal(sessionsFor(day)||[]).total,db[day]?.sport);
+ for(let b of $('mealGrid').querySelectorAll('[data-meal82]')){
+  let label=b.querySelector('.mealGoal82'),r=rows.find(x=>x.label===mealNames[b.dataset.meal82]&&x.items);
+  label.textContent=r?'Obj. ≈ '+Math.round(totals(r.items).k)+' kcal':'Sin menú';
+  b.title=r?'Energía orientativa de la receta propuesta, no límite de ingesta':'Configura tu alimentación para ver la propuesta';
+ }
+ $('mealGoalNote82').textContent=plan.diet?'Objetivos orientativos del menú · '+(energy.source==='sin dato'?'sin gasto de entreno conocido':'gasto '+energy.source+' '+Math.round(energy.value)+' kcal')+'.':'Configura tu alimentación para ver los objetivos de las comidas.';
+}
+function renderTraining82(){
+ let day=$('day').value;if(!day)return;
+ let sessions=validSessions82(day),list=sessions||[],s=NPTraining.state(plan,day,sessions),host=$('trainingSessions82');
+ $('trainingTodayTitle82').textContent=day===date(new Date())?'Hoy entrenas':'Entrenamiento · '+prettyDay(day);
+ $('trainingStatus82').textContent=s.label;$('trainingStatus82').classList.toggle('ok82',s.kind==='confirmed');$('trainingSource82').textContent=s.source;
+ host.replaceChildren();
+ let actual=db[day]?.sport;$('actualEnergy82').textContent='Gasto realizado: '+(actual?.kcal!=null?Math.round(actual.kcal)+' kcal'+(actual.missing?' (parcial)':''):'sin dato');
+ $('editActual82').disabled=day>date(new Date());
+ if(!list.length){let el=make('div',host,null,'trainingEmpty82');make('b',el,s.kind==='missing'?'Aún no sabemos qué vas a entrenar':s.kind==='confirmed'?'Descanso confirmado':'Descanso previsto');make('span',el,s.kind==='missing'?'Actualiza tu calendario o indica la sesión de este día.':s.kind==='confirmed'?'Disfruta del descanso y la recuperación.':'Confírmalo si ese es tu plan.')}
+ for(let r of list){let e=make('div',host,null,'session82');let i=make('span',e,({Natación:'≈',Ciclismo:'↻',Carrera:'↗',Fuerza:'◆',Multideporte:'◇'})[r.type]||'○','sessionIcon82');i.setAttribute('aria-hidden','true');
+  let main=make('div',e);make('strong',main,r.type+' · '+timeLabel82(r.min));make('small',main,(r.time||'Sin hora')+' · '+(r.effort==='Sin definir'?'Intensidad pendiente':r.effort));
+  let c=make('div',e,r.kcal?Math.round(r.kcal)+' kcal':'Sin kcal','sessionCost82');make('small',c,r.kcal?'previstas':'previstas')
+ }
+ $('editToday82').textContent=s.kind==='confirmed'?'Editar sesión':'Confirmar / editar';
+ if(selectedDate82!==day){selectedDate82=day;selectedTraining82=0}
+ selectedTraining82=Math.min(selectedTraining82,Math.max(0,list.length-1));
+ $('trainingSelector82').hidden=list.length<2;let sel=$('nutritionSession82');sel.replaceChildren();list.forEach((r,i)=>sel.add(new Option('Sesión '+(i+1)+' · '+r.type+' · '+timeLabel82(r.min),i)));sel.value=String(selectedTraining82);
+ $('trainingSubtitle82').textContent=list.length?(list.length===1?'Para '+list[0].type+' · '+timeLabel82(list[0].min):'Elige la sesión que quieres preparar'):'Añade o confirma una sesión para personalizar';
+ let menu=plan.diet&&list.length?visibleWeek[day]?.rows||dayMenu(day):[],idx=selectedTraining82+1,cards=$('nutritionCards82');cards.replaceChildren();
+ for(let stage of stageInfo82){let rec=menu.find(r=>r.label===stage.recipe+' · '+idx),b=button('',()=>openNutrition82(stage.key),cards,'fuelCard82');b.setAttribute('aria-label',stage.name+' del entrenamiento: ver recomendación y registrar alimento');let h=make('div',b,null,'fuelHeader82');h.innerHTML='<svg viewBox="0 0 24 24" aria-hidden="true">'+groupIcons[stage.key]+'</svg>';make('span',h,stage.name);
+  let advice=list.length?(rec?.title||stage.short):stage.short;if(stage.key==='during'&&list.length&&list[selectedTraining82].min<45)advice='Según la sesión';
+  make('div',b,advice,'fuelAdvice82');
+  let t=totals((db[day]?.entries||[]).filter(e=>categoryOf(e)===stage.key));make('small',b,Math.round(t.c)+' g HC registrados hoy'.replace('hoy',day===date(new Date())?'hoy':'ese día'),'fuelLogged82');make('span',b,'Ver y registrar ›','fuelLink82')
+ }
+}
+function renderNutritionDetail82(){
+ let day=$('day').value,list=validSessions82(day)||[],r=list[selectedTraining82],idx=selectedTraining82+1,rows=plan.diet&&r?visibleWeek[day]?.rows||dayMenu(day):[];
+ $('nutritionDialogTitle82').textContent=detailStage82==='all'?'Pauta del entrenamiento':stageInfo82.find(s=>s.key===detailStage82)?.name+' del entrenamiento';
+ $('nutritionDialogSession82').textContent=r?r.type+' · '+timeLabel82(r.min)+' · '+(r.time||'Sin hora'):'Sin sesión confirmada';
+ let host=$('nutritionDetailBody82');host.replaceChildren();
+ for(let stage of stageInfo82.filter(s=>detailStage82==='all'||s.key===detailStage82)){
+  let block=make('div',host,null,'recipe');make('b',block,stage.name+' · '+stage.short);
+  if(!r)make('p',block,'Confirma el entrenamiento para obtener una propuesta adaptada. Si ya has comido, puedes registrarlo igualmente.','note');
+  else if(!plan.diet)make('p',block,'Configura tu alimentación para ver un ejemplo de plato acorde a tus preferencias.','note');
+  else{
+   let rec=rows.find(x=>x.label===stage.recipe+' · '+idx);
+   if(stage.key==='during'){
+    let guidance=rows.find(x=>x.label==='Durante · '+idx);
+    if(guidance)make('p',block,guidance.text,'note');
+   }
+   if(rec?.items&&!(stage.key==='during'&&r.min<45)){make('h3',block,rec.title);make('p',block,parts(rec.items));make('p',block,macroLine(totals(rec.items))+' · ejemplo de toma, no objetivo','hint');if(rec.extra)make('p',block,rec.extra.trim(),'hint')}
+   else if(stage.key==='during'&&r.min<45)make('p',block,'No se genera una toma específica para esta duración. Ajusta según necesidad y tolerancia.','hint');
+   else if(rec?.missing)make('p',block,rec.text,'note');
+  }
+  if(r&&!plan.diet)button('Configurar alimentación',()=>{$('nutritionDialog82').close();profileDialog()},block,'wide');
+  if(!r)button('Confirmar entrenamiento',()=>{$('nutritionDialog82').close();openEditToday82()},block,'wide');
+  if(r&&plan.diet&&rows.some(x=>x.label===stage.recipe+' · '+idx&&x.items)){
+   let rec=rows.find(x=>x.label===stage.recipe+' · '+idx);
+   if(!(stage.key==='during'&&r.min<45))button('He comido esta propuesta',()=>{if(day>date(new Date()))return toast('Solo registra alimentos de hoy o anteriores.');$('nutritionDialog82').close();log6(day,rec)},block,'wide');
+  }
+  button('Registrar lo que he comido',()=>{$('nutritionDialog82').close();openPanel('search',stage.key)},block,'primary wide')
+ }
+}
+function openNutrition82(stage='all'){detailStage82=stage;renderNutritionDetail82();$('nutritionDialog82').showModal()}
+$('nutritionDetail82').onclick=()=>openNutrition82();$('nutritionSession82').onchange=()=>{selectedTraining82=Number($('nutritionSession82').value);renderTraining82()};
+$('closeNutrition82').onclick=()=>$('nutritionDialog82').close();$('openPlan82').onclick=()=>{$('nutritionDialog82').close();showView81('navPlan');choosePlan()};
+function editRow82(row={type:'Sin definir',time:'',min:'',effort:'Sin definir',kcal:null}){newField($('todayRows82'),{...row,date:editDay82})}
+function openEditToday82(){
+ editDay82=$('day').value;$('todayEditDate82').textContent=prettyDay(editDay82);$('todayRows82').replaceChildren();$('todayEditMsg82').textContent='';
+ let rows=validSessions82(editDay82);if(rows?.length)rows.forEach(editRow82);else editRow82();$('todayEdit82').showModal()
+}
+$('editToday82').onclick=openEditToday82;$('addToday82').onclick=()=>editRow82();$('closeEdit82').onclick=()=>$('todayEdit82').close();
+function saveToday82(rest=false){
+ try{let old=validSessions82(editDay82),rows=rest?[]:[...$('todayRows82').children].map(el=>el.getRow());if(!rest&&!rows.length)throw Error('Añade una sesión o confirma el descanso.');
+  if(rows.some(r=>r.type==='Sin definir'||r.effort==='Sin definir'))throw Error('Indica deporte e intensidad de cada sesión.');
+  let next=JSON.parse(JSON.stringify(plan)),previous=NPTraining.state(plan,editDay82,old),oldMeta=plan.dayMeta82?.[editDay82],source=oldMeta?.signature===NPTraining.signature(old)&&NPTraining.signature(old)===NPTraining.signature(rows)?oldMeta.source:!Object.hasOwn(plan.days||{},editDay82)&&old&&NPTraining.signature(old)===NPTraining.signature(rows)?'routine':'manual';
+  NPTraining.assign(next,editDay82,rows,source,true,stamp82());if(planCommit82(next)){$('todayEdit82').close();toast(rest?'Descanso confirmado':'Entrenamiento confirmado · menú actualizado')}
+ }catch(e){$('todayEditMsg82').textContent=e.message}
+}
+$('saveToday82').onclick=()=>saveToday82();$('restToday82').onclick=()=>{if(confirm('¿Confirmar descanso para este día? Se sustituirán solo sus sesiones previstas.'))saveToday82(true)};
+function openSync82(){
+ let source=syncPrefs82.source||conn80.planSource&&(/Garmin/.test(conn80.planSource)?'garmin':/TrainingPeaks/.test(conn80.planSource)?'trainingpeaks':'other')||'trainingpeaks';
+ $('source82').value=source;renderSourceGuide82();$('syncLast82').textContent=syncPrefs82.last?'Última importación confirmada: '+syncPrefs82.last.replace('T',' '):conn80.plan?'Última importación anterior: '+conn80.plan:'Aún no se ha importado un calendario. No hay sincronización automática.';
+ $('sync82').showModal()
+}
+$('syncToday82').onclick=openSync82;$('closeSync82').onclick=()=>$('sync82').close();
+$('source82').onchange=()=>{renderSourceGuide82();resetSyncPreview82();$('calendarURL82').value='';note82('Elige un archivo o pega el calendario de esta fuente.')};
+function resetSyncPreview82(){syncToken82++;syncAbort82?.abort();syncAbort82=null;$('syncReview82').replaceChildren();$('applySync82').hidden=true;syncPending82=false}
+$('sync82').addEventListener('close',()=>{resetSyncPreview82();$('calendarURL82').value=$('calendarText82').value='';$('syncMessage82').textContent=''});
+function reviewSync82(text,name){
+ resetSyncPreview82();
+ try{
+  text=String(text).trim().replace(/^\uFEFF/,'');if(!text||text.length>5000000)throw Error('Elige un contenido de calendario de menos de 5 MB.');
+  if(!name)name=/^BEGIN:VCALENDAR/i.test(text)?'calendar.ics':/^[\[{]/.test(text)?'calendar.json':'calendar.csv';
+  let now=date(new Date()),last=shiftDate(now,30);
+  let rows=parsePlannedFile(text,name,'us').filter(r=>r.date>=now&&r.date<=last);
+  if(!rows.length)throw Error('No se encontraron sesiones futuras válidas. Esto NO confirma un día de descanso: revisa la fuente o indica tu sesión manualmente.');
+  if(rows.length>150)throw Error('Demasiadas sesiones: selecciona un archivo con hasta 150.');
+  rows.sort((a,b)=>(a.date===now?0:1)-(b.date===now?0:1)||(a.date+a.time).localeCompare(b.date+b.time));
+  let todayCount=rows.filter(r=>r.date===now).length;note82(rows.length+' sesiones encontradas · '+todayCount+' para hoy. '+(!todayCount?'No hay sesiones de hoy en este archivo; tu plan actual se conserva. ':'')+'Revisa deporte, duración, intensidad y kcal si constan. Las sesiones no incluidas no se borran salvo sustitución del día confirmado.');
+  for(let row of rows)newField($('syncReview82'),row,true);syncPending82=true;$('applySync82').hidden=false
+ }catch(e){note82(e.message)}
+}
+$('reviewText82').onclick=()=>reviewSync82($('calendarText82').value);
+$('pickCalendar82').onclick=()=>$('calendarFile82').click();
+$('calendarFile82').onchange=async e=>{let f=e.target.files[0];e.target.value='';if(!f)return;resetSyncPreview82();let token=syncToken82;if(f.size>5000000)return note82('Archivo superior a 5 MB.');try{let contents=await f.text();if(token===syncToken82)reviewSync82(contents,f.name)}catch{if(token===syncToken82)note82('No se pudo leer el archivo.')}};
+$('clipboard82').onclick=async()=>{resetSyncPreview82();let token=syncToken82;try{let text=await navigator.clipboard.readText();if(token!==syncToken82)return;reviewSync82(text)}catch{if(token===syncToken82){$('pasteDetails82').open=true;$('calendarText82').focus();note82('Mantén pulsado el campo y toca Pegar. El navegador no concedió acceso directo al portapapeles.')}}};
+$('directFetch82').onclick=async()=>{
+ resetSyncPreview82();let token=syncToken82;try{
+  let u=NPTraining.providerURL($('calendarURL82').value);$('calendarURL82').value='';if(u.provider!==$('source82').value)throw Error('El enlace no corresponde a la fuente seleccionada.');
+  let controller=new AbortController();syncAbort82=controller;let timeout=setTimeout(()=>controller.abort(),12000);note82('Consultando el calendario directamente al proveedor…');
+  try{let r=await fetch(u.url,{credentials:'omit',cache:'no-store',referrerPolicy:'no-referrer',redirect:'error',signal:controller.signal});if(!r.ok||Number(r.headers.get('content-length'))>5000000)throw Error('No se pudo leer el calendario.');let rd=r.body.getReader(),size=0,decoder=new TextDecoder(),txt='';for(;;){let x=await rd.read();if(x.done)break;size+=x.value.length;if(size>5000000){await rd.cancel();throw Error('Calendario demasiado grande.')}txt+=decoder.decode(x.value,{stream:true})}txt+=decoder.decode();if(token===syncToken82){if(!/^\s*BEGIN:VCALENDAR/i.test(txt))throw Error('La respuesta no es un calendario ICS.');reviewSync82(txt,'calendar.ics')}}
+  finally{clearTimeout(timeout)}
+ }catch(e){if(token===syncToken82){$('calendarURL82').value='';note82('No se pudo importar directamente. '+(String(e.message).startsWith('Solo se aceptan')||String(e.message).startsWith('Introduce')||String(e.message).includes('corresponde')?e.message:'El servidor puede bloquear la descarga web o el enlace no ser válido. Ejecuta el atajo NP Calendario o importa el ICS. No se ha modificado tu plan.'))}}
+};
+$('applySync82').onclick=()=>{
+ if(!syncPending82)return;try{
+  let rows=[...$('syncReview82').children].map(el=>el.getRow()).filter(Boolean);
+  if(!rows.length||rows.some(r=>r.type==='Sin definir'))throw Error('Selecciona al menos una sesión válida.');
+  let days=[...new Set(rows.map(r=>r.date))],replace=days.filter(k=>Object.hasOwn(plan.days||{},k));if(replace.length&&!confirm('¿Sustituir las sesiones previstas de '+replace.length+' día(s) seleccionados? Si omitiste una sesión de ese día, dejará de estar en su planificación. Los registros de comida y actividad realizada se conservan.'))return;
+  let next=JSON.parse(JSON.stringify(plan)),source=$('source82').value,stamp=stamp82();
+  for(let k of days)NPTraining.assign(next,k,rows.filter(r=>r.date===k),source,false,stamp);
+  if(!planCommit82(next))return;
+  syncPrefs82={source,last:stamp};writeLocal(syncPrefsKey82,syncPrefs82);conn80.planSource=NPTraining.sources[source];connRemember80('plan');resetSyncPreview82();$('sync82').close();toast(rows.length+' sesiones importadas · revisa la del día')
+ }catch(e){note82(e.message)}
+};
+$('syncManual82').onclick=()=>{$('sync82').close();openEditToday82()};
+$('openActual82').onclick=()=>{$('sync82').close();connOpen80()};
+$('navTraining82').onclick=()=>{showView81('navTraining82');renderTraining82();$('trainingToday82').scrollIntoView({block:'start'})};
+renderTraining82();
+
+let actualDay82;
+$('editActual82').onclick=()=>{actualDay82=$('day').value;let actual=db[actualDay82]?.sport;$('actualDate82').textContent=prettyDay(actualDay82);$('actualKcal82').value=actual?.kcal??'';$('actualComplete82').checked=actual?.complete82===true;$('actualEdit82').showModal()};
+$('closeActual82').onclick=()=>$('actualEdit82').close();
+$('saveActual82').onclick=()=>{let x=$('actualKcal82');if(x.value===''||!x.reportValidity())return x.focus();let old=db[actualDay82]?.sport||{};if(sportSave([[actualDay82,{...old,kcal:Number(x.value),missing:false,complete82:$('actualComplete82').checked,source:'Registro manual de gasto de entrenamiento'}]])){$('actualEdit82').close();toast('Gasto realizado guardado · menú actualizado')}};
+$('healthConnect82').onclick=()=>{$('actualEdit82').close();connOpen80()};
+window.npRenderTraining82=()=>{renderTraining82();renderHealth82()};window.npRefreshMeal82=renderMealGoals82;renderMealGoals82();
+
+// Native bridge uses only local, user-authorized read-only health data.
+// Safari/PWA keeps the existing import flow.
+const native82=window.webkit?.messageHandlers?.npNative,healthOwn82=who.id==='me'&&!demo6;
+let healthBusy82=false,healthLink82=false,healthError82='';
+function renderHealth82(){
+ let day=$('day').value,h=db[day]?.health82,parts=[];
+ if(h?.steps!=null)parts.push(Math.round(h.steps).toLocaleString('es-ES')+' pasos');
+ if(h?.activeKcal!=null)parts.push(Math.round(h.activeKcal)+' kcal activas');
+ if(h?.workoutReview)parts.push('revisar sesiones');
+ $('healthStatus82').textContent=healthError82||(parts.length?'Salud · '+parts.join(' · ')+' · '+(h.updated||'guardado'):native82&&healthOwn82?(healthLink82?'Salud conectada · esperando datos':'Salud de Apple · sin conectar'):'Salud de Apple · importación manual');
+ $('nativeHealth82').textContent=native82&&healthOwn82?(healthLink82?'Actualizar Salud':'Conectar Salud'):'Importar Salud';
+ $('nativeHealth82').disabled=healthBusy82||day>date(new Date());$('healthDisconnect82').hidden=!native82||!healthOwn82||!healthLink82;
+}
+async function requestHealth82(action){
+ if(!native82||!healthOwn82){connOpen80();return}
+ let day=$('day').value;if(healthBusy82||day>date(new Date()))return;healthBusy82=true;healthError82='';renderHealth82();
+ try{
+  let h=await native82.postMessage({action,profile:'me',day});
+  healthLink82=Boolean(h?.enabled);
+  if(h?.error)throw Error(h.error);
+  if(h?.day===day&&h.enabled){
+   const finite=x=>typeof x==='number'&&Number.isFinite(x)&&x>=0;
+   let d=db[day]??={entries:[],goal:2500,expense:'',tc:313,tp:156,tf:69};
+   // A missing value is not a zero and never overwrites a previous manual record.
+   if(finite(h.activeKcal)||finite(h.steps)||finite(h.workoutKcal)||h.workoutReview){
+    d.health82={updated:new Date().toLocaleTimeString('es-ES',{hour:'2-digit',minute:'2-digit'}),...(finite(h.activeKcal)?{activeKcal:h.activeKcal}:{}),...(finite(h.steps)?{steps:h.steps}:{}),workoutReview:Boolean(h.workoutReview)};
+    if(finite(h.activeKcal)&&d.method!=='total'){d.method='active';d.activity=h.activeKcal;d.expense=''}
+    if(finite(h.workoutKcal)&&!h.workoutReview){
+     d.sport={...(d.sport||{}),kcal:h.workoutKcal,min:finite(h.workoutMinutes)?h.workoutMinutes:null,source:'Salud de Apple',missing:false,complete82:false};
+     if(!finite(h.activeKcal)&&!['active','total'].includes(d.method)){d.method='workout';d.activity=h.workoutKcal;d.expense=''}
+    }
+    save();load();
+   }else healthError82='Salud: aún no hay datos legibles para esta fecha. Revisa permisos.';
+  }
+ }catch(e){healthError82='Salud: '+(e.message||'no se pudo leer.');}
+ finally{healthBusy82=false;renderHealth82()}
+}
+$('nativeHealth82').onclick=()=>requestHealth82(healthLink82?'refresh':'connect');
+$('healthDisconnect82').onclick=()=>requestHealth82('disconnect');
+window.npHealthRefresh82=()=>{if(native82&&healthOwn82&&healthLink82)requestHealth82('refresh')};
+if(native82&&healthOwn82){native82.postMessage({action:'status',profile:'me'}).then(h=>{healthLink82=Boolean(h.enabled);renderHealth82();if(healthLink82)window.npHealthRefresh82()}).catch(()=>renderHealth82());$('day').addEventListener('change',()=>window.npHealthRefresh82())}
+renderHealth82();
 
 if('serviceWorker' in navigator&&location.protocol==='https:')navigator.serviceWorker.register('./sw.js',{updateViaCache:'none'}).catch(console.warn)
 </script></body></html>
